@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:02:08+00:00",
+ "generatedAt": "2026-12-14T23:18:19+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-14T22:46:17.325Z",
-  "Instagram": "2026-12-14T22:46:25.846Z",
-  "YouTube Studio": "2026-12-14T22:46:25.847Z"
+  "TikTok": "2026-12-14T23:16:17.517Z",
+  "Instagram": "2026-12-14T23:16:26.023Z",
+  "YouTube Studio": "2026-12-14T23:16:26.024Z"
  },
  "posts": [
   {
@@ -32,7 +32,7 @@
    "when": "2026-12-14T08:05:00-05:00",
    "key": "grease",
    "ytId": "zfmKB54ni_Y",
-   "stayed": 54,
+   "stayed": 54.2,
    "avgView": 36,
    "studioViews": 1200
   },
@@ -63,7 +63,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
    "when": "2026-12-14T08:32:00-05:00",
    "key": "grease",
-   "views": 325
+   "views": 330
   },
   {
    "id": "2026-12-14-1055-youtube",
@@ -77,9 +77,9 @@
    "when": "2026-12-14T10:52:00-05:00",
    "key": "ice",
    "ytId": "lqKZxvlUfV8",
-   "stayed": 65,
+   "stayed": null,
    "avgView": 31,
-   "studioViews": 1300
+   "studioViews": null
   },
   {
    "id": "2026-12-14-1055-tiktok",
@@ -108,7 +108,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg71eEvgh2P/",
    "when": "2026-12-14T11:00:00-05:00",
    "key": "ice",
-   "views": 1942
+   "views": 1944
   },
   {
    "id": "2026-12-14-1200-youtube",
@@ -123,7 +123,7 @@
    "key": "tree",
    "ytId": "OCiB8cJmLyw",
    "stayed": 56.3,
-   "avgView": 25,
+   "avgView": null,
    "studioViews": 1200
   },
   {
@@ -182,7 +182,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T14:00:00-05:00",
    "key": "molasses",
-   "views": 188,
+   "views": 189,
    "likes": 9,
    "comments": 0,
    "length": "02:05"
@@ -198,7 +198,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
    "key": "molasses",
-   "views": 148
+   "views": 165
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -227,7 +227,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T16:00:00-05:00",
    "key": "bulb",
-   "views": 193,
+   "views": 195,
    "likes": 6,
    "comments": 0,
    "length": "00:38"
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 204
+   "views": 287
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -258,8 +258,8 @@
    "key": "champagne",
    "ytId": "U25IZ0vgndc",
    "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-14-1800-tiktok",
@@ -272,8 +272,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
-   "views": 0,
-   "likes": 0,
+   "views": 95,
+   "likes": 2,
    "comments": 0,
    "length": "00:39"
   },
@@ -284,10 +284,11 @@
    "platform": "Instagram",
    "video": "Champagne cork",
    "title": "Why a Champagne Cork Beats Your Blink 🍾",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-14T18:00:00-05:00",
-   "key": "champagne"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
+   "when": "2026-12-14T18:04:00-05:00",
+   "key": "champagne",
+   "views": 0
   },
   {
    "id": "2026-12-14-1930-youtube",
