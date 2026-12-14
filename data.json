@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:18:19+00:00",
+ "generatedAt": "2026-12-14T23:33:56+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-14T23:16:17.517Z",
-  "Instagram": "2026-12-14T23:16:26.023Z",
-  "YouTube Studio": "2026-12-14T23:16:26.024Z"
+  "TikTok": "2026-12-14T23:31:54.320Z",
+  "Instagram": "2026-12-14T23:32:02.994Z",
+  "YouTube Studio": "2026-12-14T23:32:02.994Z"
  },
  "posts": [
   {
@@ -32,7 +32,7 @@
    "when": "2026-12-14T08:05:00-05:00",
    "key": "grease",
    "ytId": "zfmKB54ni_Y",
-   "stayed": 54.2,
+   "stayed": 54,
    "avgView": 36,
    "studioViews": 1200
   },
@@ -63,7 +63,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
    "when": "2026-12-14T08:32:00-05:00",
    "key": "grease",
-   "views": 330
+   "views": 333
   },
   {
    "id": "2026-12-14-1055-youtube",
@@ -77,9 +77,9 @@
    "when": "2026-12-14T10:52:00-05:00",
    "key": "ice",
    "ytId": "lqKZxvlUfV8",
-   "stayed": null,
+   "stayed": 65,
    "avgView": 31,
-   "studioViews": null
+   "studioViews": 1300
   },
   {
    "id": "2026-12-14-1055-tiktok",
@@ -108,7 +108,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg71eEvgh2P/",
    "when": "2026-12-14T11:00:00-05:00",
    "key": "ice",
-   "views": 1944
+   "views": 1948
   },
   {
    "id": "2026-12-14-1200-youtube",
@@ -123,7 +123,7 @@
    "key": "tree",
    "ytId": "OCiB8cJmLyw",
    "stayed": 56.3,
-   "avgView": null,
+   "avgView": 25,
    "studioViews": 1200
   },
   {
@@ -182,7 +182,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T14:00:00-05:00",
    "key": "molasses",
-   "views": 189,
+   "views": 190,
    "likes": 9,
    "comments": 0,
    "length": "02:05"
@@ -198,7 +198,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
    "key": "molasses",
-   "views": 165
+   "views": 167
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -227,7 +227,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T16:00:00-05:00",
    "key": "bulb",
-   "views": 195,
+   "views": 196,
    "likes": 6,
    "comments": 0,
    "length": "00:38"
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 287
+   "views": 337
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -272,8 +272,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
-   "views": 95,
-   "likes": 2,
+   "views": 185,
+   "likes": 9,
    "comments": 0,
    "length": "00:39"
   },
@@ -288,7 +288,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
    "when": "2026-12-14T18:04:00-05:00",
    "key": "champagne",
-   "views": 0
+   "views": 80
   },
   {
    "id": "2026-12-14-1930-youtube",
@@ -375,72 +375,72 @@
    "day": "2026-12-15",
    "slot": "12:00",
    "platform": "YouTube",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Knox Mine",
+   "title": "His Last Handhold Was a One-Inch Tree ⛏️",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-15T12:00:00-05:00",
-   "key": "new"
+   "key": "knox"
   },
   {
    "id": "2026-12-15-1200-tiktok",
    "day": "2026-12-15",
    "slot": "12:00",
    "platform": "TikTok",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Knox Mine",
+   "title": "His Last Handhold Was a One-Inch Tree ⛏️",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-15T12:00:00-05:00",
-   "key": "new"
+   "key": "knox"
   },
   {
    "id": "2026-12-15-1200-instagram",
    "day": "2026-12-15",
    "slot": "12:00",
    "platform": "Instagram",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Knox Mine",
+   "title": "His Last Handhold Was a One-Inch Tree ⛏️",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-15T12:00:00-05:00",
-   "key": "new"
+   "key": "knox"
   },
   {
    "id": "2026-12-15-1600-youtube",
    "day": "2026-12-15",
    "slot": "16:00",
    "platform": "YouTube",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "SS Eastland",
+   "title": "Twice He Pulled the Ship Back Level 🚢",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-15T16:00:00-05:00",
-   "key": "new"
+   "key": "eastland"
   },
   {
    "id": "2026-12-15-1600-tiktok",
    "day": "2026-12-15",
    "slot": "16:00",
    "platform": "TikTok",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "SS Eastland",
+   "title": "Twice He Pulled the Ship Back Level 🚢",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-15T16:00:00-05:00",
-   "key": "new"
+   "key": "eastland"
   },
   {
    "id": "2026-12-15-1600-instagram",
    "day": "2026-12-15",
    "slot": "16:00",
    "platform": "Instagram",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "SS Eastland",
+   "title": "Twice He Pulled the Ship Back Level 🚢",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-15T16:00:00-05:00",
-   "key": "new"
+   "key": "eastland"
   },
   {
    "id": "2026-12-15-1930-youtube",
