@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turns Out dashboard</title>
+<meta name="description" content="Views, watch-through and schedule for the Turns Out channel on YouTube, TikTok and Instagram.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FFC93C'/%3E%3Cpath d='M18 44h18V22' stroke='%2314110F' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3Cpath d='M26 24l10-12 10 12z' fill='%2314110F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <div>
+      <h1>Turns Out</h1>
+      <p class="sub" id="freshness">Loading…</p>
+    </div>
+  </div>
+  <div class="actions">
+    <button id="refresh" type="button"><span>Refresh</span></button>
+    <p class="note" id="feedback" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="tiles" id="tiles" aria-label="Headline numbers"></section>
+
+  <section class="card" id="analysis">
+    <h2>What the numbers say</h2>
+    <ul class="findings" id="findings"></ul>
+  </section>
+
+  <section class="card" id="videos">
+    <h2>Every video</h2>
+    <p class="hint">Views on each platform, and how many people the YouTube feed held. Stayed to watch is the share of people shown the Short who did not swipe past it; above 60% is good. Click a number to open that post.</p>
+    <div class="chart" id="chart" role="img" aria-label="Views by video and platform"></div>
+    <div class="scroll"><table id="video-table"><thead><tr><th>Video</th><th class="n">YouTube</th><th class="n">TikTok</th><th class="n">Instagram</th><th class="n">Total</th><th class="n">Stayed to watch</th><th class="n">Seconds watched</th><th class="n">Views an hour</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card" id="schedule">
+    <h2>Schedule</h2>
+    <p class="hint">Every video goes on all three platforms. Scheduled means the platform publishes it by itself; Due means its time has passed and it is not up yet.</p>
+    <div class="scroll"><table id="schedule-table"><thead><tr><th>When</th><th>Video</th><th>YouTube</th><th>TikTok</th><th>Instagram</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card" id="notes">
+    <h2>Retrospective notes</h2>
+    <p class="hint">What we found, what we changed, and what we are testing. Newest first.</p>
+    <ol class="notes" id="notes-list"></ol>
+  </section>
+
+  <section class="card" id="needs">
+    <h2>Waiting on Kyle</h2>
+    <ul class="needs" id="needs-list"></ul>
+  </section>
+
+  <footer class="foot">
+    <p id="links"></p>
+    <details>
+      <summary>How this page updates</summary>
+      <p>YouTube views and likes are read from YouTube's public feed by GitHub every 15 minutes. TikTok, Instagram and YouTube's watch-through numbers need the channel's login, so the Mac reads them every 15 minutes while it is on and publishes them here. Refresh re-reads both; the page also refreshes itself every five minutes. Nothing here needs Claude to run.</p>
+    </details>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
