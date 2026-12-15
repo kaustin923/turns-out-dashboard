@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:46:32+00:00",
+ "generatedAt": "2026-12-15T16:21:49+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-15T15:46:17.460Z",
-  "Instagram": "2026-12-15T15:46:26.218Z",
+  "TikTok": "2026-12-15T16:21:32.925Z",
+  "Instagram": "2026-12-15T16:21:41.419Z",
   "YouTube Studio": "2026-12-15T15:01:26.402Z"
  },
  "posts": [
@@ -63,7 +63,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
    "when": "2026-12-14T08:32:00-05:00",
    "key": "grease",
-   "views": 1796
+   "views": 1797
   },
   {
    "id": "2026-12-14-1055-youtube",
@@ -88,14 +88,10 @@
    "platform": "TikTok",
    "video": "Fall through ice",
    "title": "If You Fall Through Ice: 1, 10, 1 🧊",
-   "status": "Public",
+   "status": "Deleted",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T10:55:00-05:00",
-   "key": "ice",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:44"
+   "key": "ice"
   },
   {
    "id": "2026-12-14-1055-instagram",
@@ -108,7 +104,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg71eEvgh2P/",
    "when": "2026-12-14T11:00:00-05:00",
    "key": "ice",
-   "views": 1973
+   "views": 1974
   },
   {
    "id": "2026-12-14-1200-youtube",
@@ -133,14 +129,10 @@
    "platform": "TikTok",
    "video": "Dry tree vs watered tree",
    "title": "They Tried 3 Times to Burn This Tree 🎄",
-   "status": "Public",
+   "status": "Deleted",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T12:00:00-05:00",
-   "key": "tree",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:31"
+   "key": "tree"
   },
   {
    "id": "2026-12-14-1200-instagram",
@@ -153,7 +145,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
    "when": "2026-12-14T12:33:00-05:00",
    "key": "tree",
-   "views": 289
+   "views": 293
   },
   {
    "id": "2026-12-14-1400-youtube",
@@ -243,7 +235,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 866
+   "views": 884
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -313,14 +305,10 @@
    "platform": "TikTok",
    "video": "Frozen pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-   "status": "Public",
+   "status": "Deleted",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T19:30:00-05:00",
-   "key": "pipes",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:37"
+   "key": "pipes"
   },
   {
    "id": "2026-12-14-1930-instagram",
@@ -486,10 +474,14 @@
    "platform": "YouTube",
    "video": "Honda Point",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T10:55:00-05:00",
-   "key": "honda"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/FHgKsqi8cb4",
+   "when": "2026-12-15T11:01:00-05:00",
+   "key": "honda",
+   "ytId": "FHgKsqi8cb4",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-16-1200-tiktok",
@@ -498,7 +490,7 @@
    "platform": "TikTok",
    "video": "Honda Point",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-   "status": "Planned",
+   "status": "Posting",
    "url": "",
    "when": "2026-12-15T10:55:00-05:00",
    "key": "honda"
@@ -510,10 +502,11 @@
    "platform": "Instagram",
    "video": "Honda Point",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T10:55:00-05:00",
-   "key": "honda"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
+   "when": "2026-12-15T11:21:00-05:00",
+   "key": "honda",
+   "views": 0
   },
   {
    "id": "2026-12-16-1600-youtube",
@@ -592,18 +585,6 @@
    "day": "2026-12-17",
    "slot": "08:00",
    "platform": "YouTube",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
-   "url": "",
-   "when": "2026-12-17T08:00:00-05:00",
-   "key": "new"
-  },
-  {
-   "id": "2026-12-17-0800-tiktok",
-   "day": "2026-12-17",
-   "slot": "08:00",
-   "platform": "TikTok",
    "video": "To be made",
    "title": "",
    "status": "To be made",
@@ -814,6 +795,30 @@
    "url": "",
    "when": "2026-12-16T08:00:00-05:00",
    "key": "ice"
+  },
+  {
+   "id": "2026-12-15-repost-tree-tiktok",
+   "day": "2026-12-17",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Dry tree vs watered tree",
+   "title": "They Tried 3 Times to Burn This Tree 🎄",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-17T08:00:00-05:00",
+   "key": "tree"
+  },
+  {
+   "id": "2026-12-15-repost-pipes-tiktok",
+   "day": "2026-12-18",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Frozen pipes",
+   "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T08:00:00-05:00",
+   "key": "pipes"
   }
  ],
  "retro": [

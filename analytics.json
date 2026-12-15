@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:46:59+00:00",
+ "generatedAt": "2026-12-15T16:22:16+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,29 +17,11 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T15:46:17.460Z",
-    "Instagram": "2026-12-15T15:46:26.218Z",
+    "TikTok": "2026-12-15T16:21:32.925Z",
+    "Instagram": "2026-12-15T16:21:41.419Z",
     "YouTube Studio": "2026-12-15T15:01:26.402Z"
    },
    "upcoming": [
-    {
-     "when": "2026-12-15T10:55:00-05:00",
-     "platform": "YouTube",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T10:55:00-05:00",
-     "platform": "TikTok",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T10:55:00-05:00",
-     "platform": "Instagram",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned"
-    },
     {
      "when": "2026-12-15T13:45:00-05:00",
      "platform": "YouTube",
@@ -162,6 +144,24 @@
     },
     {
      "when": "2026-12-17T08:00:00-05:00",
+     "platform": "Instagram",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T08:00:00-05:00",
+     "platform": "TikTok",
+     "title": "They Tried 3 Times to Burn This Tree 🎄",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T12:00:00-05:00",
+     "platform": "YouTube",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T12:00:00-05:00",
      "platform": "TikTok",
      "title": "To be made",
      "status": "To be made"
@@ -171,26 +171,26 @@
     {
      "day": "2026-12-15",
      "when": "2026-12-15T10:55:00-05:00",
-     "platform": "YouTube",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned",
-     "url": null
-    },
-    {
-     "day": "2026-12-15",
-     "when": "2026-12-15T10:55:00-05:00",
      "platform": "TikTok",
      "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned",
+     "status": "Posting",
      "url": null
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T10:55:00-05:00",
+     "when": "2026-12-15T11:01:00-05:00",
+     "platform": "YouTube",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Public",
+     "url": "https://youtube.com/shorts/FHgKsqi8cb4"
+    },
+    {
+     "day": "2026-12-15",
+     "when": "2026-12-15T11:21:00-05:00",
      "platform": "Instagram",
      "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/"
     },
     {
      "day": "2026-12-15",
@@ -356,8 +356,8 @@
      "day": "2026-12-17",
      "when": "2026-12-17T08:00:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "They Tried 3 Times to Burn This Tree 🎄",
+     "status": "Planned",
      "url": null
     },
     {
@@ -438,6 +438,14 @@
      "platform": "Instagram",
      "title": "To be made",
      "status": "To be made",
+     "url": null
+    },
+    {
+     "day": "2026-12-18",
+     "when": "2026-12-18T08:00:00-05:00",
+     "platform": "TikTok",
+     "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
+     "status": "Planned",
      "url": null
     },
     {
@@ -506,8 +514,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T15:46:49.445Z",
-    "Instagram": "2026-12-15T15:46:58.812Z",
+    "TikTok": "2026-12-15T16:22:07.187Z",
+    "Instagram": "2026-12-15T16:22:15.894Z",
     "YouTube Studio": "2026-12-15T15:04:05.823Z"
    },
    "upcoming": [
@@ -692,20 +700,40 @@
  ],
  "videos": [
   {
+   "channel": "turnsout",
+   "key": "honda",
+   "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+   "published": "2026-12-15T11:01:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/FHgKsqi8cb4",
+    "views": 38,
+    "likes": 1,
+    "stayed": null,
+    "avgView": null
+   },
+   "TikTok": null,
+   "Instagram": {
+    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
+    "views": 0
+   },
+   "length": null,
+   "total": 38
+  },
+  {
    "channel": "obh",
    "key": "news-worldcup",
    "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
    "published": "2026-12-15T09:16:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/ZcF-T-JHDAY",
-    "views": 178,
+    "views": 186,
     "likes": 4,
     "stayed": 42.9,
     "avgView": 34
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 114,
+    "views": 117,
     "likes": 2,
     "comments": 0
    },
@@ -714,7 +742,7 @@
     "views": 0
    },
    "length": "00:56",
-   "total": 292
+   "total": 303
   },
   {
    "channel": "obh",
@@ -723,23 +751,23 @@
    "published": "2026-12-15T09:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
-    "views": 690,
-    "likes": 27,
+    "views": 880,
+    "likes": 40,
     "stayed": 55.9,
     "avgView": 46
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 2404,
-    "likes": 10,
+    "views": 3815,
+    "likes": 13,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 144
+    "views": 169
    },
    "length": "01:08",
-   "total": 3238
+   "total": 4864
   },
   {
    "channel": "turnsout",
@@ -753,17 +781,12 @@
     "stayed": 60.8,
     "avgView": 25
    },
-   "TikTok": {
-    "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
+   "TikTok": null,
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8v0kNg0yZ/",
     "views": 1557
    },
-   "length": "00:37",
+   "length": null,
    "total": 2759
   },
   {
@@ -833,10 +856,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 866
+    "views": 884
    },
    "length": "00:38",
-   "total": 1063
+   "total": 1081
   },
   {
    "channel": "obh",
@@ -845,7 +868,7 @@
    "published": "2026-12-14T15:15:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/Ucp5NvOK-QY",
-    "views": 270,
+    "views": 312,
     "likes": 2,
     "stayed": null,
     "avgView": 21
@@ -861,7 +884,7 @@
     "views": null
    },
    "length": null,
-   "total": 270
+   "total": 312
   },
   {
    "channel": "turnsout",
@@ -900,18 +923,13 @@
     "stayed": 56.3,
     "avgView": 25
    },
-   "TikTok": {
-    "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
+   "TikTok": null,
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
-    "views": 289
+    "views": 293
    },
-   "length": "00:31",
-   "total": 1519
+   "length": null,
+   "total": 1523
   },
   {
    "channel": "turnsout",
@@ -925,18 +943,13 @@
     "stayed": 65.3,
     "avgView": 31
    },
-   "TikTok": {
-    "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
+   "TikTok": null,
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg71eEvgh2P/",
-    "views": 1973
+    "views": 1974
    },
-   "length": "00:44",
-   "total": 3310
+   "length": null,
+   "total": 3311
   },
   {
    "channel": "obh",
@@ -958,10 +971,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg7oIHRBgo8/",
-    "views": 2265
+    "views": 2267
    },
    "length": "00:50",
-   "total": 3512
+   "total": 3514
   },
   {
    "channel": "turnsout",
@@ -983,10 +996,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
-    "views": 1796
+    "views": 1797
    },
    "length": "00:40",
-   "total": 3259
+   "total": 3260
   },
   {
    "channel": "obh",
@@ -1020,7 +1033,7 @@
    "published": "2026-12-13T20:30:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/O8eb3Z-GFBw",
-    "views": 1418,
+    "views": 1417,
     "likes": 45,
     "stayed": 63.8,
     "avgView": 47
@@ -1033,7 +1046,7 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg6RyKWRY8c/",
-    "views": 4075
+    "views": 4076
    },
    "length": "00:56",
    "total": 5502
@@ -2997,6 +3010,33 @@
      "Instagram": 4
     }
    }
+  },
+  {
+   "t": "2026-12-15T16:22+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5065,
+     "TikTok": 804,
+     "Instagram": 8257
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 14581,
+     "TikTok": 38571,
+     "Instagram": 20142
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 12,
+     "Instagram": 4
+    }
+   }
   }
  ],
  "curves": {
@@ -3498,6 +3538,18 @@
     null,
     206,
     1796
+   ],
+   [
+    27.28,
+    1257,
+    null,
+    null
+   ],
+   [
+    27.29,
+    null,
+    206,
+    1797
    ]
   ],
   "turnsout:ice": [
@@ -3980,6 +4032,18 @@
     null,
     0,
     1973
+   ],
+   [
+    24.49,
+    1337,
+    null,
+    null
+   ],
+   [
+    24.5,
+    null,
+    null,
+    1974
    ]
   ],
   "turnsout:tree": [
@@ -4444,6 +4508,18 @@
     null,
     0,
     289
+   ],
+   [
+    23.36,
+    1230,
+    null,
+    null
+   ],
+   [
+    23.37,
+    null,
+    null,
+    293
    ]
   ],
   "turnsout:molasses": [
@@ -4899,6 +4975,18 @@
    ],
    [
     20.78,
+    null,
+    195,
+    192
+   ],
+   [
+    21.36,
+    0,
+    null,
+    null
+   ],
+   [
+    21.37,
     null,
     195,
     192
@@ -5360,6 +5448,18 @@
     null,
     196,
     866
+   ],
+   [
+    19.36,
+    1,
+    null,
+    null
+   ],
+   [
+    19.37,
+    null,
+    196,
+    884
    ]
   ],
   "turnsout:champagne": [
@@ -5788,6 +5888,18 @@
     null,
     207,
     1560
+   ],
+   [
+    17.36,
+    0,
+    null,
+    null
+   ],
+   [
+    17.37,
+    null,
+    207,
+    1560
    ]
   ],
   "turnsout:pipes": [
@@ -6180,6 +6292,32 @@
     null,
     0,
     1557
+   ],
+   [
+    15.86,
+    1198,
+    null,
+    null
+   ],
+   [
+    15.87,
+    null,
+    null,
+    1557
+   ]
+  ],
+  "turnsout:honda": [
+   [
+    0.34,
+    37,
+    null,
+    null
+   ],
+   [
+    0.35,
+    null,
+    null,
+    0
    ]
   ],
   "obh:old-bergen": [
@@ -6197,6 +6335,12 @@
    ],
    [
     45.78,
+    1336,
+    159,
+    1539
+   ],
+   [
+    46.37,
     1336,
     159,
     1539
@@ -6220,6 +6364,12 @@
     1267,
     474,
     1598
+   ],
+   [
+    47.86,
+    1267,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -6237,6 +6387,12 @@
    ],
    [
     41.28,
+    1230,
+    29,
+    1418
+   ],
+   [
+    41.87,
     1230,
     29,
     1418
@@ -6260,6 +6416,12 @@
     36,
     674,
     1972
+   ],
+   [
+    43.36,
+    36,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -6280,6 +6442,12 @@
     270,
     0,
     null
+   ],
+   [
+    20.12,
+    312,
+    0,
+    null
    ]
   ],
   "obh:old-nutcracker": [
@@ -6297,6 +6465,12 @@
    ],
    [
     44.27,
+    1213,
+    1192,
+    2264
+   ],
+   [
+    44.86,
     1213,
     1192,
     2264
@@ -6320,6 +6494,12 @@
     1470,
     7,
     1613
+   ],
+   [
+    37.37,
+    1470,
+    7,
+    1613
    ]
   ],
   "obh:old-rink": [
@@ -6340,6 +6520,12 @@
     1237,
     10,
     2265
+   ],
+   [
+    26.37,
+    1237,
+    10,
+    2267
    ]
   ],
   "obh:old-snow": [
@@ -6360,6 +6546,12 @@
     1418,
     9,
     4075
+   ],
+   [
+    38.87,
+    1417,
+    9,
+    4076
    ]
   ],
   "obh:old-tree": [
@@ -6377,6 +6569,12 @@
    ],
    [
     48.78,
+    1413,
+    31700,
+    1663
+   ],
+   [
+    49.37,
     1413,
     31700,
     1663
@@ -6400,6 +6598,12 @@
     1222,
     167,
     null
+   ],
+   [
+    17.12,
+    1222,
+    167,
+    null
    ]
   ],
   "obh:news-liang": [
@@ -6420,6 +6624,12 @@
     690,
     2404,
     144
+   ],
+   [
+    2.35,
+    880,
+    3815,
+    169
    ]
   ],
   "obh:news-worldcup": [
@@ -6439,6 +6649,12 @@
     1.52,
     178,
     114,
+    0
+   ],
+   [
+    2.1,
+    186,
+    117,
     0
    ]
   ]
