@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:08:43+00:00",
+ "generatedAt": "2026-12-15T20:19:53+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-15T20:01:17.956Z",
-    "Instagram": "2026-12-15T20:01:26.367Z",
+    "TikTok": "2026-12-15T20:19:07.895Z",
+    "Instagram": "2026-12-15T20:19:16.337Z",
     "YouTube Studio": "2026-12-15T20:01:26.472Z"
    },
    "upcoming": [
@@ -538,29 +538,11 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T20:04:29.325Z",
-    "Instagram": "2026-12-15T20:04:37.891Z",
+    "TikTok": "2026-12-15T20:19:43.956Z",
+    "Instagram": "2026-12-15T20:19:52.513Z",
     "YouTube Studio": "2026-12-15T20:04:37.993Z"
    },
    "upcoming": [
-    {
-     "when": "2026-12-15T15:15:00-05:00",
-     "platform": "YouTube",
-     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T15:15:00-05:00",
-     "platform": "TikTok",
-     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T15:15:00-05:00",
-     "platform": "Instagram",
-     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
-     "status": "Planned"
-    },
     {
      "when": "2026-12-16T09:00:00-05:00",
      "platform": "YouTube",
@@ -650,26 +632,26 @@
     {
      "day": "2026-12-15",
      "when": "2026-12-15T15:15:00-05:00",
-     "platform": "YouTube",
-     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
-     "status": "Planned",
-     "url": null
-    },
-    {
-     "day": "2026-12-15",
-     "when": "2026-12-15T15:15:00-05:00",
      "platform": "TikTok",
      "title": "Samsung Paid 3x for Phone Memory This Year 📱",
-     "status": "Planned",
+     "status": "Posting",
      "url": null
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T15:15:00-05:00",
+     "when": "2026-12-15T15:16:00-05:00",
+     "platform": "YouTube",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Public",
+     "url": "https://youtube.com/shorts/0_NhFN7JaGg"
+    },
+    {
+     "day": "2026-12-15",
+     "when": "2026-12-15T15:18:00-05:00",
      "platform": "Instagram",
      "title": "Samsung Paid 3x for Phone Memory This Year 📱",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-3kpDSkev/"
     },
     {
      "day": "2026-12-16",
@@ -775,29 +757,49 @@
  ],
  "videos": [
   {
+   "channel": "obh",
+   "key": "news-memory",
+   "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+   "published": "2026-12-15T15:16:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/0_NhFN7JaGg",
+    "views": 0,
+    "likes": 0,
+    "stayed": null,
+    "avgView": null
+   },
+   "TikTok": null,
+   "Instagram": {
+    "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-3kpDSkev/",
+    "views": 0
+   },
+   "length": null,
+   "total": 0
+  },
+  {
    "channel": "turnsout",
    "key": "knox",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
    "published": "2026-12-15T13:46:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/Jzg5lEoxhic",
-    "views": 353,
+    "views": 376,
     "likes": 7,
     "stayed": 62.3,
     "avgView": 90
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 185,
+    "views": 187,
     "likes": 9,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
-    "views": 333
+    "views": 414
    },
    "length": "02:24",
-   "total": 871
+   "total": 977
   },
   {
    "channel": "turnsout",
@@ -813,7 +815,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 195,
+    "views": 196,
     "likes": 11,
     "comments": 0
    },
@@ -822,7 +824,7 @@
     "views": 1726
    },
    "length": "02:11",
-   "total": 3021
+   "total": 3022
   },
   {
    "channel": "obh",
@@ -864,7 +866,7 @@
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
     "views": 15000,
-    "likes": 46,
+    "likes": 47,
     "comments": 0
    },
    "Instagram": {
@@ -889,10 +891,10 @@
    "TikTok": null,
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8v0kNg0yZ/",
-    "views": 1558
+    "views": 1559
    },
    "length": null,
-   "total": 2758
+   "total": 2759
   },
   {
    "channel": "obh",
@@ -961,10 +963,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 978
+    "views": 984
    },
    "length": "00:38",
-   "total": 1175
+   "total": 1181
   },
   {
    "channel": "obh",
@@ -1011,10 +1013,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
-    "views": 213
+    "views": 218
    },
    "length": "02:05",
-   "total": 408
+   "total": 413
   },
   {
    "channel": "turnsout",
@@ -1063,7 +1065,7 @@
    "published": "2026-12-14T09:00:14-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/YiRkohyxjvc",
-    "views": 1241,
+    "views": 1251,
     "likes": 14,
     "stayed": 59.5,
     "avgView": 48
@@ -1079,7 +1081,7 @@
     "views": 2270
    },
    "length": "00:50",
-   "total": 3521
+   "total": 3531
   },
   {
    "channel": "turnsout",
@@ -1263,7 +1265,7 @@
    "published": "2026-12-13T11:30:23-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/UyC4CLEJzIQ",
-    "views": 1266,
+    "views": 1268,
     "likes": 23,
     "stayed": 51.5,
     "avgView": 31
@@ -1279,7 +1281,7 @@
     "views": 1598
    },
    "length": null,
-   "total": 3338
+   "total": 3340
   },
   {
    "channel": "obh",
@@ -1327,10 +1329,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg1Hlo-yVu2/",
-    "views": 1564
+    "views": 1562
    },
    "length": null,
-   "total": 3145
+   "total": 3143
   }
  ],
  "history": [
@@ -3799,6 +3801,60 @@
      "Instagram": null
     }
    }
+  },
+  {
+   "t": "2026-12-15T20:19+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 6480,
+     "TikTok": 1188,
+     "Instagram": 10543
+    },
+    "followers": {
+     "YouTube": 7,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 83,
+     "TikTok": 50,
+     "Instagram": null
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 15272,
+     "TikTok": 49769,
+     "Instagram": 20168
+    },
+    "followers": {
+     "YouTube": 15,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 358,
+     "TikTok": 64,
+     "Instagram": null
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": null,
+     "Instagram": null
+    },
+    "likes": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": null
+    }
+   }
   }
  ],
  "daily": [
@@ -3888,13 +3944,13 @@
      }
     }
    },
-   "lastT": "2026-12-15T20:08+00:00",
+   "lastT": "2026-12-15T20:19+00:00",
    "last": {
     "turnsout": {
      "views": {
-      "YouTube": 6457,
-      "TikTok": 1185,
-      "Instagram": 10450
+      "YouTube": 6480,
+      "TikTok": 1188,
+      "Instagram": 10543
      },
      "followers": {
       "YouTube": 7,
@@ -3909,9 +3965,9 @@
     },
     "obh": {
      "views": {
-      "YouTube": 15260,
+      "YouTube": 15272,
       "TikTok": 49769,
-      "Instagram": 20170
+      "Instagram": 20168
      },
      "followers": {
       "YouTube": 15,
@@ -3920,7 +3976,7 @@
      },
      "likes": {
       "YouTube": 358,
-      "TikTok": 63,
+      "TikTok": 64,
       "Instagram": null
      }
     },
@@ -4635,6 +4691,18 @@
     null,
     207,
     1797
+   ],
+   [
+    31.24,
+    1253,
+    null,
+    null
+   ],
+   [
+    31.25,
+    null,
+    207,
+    1797
    ]
   ],
   "turnsout:ice": [
@@ -5309,6 +5377,18 @@
     null,
     null,
     1978
+   ],
+   [
+    28.45,
+    1334,
+    null,
+    null
+   ],
+   [
+    28.46,
+    null,
+    null,
+    1978
    ]
   ],
   "turnsout:tree": [
@@ -5953,6 +6033,12 @@
     null,
     null,
     306
+   ],
+   [
+    27.32,
+    1218,
+    null,
+    null
    ]
   ],
   "turnsout:molasses": [
@@ -6591,6 +6677,12 @@
     null,
     195,
     213
+   ],
+   [
+    25.32,
+    0,
+    null,
+    null
    ]
   ],
   "turnsout:bulb": [
@@ -7229,6 +7321,12 @@
     null,
     196,
     978
+   ],
+   [
+    23.32,
+    1,
+    null,
+    null
    ]
   ],
   "turnsout:champagne": [
@@ -7837,6 +7935,12 @@
     null,
     207,
     1561
+   ],
+   [
+    21.32,
+    0,
+    null,
+    null
    ]
   ],
   "turnsout:pipes": [
@@ -8409,6 +8513,12 @@
     null,
     null,
     1558
+   ],
+   [
+    19.82,
+    1199,
+    null,
+    null
    ]
   ],
   "turnsout:honda": [
@@ -8603,6 +8713,12 @@
     null,
     195,
     1726
+   ],
+   [
+    4.3,
+    870,
+    null,
+    null
    ]
   ],
   "turnsout:knox": [
@@ -8677,6 +8793,12 @@
     null,
     185,
     333
+   ],
+   [
+    1.55,
+    376,
+    null,
+    null
    ]
   ],
   "obh:old-bergen": [
@@ -10053,6 +10175,14 @@
     256,
     126,
     3
+   ]
+  ],
+  "obh:news-memory": [
+   [
+    0.06,
+    0,
+    null,
+    0
    ]
   ]
  }
