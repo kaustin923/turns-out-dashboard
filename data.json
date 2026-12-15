@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:06:04+00:00",
+ "generatedAt": "2026-12-15T14:19:55+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-15T14:03:31.785Z",
-  "Instagram": "2026-12-15T14:03:40.446Z",
+  "TikTok": "2026-12-15T14:19:40.036Z",
+  "Instagram": "2026-12-15T14:19:49.047Z",
   "YouTube Studio": "2026-12-15T14:03:40.662Z"
  },
  "posts": [
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 769
+   "views": 778
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -838,6 +838,18 @@
    "url": "",
    "when": "2026-12-29T12:00:00-05:00",
    "key": "ashtabula"
+  },
+  {
+   "id": "2026-12-15-1400-tiktok",
+   "day": "2026-12-15",
+   "slot": "14:00",
+   "platform": "TikTok",
+   "video": "Fall through ice",
+   "title": "If You Fall Through Ice: 1, 10, 1 🧊",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-15T14:00:00-05:00",
+   "key": "ice"
   }
  ],
  "retro": [

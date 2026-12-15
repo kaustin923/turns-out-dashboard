@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:10:14+00:00",
+ "generatedAt": "2026-12-15T14:20:22+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T14:03:31.785Z",
-    "Instagram": "2026-12-15T14:03:40.446Z",
+    "TikTok": "2026-12-15T14:19:40.036Z",
+    "Instagram": "2026-12-15T14:19:49.047Z",
     "YouTube Studio": "2026-12-15T14:03:40.662Z"
    },
    "upcoming": [
@@ -41,6 +41,12 @@
      "status": "Planned"
     },
     {
+     "when": "2026-12-15T14:00:00-05:00",
+     "platform": "TikTok",
+     "title": "If You Fall Through Ice: 1, 10, 1 🧊",
+     "status": "Planned"
+    },
+    {
      "when": "2026-12-15T16:00:00-05:00",
      "platform": "YouTube",
      "title": "Twice He Pulled the Ship Back Level 🚢",
@@ -157,12 +163,6 @@
     {
      "when": "2026-12-17T08:00:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made"
-    },
-    {
-     "when": "2026-12-17T08:00:00-05:00",
-     "platform": "Instagram",
      "title": "To be made",
      "status": "To be made"
     }
@@ -180,33 +180,15 @@
    "youtubeChannelId": "UCLbwaCjAvlOVcYvRpicZuLQ",
    "followers": {
     "YouTube": 13,
-    "TikTok": 11,
+    "TikTok": 12,
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T14:06:21.694Z",
-    "Instagram": "2026-12-15T14:06:31.075Z",
+    "TikTok": "2026-12-15T14:20:13.118Z",
+    "Instagram": "2026-12-15T14:20:21.844Z",
     "YouTube Studio": "2026-12-15T14:06:31.264Z"
    },
    "upcoming": [
-    {
-     "when": "2026-12-15T09:14:00-05:00",
-     "platform": "YouTube",
-     "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T09:14:00-05:00",
-     "platform": "TikTok",
-     "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T09:14:00-05:00",
-     "platform": "Instagram",
-     "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
-     "status": "Planned"
-    },
     {
      "when": "2026-12-16T09:00:00-05:00",
      "platform": "YouTube",
@@ -249,28 +231,53 @@
  "videos": [
   {
    "channel": "obh",
+   "key": "news-worldcup",
+   "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
+   "published": "2026-12-15T09:16:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/ZcF-T-JHDAY",
+    "views": 0,
+    "likes": 0,
+    "stayed": null,
+    "avgView": null
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@okay.but.how8",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-ObHQyVZ8/",
+    "views": 0
+   },
+   "length": "00:56",
+   "total": 0
+  },
+  {
+   "channel": "obh",
    "key": "news-liang",
    "title": "Why Jacky Liang's Death Sent Marches to 60 Cities",
    "published": "2026-12-15T09:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
-    "views": 0,
-    "likes": 0,
+    "views": 127,
+    "likes": 4,
     "stayed": null,
     "avgView": 0
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 1,
-    "likes": 0,
+    "views": 97,
+    "likes": 4,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": null
+    "views": 0
    },
    "length": "01:08",
-   "total": 1
+   "total": 224
   },
   {
    "channel": "turnsout",
@@ -304,20 +311,20 @@
    "published": "2026-12-14T18:15:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/maWIVsDGYIg",
-    "views": 1200,
+    "views": 1222,
     "likes": 51,
     "stayed": 71.9,
     "avgView": 45
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 162,
+    "views": 164,
     "likes": 7,
     "comments": 0
    },
    "Instagram": null,
    "length": "01:15",
-   "total": 1362
+   "total": 1386
   },
   {
    "channel": "turnsout",
@@ -364,10 +371,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 769
+    "views": 778
    },
    "length": "00:38",
-   "total": 966
+   "total": 975
   },
   {
    "channel": "obh",
@@ -383,16 +390,16 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719255938623933710",
-    "views": 2,
-    "likes": 1,
-    "comments": 0
+    "views": 0,
+    "likes": null,
+    "comments": null
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg8Sg8WhC4Z/",
     "views": 2
    },
-   "length": "00:46",
-   "total": 319
+   "length": null,
+   "total": 317
   },
   {
    "channel": "turnsout",
@@ -426,7 +433,7 @@
    "published": "2026-12-14T12:00:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/OCiB8cJmLyw",
-    "views": 1226,
+    "views": 1227,
     "likes": 15,
     "stayed": 56.3,
     "avgView": 25
@@ -442,7 +449,7 @@
     "views": 283
    },
    "length": "00:31",
-   "total": 1509
+   "total": 1510
   },
   {
    "channel": "turnsout",
@@ -564,10 +571,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg6RyKWRY8c/",
-    "views": 4067
+    "views": 4069
    },
    "length": "00:56",
-   "total": 5492
+   "total": 5494
   },
   {
    "channel": "obh",
@@ -576,7 +583,7 @@
    "published": "2026-12-13T17:30:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/PyVEe3n5Nwg",
-    "views": 1205,
+    "views": 1230,
     "likes": 20,
     "stayed": 55.3,
     "avgView": 34
@@ -592,7 +599,7 @@
     "views": 1416
    },
    "length": null,
-   "total": 2650
+   "total": 2675
   },
   {
    "channel": "obh",
@@ -626,7 +633,7 @@
    "published": "2026-12-13T14:30:30-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/HA3n32I-5eo",
-    "views": 1209,
+    "views": 1210,
     "likes": 31,
     "stayed": 55.3,
     "avgView": 36
@@ -642,7 +649,7 @@
     "views": 2263
    },
    "length": null,
-   "total": 4664
+   "total": 4665
   },
   {
    "channel": "obh",
@@ -740,10 +747,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg1Hlo-yVu2/",
-    "views": 1563
+    "views": 1562
    },
    "length": null,
-   "total": 3143
+   "total": 3142
   }
  ],
  "history": [
@@ -2309,6 +2316,33 @@
     "followers": {
      "YouTube": 13,
      "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T14:20+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5019,
+     "TikTok": 804,
+     "Instagram": 8129
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 13643,
+     "TikTok": 34727,
+     "Instagram": 19962
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 12,
      "Instagram": 4
     }
    }
