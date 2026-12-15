@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:16:33+00:00",
+ "generatedAt": "2026-12-15T17:31:35+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-15T17:16:16.856Z",
-  "Instagram": "2026-12-15T17:16:25.410Z",
+  "TikTok": "2026-12-15T17:31:17.774Z",
+  "Instagram": "2026-12-15T17:31:26.353Z",
   "YouTube Studio": "2026-12-15T17:01:25.964Z"
  },
  "posts": [
@@ -104,7 +104,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg71eEvgh2P/",
    "when": "2026-12-14T11:00:00-05:00",
    "key": "ice",
-   "views": 1976
+   "views": 1977
   },
   {
    "id": "2026-12-14-1200-youtube",
@@ -145,7 +145,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
    "when": "2026-12-14T12:33:00-05:00",
    "key": "tree",
-   "views": 297
+   "views": 305
   },
   {
    "id": "2026-12-14-1400-youtube",
@@ -190,7 +190,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
    "key": "molasses",
-   "views": 193
+   "views": 194
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -235,7 +235,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 910
+   "views": 926
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -494,8 +494,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-15T11:23:00-05:00",
    "key": "honda",
-   "views": 119,
-   "likes": 5,
+   "views": 147,
+   "likes": 6,
    "comments": 0,
    "length": "02:11"
   },
@@ -510,7 +510,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
    "when": "2026-12-15T11:21:00-05:00",
    "key": "honda",
-   "views": 151
+   "views": 495
   },
   {
    "id": "2026-12-16-1600-youtube",
@@ -791,37 +791,37 @@
   {
    "id": "2026-12-15-1400-tiktok",
    "day": "2026-12-16",
-   "slot": "08:00",
+   "slot": "21:30",
    "platform": "TikTok",
    "video": "Fall through ice",
    "title": "If You Fall Through Ice: 1, 10, 1 🧊",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-16T08:00:00-05:00",
+   "when": "2026-12-16T21:30:00-05:00",
    "key": "ice"
   },
   {
    "id": "2026-12-15-repost-tree-tiktok",
    "day": "2026-12-17",
-   "slot": "08:00",
+   "slot": "21:30",
    "platform": "TikTok",
    "video": "Dry tree vs watered tree",
    "title": "They Tried 3 Times to Burn This Tree 🎄",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-17T08:00:00-05:00",
+   "when": "2026-12-17T21:30:00-05:00",
    "key": "tree"
   },
   {
    "id": "2026-12-15-repost-pipes-tiktok",
    "day": "2026-12-18",
-   "slot": "08:00",
+   "slot": "21:30",
    "platform": "TikTok",
    "video": "Frozen pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-18T08:00:00-05:00",
+   "when": "2026-12-18T21:30:00-05:00",
    "key": "pipes"
   }
  ],
