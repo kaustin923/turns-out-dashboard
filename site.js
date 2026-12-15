@@ -1,5 +1,5 @@
-// site.js: what both pages share. The light/dark switch (remembered in this browser; the system setting until it is
-// used) and the current tab. The theme is first applied by the one-line script in each page's <head>, before paint.
+// site.js: the light/dark switch, remembered in this browser (the system setting until it is used). The theme is first
+// applied by the one-line script in the page's <head>, before paint. Charts use CSS colours, so they follow at once.
 (() => {
   const root = document.documentElement;
   const sys = () => (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -13,13 +13,4 @@
     label();
   });
   label();
-  // tabs: index.html shows both channels, or one channel when the address ends in #obh or #turnsout
-  const mark = () => {
-    const page = location.pathname.endsWith("turnsout.html") ? "turnsout.html" : "index";
-    document.querySelectorAll(".tabs a").forEach((a) => {
-      const t = a.dataset.tab, on = page === "turnsout.html" ? t === "turnsout" : (location.hash === "#obh" ? t === "obh" : t === "both");
-      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
-    });
-  };
-  addEventListener("hashchange", mark); mark();
 })();

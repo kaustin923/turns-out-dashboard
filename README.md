@@ -1,8 +1,10 @@
-# Turns Out dashboard
+# Channel Desk (Turns Out and Okay But How)
 
-Live numbers, schedule and retrospective notes for the Turns Out channel (YouTube, TikTok and Instagram: @turnsoutminute).
-Page: https://kaustin923.github.io/turns-out-dashboard/
+Live numbers, every video, charts, the posting schedule and the retrospective notes for both channels.
+Page: https://kaustin923.github.io/turns-out-dashboard/ with tabs `#overview`, `#videos`, `#analytics`, `#soon`, `#notes`
+(add `/turnsout` or `/obh` for one channel, e.g. `#videos/obh`). `turnsout.html` and `analytics.html` redirect into it.
 
-- `youtube.json` on the `live-data` branch: YouTube views and likes, read from YouTube's public feed by `.github/workflows/youtube.yml` every 15 minutes.
-- `data.json`: the plan, every post and its links, TikTok and Instagram numbers, YouTube watch-through, and the notes. Written by the Social repo's `tools/dashboard/update.sh` on Kyle's Mac every 15 minutes.
-- The page's Refresh button re-reads both from GitHub. Nothing here needs a server or an AI.
+- `index.html`, `site.css`, `site.js` (theme), `app.js` (tabs, charts as plain SVG, findings worked out in the page).
+- `youtube.json` and `youtube-obh.json` on the `live-data` branch: YouTube views and likes, read from YouTube's public feed by `.github/workflows/youtube.yml` every 15 minutes.
+- `analytics.json`: both channels' videos with per-platform numbers, followers, the schedule (titles, times, platform, status), growth history and first-hours curves. `data.json`: Turns Out's posts and the retrospective notes. Both written by the Social repo's `tools/dashboard/update.sh` on Kyle's Mac every 15 minutes.
+- The page's Refresh button re-reads everything from GitHub. Nothing here needs a server or an AI.
