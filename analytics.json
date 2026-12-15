@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:07:26+00:00",
+ "generatedAt": "2026-12-15T11:16:58+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T11:01:18.299Z",
-    "Instagram": "2026-12-15T11:01:26.876Z",
+    "TikTok": "2026-12-15T11:16:16.999Z",
+    "Instagram": "2026-12-15T11:16:25.618Z",
     "YouTube Studio": "2026-12-15T11:01:27.076Z"
    },
    "upcoming": [
@@ -184,8 +184,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T11:03:51.926Z",
-    "Instagram": "2026-12-15T11:04:00.868Z",
+    "TikTok": "2026-12-15T11:16:49.084Z",
+    "Instagram": "2026-12-15T11:16:58.147Z",
     "YouTube Studio": "2026-12-15T11:04:01.069Z"
    },
    "upcoming": [
@@ -399,10 +399,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 586
+    "views": 593
    },
    "length": "00:38",
-   "total": 783
+   "total": 790
   },
   {
    "channel": "obh",
@@ -474,10 +474,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
-    "views": 269
+    "views": 271
    },
    "length": "00:31",
-   "total": 1495
+   "total": 1497
   },
   {
    "channel": "turnsout",
@@ -486,7 +486,7 @@
    "published": "2026-12-14T10:52:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/lqKZxvlUfV8",
-    "views": 1332,
+    "views": 1335,
     "likes": 15,
     "stayed": 65.2,
     "avgView": 31
@@ -502,7 +502,7 @@
     "views": 1971
    },
    "length": "00:44",
-   "total": 3303
+   "total": 3306
   },
   {
    "channel": "obh",
@@ -2004,6 +2004,33 @@
      "YouTube": 5010,
      "TikTok": 804,
      "Instagram": 7914
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 13413,
+     "TikTok": 34663,
+     "Instagram": 19947
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T11:16+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5013,
+     "TikTok": 804,
+     "Instagram": 7923
     },
     "followers": {
      "YouTube": 5,
