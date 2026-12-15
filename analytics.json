@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:46:59+00:00",
+ "generatedAt": "2026-12-15T14:10:14+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,30 +17,12 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T13:46:17.252Z",
-    "Instagram": "2026-12-15T13:46:25.948Z",
-    "YouTube Studio": "2026-12-15T13:01:26.040Z"
+    "TikTok": "2026-12-15T14:03:31.785Z",
+    "Instagram": "2026-12-15T14:03:40.446Z",
+    "YouTube Studio": "2026-12-15T14:03:40.662Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-15T08:00:00-05:00",
-     "platform": "YouTube",
-     "title": "To be made",
-     "status": "To be made"
-    },
-    {
-     "when": "2026-12-15T08:00:00-05:00",
-     "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made"
-    },
-    {
-     "when": "2026-12-15T08:00:00-05:00",
-     "platform": "Instagram",
-     "title": "To be made",
-     "status": "To be made"
-    },
-    {
      "when": "2026-12-15T12:00:00-05:00",
      "platform": "YouTube",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
@@ -165,6 +147,24 @@
      "platform": "Instagram",
      "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
      "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T08:00:00-05:00",
+     "platform": "YouTube",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T08:00:00-05:00",
+     "platform": "TikTok",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T08:00:00-05:00",
+     "platform": "Instagram",
+     "title": "To be made",
+     "status": "To be made"
     }
    ]
   },
@@ -184,43 +184,25 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T13:46:49.352Z",
-    "Instagram": "2026-12-15T13:46:58.999Z",
-    "YouTube Studio": "2026-12-15T13:04:00.328Z"
+    "TikTok": "2026-12-15T14:06:21.694Z",
+    "Instagram": "2026-12-15T14:06:31.075Z",
+    "YouTube Studio": "2026-12-15T14:06:31.264Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-15T09:00:00-05:00",
-     "platform": "YouTube",
-     "title": "Why Jacky Liang's Death Sent Marches to 60 Cities",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T09:00:00-05:00",
-     "platform": "TikTok",
-     "title": "Why Jacky Liang's Death Sent Marches to 60 Cities",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T09:00:00-05:00",
-     "platform": "Instagram",
-     "title": "Why Jacky Liang's Death Sent Marches to 60 Cities",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T12:15:00-05:00",
+     "when": "2026-12-15T09:14:00-05:00",
      "platform": "YouTube",
      "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T12:15:00-05:00",
+     "when": "2026-12-15T09:14:00-05:00",
      "platform": "TikTok",
      "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T12:15:00-05:00",
+     "when": "2026-12-15T09:14:00-05:00",
      "platform": "Instagram",
      "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
      "status": "Planned"
@@ -266,13 +248,38 @@
  ],
  "videos": [
   {
+   "channel": "obh",
+   "key": "news-liang",
+   "title": "Why Jacky Liang's Death Sent Marches to 60 Cities",
+   "published": "2026-12-15T09:01:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/7re8ariksUA",
+    "views": 0,
+    "likes": 0,
+    "stayed": null,
+    "avgView": 0
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@okay.but.how8",
+    "views": 1,
+    "likes": 0,
+    "comments": 0
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
+    "views": null
+   },
+   "length": "01:08",
+   "total": 1
+  },
+  {
    "channel": "turnsout",
    "key": "pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
    "published": "2026-12-14T19:30:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/c6BF-i-M1mQ",
-    "views": 1198,
+    "views": 1200,
     "likes": 11,
     "stayed": 60.8,
     "avgView": 25
@@ -288,7 +295,7 @@
     "views": 1556
    },
    "length": "00:37",
-   "total": 2754
+   "total": 2756
   },
   {
    "channel": "obh",
@@ -299,7 +306,7 @@
     "url": "https://youtube.com/shorts/maWIVsDGYIg",
     "views": 1200,
     "likes": 51,
-    "stayed": 71.8,
+    "stayed": 71.9,
     "avgView": 45
    },
    "TikTok": {
@@ -332,10 +339,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
-    "views": 1555
+    "views": 1556
    },
    "length": "00:39",
-   "total": 1762
+   "total": 1763
   },
   {
    "channel": "turnsout",
@@ -357,10 +364,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 751
+    "views": 769
    },
    "length": "00:38",
-   "total": 948
+   "total": 966
   },
   {
    "channel": "obh",
@@ -369,9 +376,9 @@
    "published": "2026-12-14T15:15:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/Ucp5NvOK-QY",
-    "views": 304,
+    "views": 315,
     "likes": 2,
-    "stayed": 54.8,
+    "stayed": 54.5,
     "avgView": 21
    },
    "TikTok": {
@@ -385,7 +392,7 @@
     "views": 2
    },
    "length": "00:46",
-   "total": 308
+   "total": 319
   },
   {
    "channel": "turnsout",
@@ -419,7 +426,7 @@
    "published": "2026-12-14T12:00:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/OCiB8cJmLyw",
-    "views": 1227,
+    "views": 1226,
     "likes": 15,
     "stayed": 56.3,
     "avgView": 25
@@ -432,10 +439,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
-    "views": 281
+    "views": 283
    },
    "length": "00:31",
-   "total": 1508
+   "total": 1509
   },
   {
    "channel": "turnsout",
@@ -471,7 +478,7 @@
     "url": "https://www.youtube.com/shorts/YiRkohyxjvc",
     "views": 1237,
     "likes": 14,
-    "stayed": 59.3,
+    "stayed": 59.4,
     "avgView": 48
    },
    "TikTok": {
@@ -496,7 +503,7 @@
     "url": "https://youtube.com/shorts/zfmKB54ni_Y",
     "views": 1256,
     "likes": 15,
-    "stayed": 54,
+    "stayed": null,
     "avgView": 36
    },
    "TikTok": {
@@ -519,7 +526,7 @@
    "published": "2026-12-13T22:00:08-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/YUHaE9XLXUM",
-    "views": 1462,
+    "views": 1470,
     "likes": 23,
     "stayed": 59.6,
     "avgView": 36
@@ -535,7 +542,7 @@
     "views": 1613
    },
    "length": "00:52",
-   "total": 3080
+   "total": 3088
   },
   {
    "channel": "obh",
@@ -557,10 +564,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg6RyKWRY8c/",
-    "views": 4062
+    "views": 4067
    },
    "length": "00:56",
-   "total": 5487
+   "total": 5492
   },
   {
    "channel": "obh",
@@ -576,16 +583,16 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7718919716558949645",
-    "views": 71,
-    "likes": 1,
-    "comments": 0
+    "views": 29,
+    "likes": null,
+    "comments": null
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg59NwOhGNH/",
     "views": 1416
    },
-   "length": "01:03",
-   "total": 2692
+   "length": null,
+   "total": 2650
   },
   {
    "channel": "obh",
@@ -621,7 +628,7 @@
     "url": "https://www.youtube.com/shorts/HA3n32I-5eo",
     "views": 1209,
     "likes": 31,
-    "stayed": 55.4,
+    "stayed": 55.3,
     "avgView": 36
    },
    "TikTok": {
@@ -2271,6 +2278,33 @@
      "YouTube": 13449,
      "TikTok": 34672,
      "Instagram": 19956
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T14:10+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5018,
+     "TikTok": 804,
+     "Instagram": 8120
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 13468,
+     "TikTok": 34631,
+     "Instagram": 19961
     },
     "followers": {
      "YouTube": 13,
