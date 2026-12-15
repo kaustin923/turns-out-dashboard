@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:16:59+00:00",
+ "generatedAt": "2026-12-15T09:31:58+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T09:16:17.732Z",
-    "Instagram": "2026-12-15T09:16:26.263Z",
+    "TikTok": "2026-12-15T09:31:17.158Z",
+    "Instagram": "2026-12-15T09:31:25.749Z",
     "YouTube Studio": "2026-12-15T09:01:25.916Z"
    },
    "upcoming": [
@@ -184,8 +184,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T09:16:50.218Z",
-    "Instagram": "2026-12-15T09:16:58.866Z",
+    "TikTok": "2026-12-15T09:31:49.020Z",
+    "Instagram": "2026-12-15T09:31:57.911Z",
     "YouTube Studio": "2026-12-15T09:04:00.209Z"
    },
    "upcoming": [
@@ -399,10 +399,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 519
+    "views": 532
    },
    "length": "00:38",
-   "total": 717
+   "total": 730
   },
   {
    "channel": "obh",
@@ -474,10 +474,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
-    "views": 265
+    "views": 267
    },
    "length": "00:31",
-   "total": 1491
+   "total": 1493
   },
   {
    "channel": "turnsout",
@@ -549,10 +549,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
-    "views": 1790
+    "views": 1791
    },
    "length": "00:40",
-   "total": 3251
+   "total": 3252
   },
   {
    "channel": "obh",
@@ -1815,6 +1815,33 @@
      "YouTube": 5011,
      "TikTok": 803,
      "Instagram": 6301
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 12947,
+     "TikTok": 34661,
+     "Instagram": 17715
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T09:31+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5011,
+     "TikTok": 803,
+     "Instagram": 6317
     },
     "followers": {
      "YouTube": 5,
