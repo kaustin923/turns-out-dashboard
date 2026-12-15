@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:32:03+00:00",
+ "generatedAt": "2026-12-15T19:47:04+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-15T19:31:17.699Z",
-    "Instagram": "2026-12-15T19:31:26.255Z",
+    "TikTok": "2026-12-15T19:46:18.096Z",
+    "Instagram": "2026-12-15T19:46:26.520Z",
     "YouTube Studio": "2026-12-15T19:01:26.846Z"
    },
    "upcoming": [
@@ -538,8 +538,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T19:31:53.105Z",
-    "Instagram": "2026-12-15T19:32:02.034Z",
+    "TikTok": "2026-12-15T19:46:54.508Z",
+    "Instagram": "2026-12-15T19:47:03.685Z",
     "YouTube Studio": "2026-12-15T19:04:34.471Z"
    },
    "upcoming": [
@@ -767,23 +767,23 @@
    "published": "2026-12-15T13:46:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/Jzg5lEoxhic",
-    "views": 208,
+    "views": 211,
     "likes": 7,
     "stayed": 57.8,
     "avgView": 81
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 135,
-    "likes": 6,
+    "views": 168,
+    "likes": 7,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
-    "views": 146
+    "views": 245
    },
    "length": "02:24",
-   "total": 489
+   "total": 624
   },
   {
    "channel": "turnsout",
@@ -805,10 +805,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
-    "views": 1711
+    "views": 1725
    },
    "length": "02:11",
-   "total": 2731
+   "total": 2745
   },
   {
    "channel": "obh",
@@ -849,7 +849,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 14000,
+    "views": 15000,
     "likes": 46,
     "comments": 0
    },
@@ -858,7 +858,7 @@
     "views": 189
    },
    "length": "01:08",
-   "total": 15589
+   "total": 16589
   },
   {
    "channel": "turnsout",
@@ -947,10 +947,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 971
+    "views": 975
    },
    "length": "00:38",
-   "total": 1168
+   "total": 1172
   },
   {
    "channel": "obh",
@@ -997,10 +997,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
-    "views": 211
+    "views": 212
    },
    "length": "02:05",
-   "total": 406
+   "total": 407
   },
   {
    "channel": "turnsout",
@@ -1062,10 +1062,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg7oIHRBgo8/",
-    "views": 2269
+    "views": 2270
    },
    "length": "00:50",
-   "total": 3520
+   "total": 3521
   },
   {
    "channel": "turnsout",
@@ -3638,6 +3638,45 @@
      "Instagram": null
     }
    }
+  },
+  {
+   "t": "2026-12-15T19:47+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 6041,
+     "TikTok": 1167,
+     "Instagram": 10357
+    },
+    "followers": {
+     "YouTube": 7,
+     "TikTok": 0,
+     "Instagram": 3
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 15249,
+     "TikTok": 49769,
+     "Instagram": 20170
+    },
+    "followers": {
+     "YouTube": 15,
+     "TikTok": 13,
+     "Instagram": 4
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": null,
+     "Instagram": null
+    }
+   }
   }
  ],
  "curves": {
@@ -4307,6 +4346,18 @@
     null,
     207,
     1797
+   ],
+   [
+    30.69,
+    1253,
+    null,
+    null
+   ],
+   [
+    30.7,
+    null,
+    207,
+    1797
    ]
   ],
   "turnsout:ice": [
@@ -4957,6 +5008,18 @@
     null,
     null,
     1978
+   ],
+   [
+    27.91,
+    1334,
+    null,
+    null
+   ],
+   [
+    27.92,
+    null,
+    null,
+    1978
    ]
   ],
   "turnsout:tree": [
@@ -5571,6 +5634,18 @@
     null,
     null,
     306
+   ],
+   [
+    26.77,
+    1218,
+    null,
+    null
+   ],
+   [
+    26.78,
+    null,
+    null,
+    306
    ]
   ],
   "turnsout:molasses": [
@@ -6179,6 +6254,18 @@
     null,
     195,
     211
+   ],
+   [
+    24.77,
+    0,
+    null,
+    null
+   ],
+   [
+    24.78,
+    null,
+    195,
+    212
    ]
   ],
   "turnsout:bulb": [
@@ -6787,6 +6874,18 @@
     null,
     196,
     971
+   ],
+   [
+    22.77,
+    1,
+    null,
+    null
+   ],
+   [
+    22.78,
+    null,
+    196,
+    975
    ]
   ],
   "turnsout:champagne": [
@@ -7365,6 +7464,18 @@
     null,
     207,
     1561
+   ],
+   [
+    20.77,
+    0,
+    null,
+    null
+   ],
+   [
+    20.78,
+    null,
+    207,
+    1561
    ]
   ],
   "turnsout:pipes": [
@@ -7907,6 +8018,18 @@
     null,
     null,
     1558
+   ],
+   [
+    19.27,
+    1199,
+    null,
+    null
+   ],
+   [
+    19.28,
+    null,
+    null,
+    1558
    ]
   ],
   "turnsout:honda": [
@@ -8071,6 +8194,18 @@
     null,
     194,
     1711
+   ],
+   [
+    3.76,
+    769,
+    null,
+    null
+   ],
+   [
+    3.77,
+    null,
+    194,
+    1725
    ]
   ],
   "turnsout:knox": [
@@ -8115,6 +8250,18 @@
     null,
     135,
     146
+   ],
+   [
+    1.01,
+    211,
+    null,
+    null
+   ],
+   [
+    1.02,
+    null,
+    168,
+    245
    ]
   ],
   "obh:old-bergen": [
@@ -8198,6 +8345,12 @@
    ],
    [
     49.53,
+    1335,
+    159,
+    1539
+   ],
+   [
+    49.78,
     1335,
     159,
     1539
@@ -8287,6 +8440,12 @@
     1266,
     474,
     1598
+   ],
+   [
+    51.28,
+    1266,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -8370,6 +8529,12 @@
    ],
    [
     45.03,
+    1231,
+    29,
+    1418
+   ],
+   [
+    45.28,
     1231,
     29,
     1418
@@ -8459,6 +8624,12 @@
     36,
     674,
     1972
+   ],
+   [
+    46.78,
+    36,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -8542,6 +8713,12 @@
    ],
    [
     23.28,
+    354,
+    0,
+    null
+   ],
+   [
+    23.53,
     354,
     0,
     null
@@ -8631,6 +8808,12 @@
     1218,
     1192,
     2264
+   ],
+   [
+    48.28,
+    1218,
+    1192,
+    2264
    ]
   ],
   "obh:old-owl": [
@@ -8714,6 +8897,12 @@
    ],
    [
     40.53,
+    1472,
+    7,
+    1613
+   ],
+   [
+    40.78,
     1472,
     7,
     1613
@@ -8803,6 +8992,12 @@
     1241,
     10,
     2269
+   ],
+   [
+    29.78,
+    1241,
+    10,
+    2270
    ]
   ],
   "obh:old-snow": [
@@ -8886,6 +9081,12 @@
    ],
    [
     42.03,
+    1417,
+    9,
+    4077
+   ],
+   [
+    42.28,
     1417,
     9,
     4077
@@ -8975,6 +9176,12 @@
     1412,
     31700,
     1663
+   ],
+   [
+    52.78,
+    1412,
+    31700,
+    1663
    ]
   ],
   "obh:plow": [
@@ -9058,6 +9265,12 @@
    ],
    [
     20.28,
+    1252,
+    171,
+    null
+   ],
+   [
+    20.53,
     1252,
     171,
     null
@@ -9159,6 +9372,12 @@
     1400,
     14000,
     189
+   ],
+   [
+    5.77,
+    1400,
+    15000,
+    189
    ]
   ],
   "obh:news-worldcup": [
@@ -9254,6 +9473,12 @@
    ],
    [
     5.27,
+    252,
+    126,
+    3
+   ],
+   [
+    5.52,
     252,
     126,
     3
