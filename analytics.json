@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:38:30+00:00",
+ "generatedAt": "2026-12-15T00:52:28+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,9 +17,9 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T00:32:40.517Z",
-    "Instagram": "2026-12-15T00:32:49.184Z",
-    "YouTube Studio": "2026-12-15T00:32:49.292Z"
+    "TikTok": "2026-12-15T00:46:18.412Z",
+    "Instagram": "2026-12-15T00:46:26.897Z",
+    "YouTube Studio": "2026-12-15T00:46:27.035Z"
    },
    "upcoming": [
     {
@@ -184,9 +184,9 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T00:34:57.533Z",
-    "Instagram": "2026-12-15T00:35:06.040Z",
-    "YouTube Studio": "2026-12-15T00:35:06.153Z"
+    "TikTok": "2026-12-15T00:48:52.806Z",
+    "Instagram": "2026-12-15T00:49:01.325Z",
+    "YouTube Studio": "2026-12-15T00:49:01.642Z"
    },
    "upcoming": [
     {
@@ -248,10 +248,10 @@
    "published": "2026-12-14T19:30:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/c6BF-i-M1mQ",
-    "views": null,
-    "likes": null,
-    "stayed": null,
-    "avgView": null
+    "views": 37,
+    "likes": 0,
+    "stayed": 28.6,
+    "avgView": 22
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
@@ -264,7 +264,7 @@
     "views": 0
    },
    "length": "00:37",
-   "total": 0
+   "total": 37
   },
   {
    "channel": "obh",
@@ -280,13 +280,13 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 63,
-    "likes": 1,
+    "views": 105,
+    "likes": 4,
     "comments": 0
    },
    "Instagram": null,
    "length": "01:15",
-   "total": 63
+   "total": 105
   },
   {
    "channel": "turnsout",
@@ -302,16 +302,16 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 205,
+    "views": 206,
     "likes": 9,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
-    "views": 600
+    "views": 722
    },
    "length": "00:39",
-   "total": 805
+   "total": 928
   },
   {
    "channel": "turnsout",
@@ -333,10 +333,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 359
+    "views": 4
    },
    "length": "00:38",
-   "total": 556
+   "total": 201
   },
   {
    "channel": "obh",
@@ -345,10 +345,10 @@
    "published": "2026-12-14T15:15:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/Ucp5NvOK-QY",
-    "views": 3,
+    "views": 5,
     "likes": 1,
-    "stayed": 50,
-    "avgView": 44
+    "stayed": 75,
+    "avgView": 21
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719255938623933710",
@@ -361,7 +361,7 @@
     "views": 1
    },
    "length": "00:46",
-   "total": 4
+   "total": 6
   },
   {
    "channel": "turnsout",
@@ -422,7 +422,7 @@
     "url": "https://youtube.com/shorts/lqKZxvlUfV8",
     "views": 1300,
     "likes": 15,
-    "stayed": 65.1,
+    "stayed": 65.2,
     "avgView": 31
    },
    "TikTok": {
@@ -483,10 +483,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
-    "views": 380
+    "views": 392
    },
    "length": "00:40",
-   "total": 1813
+   "total": 1825
   },
   {
    "channel": "obh",
@@ -520,7 +520,7 @@
    "published": "2026-12-13T20:30:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/O8eb3Z-GFBw",
-    "views": 1405,
+    "views": 1407,
     "likes": 45,
     "stayed": 63.8,
     "avgView": 47
@@ -533,10 +533,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg6RyKWRY8c/",
-    "views": 4030
+    "views": 4032
    },
    "length": "00:56",
-   "total": 5441
+   "total": 5445
   },
   {
    "channel": "obh",
@@ -620,9 +620,9 @@
    "published": "2026-12-13T13:00:16-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/Mz9JVhGb5wo",
-    "views": 1169,
+    "views": 1170,
     "likes": 25,
-    "stayed": 57.9,
+    "stayed": 57.8,
     "avgView": 30
    },
    "TikTok": {
@@ -636,7 +636,7 @@
     "views": 1537
    },
    "length": null,
-   "total": 2865
+   "total": 2866
   },
   {
    "channel": "obh",
@@ -789,6 +789,33 @@
      "YouTube": 7953,
      "TikTok": 34524,
      "Instagram": 19876
+    },
+    "followers": {
+     "YouTube": 9,
+     "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T00:52+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 3782,
+     "TikTok": 794,
+     "Instagram": 3483
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 7958,
+     "TikTok": 34566,
+     "Instagram": 19878
     },
     "followers": {
      "YouTube": 9,
