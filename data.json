@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:31:32+00:00",
+ "generatedAt": "2026-12-15T15:46:32+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-15T15:31:17.140Z",
-  "Instagram": "2026-12-15T15:31:25.748Z",
+  "TikTok": "2026-12-15T15:46:17.460Z",
+  "Instagram": "2026-12-15T15:46:26.218Z",
   "YouTube Studio": "2026-12-15T15:01:26.402Z"
  },
  "posts": [
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 856
+   "views": 866
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -288,7 +288,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
    "when": "2026-12-14T18:04:00-05:00",
    "key": "champagne",
-   "views": 1559
+   "views": 1560
   },
   {
    "id": "2026-12-14-1930-youtube",
@@ -336,111 +336,75 @@
    "views": 1557
   },
   {
-   "id": "2026-12-15-0800-youtube",
-   "day": "2026-12-15",
-   "slot": "08:00",
-   "platform": "YouTube",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
-   "url": "",
-   "when": "2026-12-15T08:00:00-05:00",
-   "key": "new"
-  },
-  {
-   "id": "2026-12-15-0800-tiktok",
-   "day": "2026-12-15",
-   "slot": "08:00",
-   "platform": "TikTok",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
-   "url": "",
-   "when": "2026-12-15T08:00:00-05:00",
-   "key": "new"
-  },
-  {
-   "id": "2026-12-15-0800-instagram",
-   "day": "2026-12-15",
-   "slot": "08:00",
-   "platform": "Instagram",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
-   "url": "",
-   "when": "2026-12-15T08:00:00-05:00",
-   "key": "new"
-  },
-  {
    "id": "2026-12-15-1200-youtube",
    "day": "2026-12-15",
-   "slot": "12:00",
+   "slot": "13:45",
    "platform": "YouTube",
    "video": "Knox Mine",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-15T12:00:00-05:00",
+   "when": "2026-12-15T13:45:00-05:00",
    "key": "knox"
   },
   {
    "id": "2026-12-15-1200-tiktok",
    "day": "2026-12-15",
-   "slot": "12:00",
+   "slot": "13:45",
    "platform": "TikTok",
    "video": "Knox Mine",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-15T12:00:00-05:00",
+   "when": "2026-12-15T13:45:00-05:00",
    "key": "knox"
   },
   {
    "id": "2026-12-15-1200-instagram",
    "day": "2026-12-15",
-   "slot": "12:00",
+   "slot": "13:45",
    "platform": "Instagram",
    "video": "Knox Mine",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-15T12:00:00-05:00",
+   "when": "2026-12-15T13:45:00-05:00",
    "key": "knox"
   },
   {
    "id": "2026-12-15-1600-youtube",
    "day": "2026-12-15",
-   "slot": "16:00",
+   "slot": "16:30",
    "platform": "YouTube",
    "video": "SS Eastland",
    "title": "Twice He Pulled the Ship Back Level 🚢",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-15T16:00:00-05:00",
+   "when": "2026-12-15T16:30:00-05:00",
    "key": "eastland"
   },
   {
    "id": "2026-12-15-1600-tiktok",
    "day": "2026-12-15",
-   "slot": "16:00",
+   "slot": "16:30",
    "platform": "TikTok",
    "video": "SS Eastland",
    "title": "Twice He Pulled the Ship Back Level 🚢",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-15T16:00:00-05:00",
+   "when": "2026-12-15T16:30:00-05:00",
    "key": "eastland"
   },
   {
    "id": "2026-12-15-1600-instagram",
    "day": "2026-12-15",
-   "slot": "16:00",
+   "slot": "16:30",
    "platform": "Instagram",
    "video": "SS Eastland",
    "title": "Twice He Pulled the Ship Back Level 🚢",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-15T16:00:00-05:00",
+   "when": "2026-12-15T16:30:00-05:00",
    "key": "eastland"
   },
   {
@@ -517,38 +481,38 @@
   },
   {
    "id": "2026-12-16-1200-youtube",
-   "day": "2026-12-16",
-   "slot": "12:00",
+   "day": "2026-12-15",
+   "slot": "10:55",
    "platform": "YouTube",
    "video": "Honda Point",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-16T12:00:00-05:00",
+   "when": "2026-12-15T10:55:00-05:00",
    "key": "honda"
   },
   {
    "id": "2026-12-16-1200-tiktok",
-   "day": "2026-12-16",
-   "slot": "12:00",
+   "day": "2026-12-15",
+   "slot": "10:55",
    "platform": "TikTok",
    "video": "Honda Point",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-16T12:00:00-05:00",
+   "when": "2026-12-15T10:55:00-05:00",
    "key": "honda"
   },
   {
    "id": "2026-12-16-1200-instagram",
-   "day": "2026-12-16",
-   "slot": "12:00",
+   "day": "2026-12-15",
+   "slot": "10:55",
    "platform": "Instagram",
    "video": "Honda Point",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-16T12:00:00-05:00",
+   "when": "2026-12-15T10:55:00-05:00",
    "key": "honda"
   },
   {
@@ -938,22 +902,5 @@
    "evidence": "Molasses was the only long one today and YouTube never showed it"
   }
  ],
- "needs": [
-  {
-   "item": "Listen to the new sound mixes",
-   "why": "In \"Social - watch these/New sound mixes\" in Downloads: the same seven videos, each with its own instruments. Claude cannot hear them; say if they are better and they become the versions that get posted."
-  },
-  {
-   "item": "Say if the AI label should stay on",
-   "why": "Every upload is marked as AI-made on YouTube, TikTok and Instagram (the narration is an AI voice and the pictures are code Claude wrote). Say \"no AI label\" to change it."
-  },
-  {
-   "item": "Ashtabula: shorter ending or the longer one?",
-   "why": "The current cut leaves out the deaths of Collins and Stone; an older cut keeps them. It posts December 29."
-  },
-  {
-   "item": "Next story: Knox Mine (1959)",
-   "why": "Script drafted and through one blind listener round; being reworked before pictures are built. Say if you want a different next story."
-  }
- ]
+ "needs": []
 }

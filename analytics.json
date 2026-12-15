@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:31:59+00:00",
+ "generatedAt": "2026-12-15T15:46:59+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,43 +17,61 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T15:31:17.140Z",
-    "Instagram": "2026-12-15T15:31:25.748Z",
+    "TikTok": "2026-12-15T15:46:17.460Z",
+    "Instagram": "2026-12-15T15:46:26.218Z",
     "YouTube Studio": "2026-12-15T15:01:26.402Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-15T12:00:00-05:00",
+     "when": "2026-12-15T10:55:00-05:00",
+     "platform": "YouTube",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T10:55:00-05:00",
+     "platform": "TikTok",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T10:55:00-05:00",
+     "platform": "Instagram",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T13:45:00-05:00",
      "platform": "YouTube",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T12:00:00-05:00",
+     "when": "2026-12-15T13:45:00-05:00",
      "platform": "TikTok",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T12:00:00-05:00",
+     "when": "2026-12-15T13:45:00-05:00",
      "platform": "Instagram",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T16:00:00-05:00",
+     "when": "2026-12-15T16:30:00-05:00",
      "platform": "YouTube",
      "title": "Twice He Pulled the Ship Back Level 🚢",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T16:00:00-05:00",
+     "when": "2026-12-15T16:30:00-05:00",
      "platform": "TikTok",
      "title": "Twice He Pulled the Ship Back Level 🚢",
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T16:00:00-05:00",
+     "when": "2026-12-15T16:30:00-05:00",
      "platform": "Instagram",
      "title": "Twice He Pulled the Ship Back Level 🚢",
      "status": "Planned"
@@ -98,24 +116,6 @@
      "when": "2026-12-16T08:00:00-05:00",
      "platform": "TikTok",
      "title": "If You Fall Through Ice: 1, 10, 1 🧊",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T12:00:00-05:00",
-     "platform": "YouTube",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T12:00:00-05:00",
-     "platform": "TikTok",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T12:00:00-05:00",
-     "platform": "Instagram",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
      "status": "Planned"
     },
     {
@@ -170,31 +170,31 @@
    "schedule": [
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T08:00:00-05:00",
+     "when": "2026-12-15T10:55:00-05:00",
      "platform": "YouTube",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T08:00:00-05:00",
+     "when": "2026-12-15T10:55:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T08:00:00-05:00",
+     "when": "2026-12-15T10:55:00-05:00",
      "platform": "Instagram",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T12:00:00-05:00",
+     "when": "2026-12-15T13:45:00-05:00",
      "platform": "YouTube",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
      "status": "Planned",
@@ -202,7 +202,7 @@
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T12:00:00-05:00",
+     "when": "2026-12-15T13:45:00-05:00",
      "platform": "TikTok",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
      "status": "Planned",
@@ -210,7 +210,7 @@
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T12:00:00-05:00",
+     "when": "2026-12-15T13:45:00-05:00",
      "platform": "Instagram",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
      "status": "Planned",
@@ -218,7 +218,7 @@
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T16:00:00-05:00",
+     "when": "2026-12-15T16:30:00-05:00",
      "platform": "YouTube",
      "title": "Twice He Pulled the Ship Back Level 🚢",
      "status": "Planned",
@@ -226,7 +226,7 @@
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T16:00:00-05:00",
+     "when": "2026-12-15T16:30:00-05:00",
      "platform": "TikTok",
      "title": "Twice He Pulled the Ship Back Level 🚢",
      "status": "Planned",
@@ -234,7 +234,7 @@
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T16:00:00-05:00",
+     "when": "2026-12-15T16:30:00-05:00",
      "platform": "Instagram",
      "title": "Twice He Pulled the Ship Back Level 🚢",
      "status": "Planned",
@@ -294,30 +294,6 @@
      "platform": "Instagram",
      "title": "To be made",
      "status": "To be made",
-     "url": null
-    },
-    {
-     "day": "2026-12-16",
-     "when": "2026-12-16T12:00:00-05:00",
-     "platform": "YouTube",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned",
-     "url": null
-    },
-    {
-     "day": "2026-12-16",
-     "when": "2026-12-16T12:00:00-05:00",
-     "platform": "TikTok",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned",
-     "url": null
-    },
-    {
-     "day": "2026-12-16",
-     "when": "2026-12-16T12:00:00-05:00",
-     "platform": "Instagram",
-     "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
-     "status": "Planned",
      "url": null
     },
     {
@@ -517,7 +493,7 @@
   {
    "id": "obh",
    "name": "Okay But How",
-   "angle": "This week, one person: true stories from the news",
+   "angle": "This week's big story, explained",
    "links": {
     "YouTube": "https://www.youtube.com/@okaybuthowstudio",
     "TikTok": "https://www.tiktok.com/@okay.but.how8",
@@ -530,11 +506,29 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T15:31:50.032Z",
-    "Instagram": "2026-12-15T15:31:58.729Z",
+    "TikTok": "2026-12-15T15:46:49.445Z",
+    "Instagram": "2026-12-15T15:46:58.812Z",
     "YouTube Studio": "2026-12-15T15:04:05.823Z"
    },
    "upcoming": [
+    {
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Planned"
+    },
     {
      "when": "2026-12-16T09:00:00-05:00",
      "platform": "YouTube",
@@ -622,6 +616,30 @@
      "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-ObHQyVZ8/"
     },
     {
+     "day": "2026-12-15",
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-15",
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-15",
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Samsung Paid 3x for Phone Memory This Year 📱",
+     "status": "Planned",
+     "url": null
+    },
+    {
      "day": "2026-12-16",
      "when": "2026-12-16T09:00:00-05:00",
      "platform": "YouTube",
@@ -680,7 +698,7 @@
    "published": "2026-12-15T09:16:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/ZcF-T-JHDAY",
-    "views": 172,
+    "views": 178,
     "likes": 4,
     "stayed": 42.9,
     "avgView": 34
@@ -696,7 +714,7 @@
     "views": 0
    },
    "length": "00:56",
-   "total": 286
+   "total": 292
   },
   {
    "channel": "obh",
@@ -705,23 +723,23 @@
    "published": "2026-12-15T09:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
-    "views": 594,
-    "likes": 22,
+    "views": 690,
+    "likes": 27,
     "stayed": 55.9,
     "avgView": 46
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 1142,
-    "likes": 9,
+    "views": 2404,
+    "likes": 10,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 139
+    "views": 144
    },
    "length": "01:08",
-   "total": 1875
+   "total": 3238
   },
   {
    "channel": "turnsout",
@@ -730,7 +748,7 @@
    "published": "2026-12-14T19:30:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/c6BF-i-M1mQ",
-    "views": 1200,
+    "views": 1202,
     "likes": 11,
     "stayed": 60.8,
     "avgView": 25
@@ -746,7 +764,7 @@
     "views": 1557
    },
    "length": "00:37",
-   "total": 2757
+   "total": 2759
   },
   {
    "channel": "obh",
@@ -790,10 +808,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
-    "views": 1559
+    "views": 1560
    },
    "length": "00:39",
-   "total": 1766
+   "total": 1767
   },
   {
    "channel": "turnsout",
@@ -815,10 +833,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 856
+    "views": 866
    },
    "length": "00:38",
-   "total": 1053
+   "total": 1063
   },
   {
    "channel": "obh",
@@ -2952,6 +2970,33 @@
      "Instagram": 4
     }
    }
+  },
+  {
+   "t": "2026-12-15T15:46+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5027,
+     "TikTok": 804,
+     "Instagram": 8233
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 14342,
+     "TikTok": 37157,
+     "Instagram": 20114
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 12,
+     "Instagram": 4
+    }
+   }
   }
  ],
  "curves": {
@@ -3441,6 +3486,18 @@
     null,
     206,
     1796
+   ],
+   [
+    26.69,
+    1257,
+    null,
+    null
+   ],
+   [
+    26.7,
+    null,
+    206,
+    1796
    ]
   ],
   "turnsout:ice": [
@@ -3911,6 +3968,18 @@
     null,
     0,
     1973
+   ],
+   [
+    23.91,
+    1337,
+    null,
+    null
+   ],
+   [
+    23.92,
+    null,
+    0,
+    1973
    ]
   ],
   "turnsout:tree": [
@@ -4363,6 +4432,18 @@
     null,
     0,
     289
+   ],
+   [
+    22.77,
+    1230,
+    null,
+    null
+   ],
+   [
+    22.78,
+    null,
+    0,
+    289
    ]
   ],
   "turnsout:molasses": [
@@ -4806,6 +4887,18 @@
    ],
    [
     20.53,
+    null,
+    195,
+    192
+   ],
+   [
+    20.77,
+    0,
+    null,
+    null
+   ],
+   [
+    20.78,
     null,
     195,
     192
@@ -5255,6 +5348,18 @@
     null,
     196,
     856
+   ],
+   [
+    18.77,
+    1,
+    null,
+    null
+   ],
+   [
+    18.78,
+    null,
+    196,
+    866
    ]
   ],
   "turnsout:champagne": [
@@ -5671,6 +5776,18 @@
     null,
     207,
     1559
+   ],
+   [
+    16.77,
+    0,
+    null,
+    null
+   ],
+   [
+    16.78,
+    null,
+    207,
+    1560
    ]
   ],
   "turnsout:pipes": [
@@ -6051,6 +6168,18 @@
     null,
     0,
     1557
+   ],
+   [
+    15.27,
+    1198,
+    null,
+    null
+   ],
+   [
+    15.28,
+    null,
+    0,
+    1557
    ]
   ],
   "obh:old-bergen": [
@@ -6062,6 +6191,12 @@
    ],
    [
     45.53,
+    1336,
+    159,
+    1539
+   ],
+   [
+    45.78,
     1336,
     159,
     1539
@@ -6079,6 +6214,12 @@
     1267,
     474,
     1598
+   ],
+   [
+    47.28,
+    1267,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -6090,6 +6231,12 @@
    ],
    [
     41.03,
+    1230,
+    29,
+    1418
+   ],
+   [
+    41.28,
     1230,
     29,
     1418
@@ -6107,6 +6254,12 @@
     36,
     674,
     1972
+   ],
+   [
+    42.77,
+    36,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -6118,6 +6271,12 @@
    ],
    [
     19.28,
+    270,
+    0,
+    null
+   ],
+   [
+    19.53,
     270,
     0,
     null
@@ -6135,6 +6294,12 @@
     1213,
     1192,
     2264
+   ],
+   [
+    44.27,
+    1213,
+    1192,
+    2264
    ]
   ],
   "obh:old-owl": [
@@ -6146,6 +6311,12 @@
    ],
    [
     36.53,
+    1470,
+    7,
+    1613
+   ],
+   [
+    36.78,
     1470,
     7,
     1613
@@ -6163,6 +6334,12 @@
     1237,
     10,
     2265
+   ],
+   [
+    25.78,
+    1237,
+    10,
+    2265
    ]
   ],
   "obh:old-snow": [
@@ -6174,6 +6351,12 @@
    ],
    [
     38.03,
+    1418,
+    9,
+    4075
+   ],
+   [
+    38.28,
     1418,
     9,
     4075
@@ -6191,6 +6374,12 @@
     1413,
     31700,
     1663
+   ],
+   [
+    48.78,
+    1413,
+    31700,
+    1663
    ]
   ],
   "obh:plow": [
@@ -6202,6 +6391,12 @@
    ],
    [
     16.28,
+    1222,
+    167,
+    null
+   ],
+   [
+    16.53,
     1222,
     167,
     null
@@ -6219,6 +6414,12 @@
     594,
     1142,
     139
+   ],
+   [
+    1.77,
+    690,
+    2404,
+    144
    ]
   ],
   "obh:news-worldcup": [
@@ -6231,6 +6432,12 @@
    [
     1.27,
     172,
+    114,
+    0
+   ],
+   [
+    1.52,
+    178,
     114,
     0
    ]
