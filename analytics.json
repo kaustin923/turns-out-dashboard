@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:08:05+00:00",
+ "generatedAt": "2026-12-15T15:17:01+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T15:01:17.624Z",
-    "Instagram": "2026-12-15T15:01:26.231Z",
+    "TikTok": "2026-12-15T15:16:18.077Z",
+    "Instagram": "2026-12-15T15:16:26.765Z",
     "YouTube Studio": "2026-12-15T15:01:26.402Z"
    },
    "upcoming": [
@@ -184,8 +184,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T15:03:56.844Z",
-    "Instagram": "2026-12-15T15:04:05.642Z",
+    "TikTok": "2026-12-15T15:16:51.883Z",
+    "Instagram": "2026-12-15T15:17:00.930Z",
     "YouTube Studio": "2026-12-15T15:04:05.823Z"
    },
    "upcoming": [
@@ -243,7 +243,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 109,
+    "views": 112,
     "likes": 2,
     "comments": 0
    },
@@ -252,7 +252,7 @@
     "views": 0
    },
    "length": "00:56",
-   "total": 281
+   "total": 284
   },
   {
    "channel": "obh",
@@ -262,22 +262,22 @@
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
     "views": 528,
-    "likes": 14,
+    "likes": 17,
     "stayed": 55.9,
     "avgView": 46
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 278,
+    "views": 535,
     "likes": 8,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 113
+    "views": 123
    },
    "length": "01:08",
-   "total": 919
+   "total": 1186
   },
   {
    "channel": "turnsout",
@@ -371,10 +371,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 824
+    "views": 847
    },
    "length": "00:38",
-   "total": 1021
+   "total": 1044
   },
   {
    "channel": "obh",
@@ -2420,6 +2420,33 @@
      "YouTube": 14174,
      "TikTok": 35026,
      "Instagram": 20081
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 12,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T15:17+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5022,
+     "TikTok": 804,
+     "Instagram": 8208
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 14174,
+     "TikTok": 35286,
+     "Instagram": 20091
     },
     "followers": {
      "YouTube": 13,
