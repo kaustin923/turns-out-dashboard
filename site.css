@@ -1,4 +1,4 @@
-/* Channel Desk: one page, five tabs (Overview, Videos, Analytics, Coming soon, Notes) for Turns Out and Okay But How.
+/* Channel Desk: one page, six tabs (Overview, Videos, Analytics, Coming soon, Notes, Links) for Turns Out, Okay But How and Do I Have To?.
    Type: Fraunces for headings and big numbers, Instrument Sans for everything else.
    Colour: one hue per channel (Turns Out amber, Okay But How violet) and one per platform (YouTube orange, TikTok aqua,
    Instagram blue). Both sets were checked with the dataviz palette validator in light and dark (colour-blind separation,
@@ -7,7 +7,7 @@
   --bg: #f5f3ee; --panel: #fffdf9; --panel-2: #f2eee6; --fg: #1a1712; --fg-2: #52514e; --muted: #77736b; --line: #e6e0d5;
   --grid: #e1e0d9; --axis: #c3c2b7;
   --mast: #181510; --mast-fg: #f6f1e7; --mast-muted: #b9b0a2; --mast-line: #3a342b;
-  --to: #eda100; --obh: #6250d6;
+  --to: #eda100; --obh: #6250d6; --dih: #11998b;
   --yt: #eb6834; --tt: #1baf7a; --ig: #2a78d6;
   --good: #0ca30c; --warning: #fab219; --serious: #ec835a; --critical: #d03b3b; --good-ink: #006300;
   --accent: #ffc93c;
@@ -22,7 +22,7 @@
     --bg: #111110; --panel: #1b1a17; --panel-2: #24221e; --fg: #f2eee6; --fg-2: #c3c2b7; --muted: #9b968c; --line: #312d27;
     --grid: #2c2c2a; --axis: #45433e;
     --mast: #0b0a09; --mast-line: #2c2822; --mast-muted: #a8a094;
-    --to: #c98500; --obh: #9085e9;
+    --to: #c98500; --obh: #9085e9; --dih: #1fb3a3;
     --yt: #d95926; --tt: #199e70; --ig: #3987e5;
     --good-ink: #2fc02f;
     --shadow: 0 1px 2px rgb(0 0 0 / 30%);
@@ -33,7 +33,7 @@
   --bg: #111110; --panel: #1b1a17; --panel-2: #24221e; --fg: #f2eee6; --fg-2: #c3c2b7; --muted: #9b968c; --line: #312d27;
   --grid: #2c2c2a; --axis: #45433e;
   --mast: #0b0a09; --mast-line: #2c2822; --mast-muted: #a8a094;
-  --to: #c98500; --obh: #9085e9;
+  --to: #c98500; --obh: #9085e9; --dih: #1fb3a3;
   --yt: #d95926; --tt: #199e70; --ig: #3987e5;
   --good-ink: #2fc02f;
   --shadow: 0 1px 2px rgb(0 0 0 / 30%);
@@ -98,7 +98,7 @@ main { display: flex; flex-direction: column; gap: 20px; padding-block: 20px 56p
 @media (max-width: 920px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
 
 .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none; vertical-align: 0; }
-.dot.to { background: var(--to); } .dot.obh { background: var(--obh); } .dot.dih { background: transparent; box-shadow: inset 0 0 0 2px var(--muted); }
+.dot.to { background: var(--to); } .dot.obh { background: var(--obh); } .dot.dih { background: var(--dih); }
 .dot.yt { background: var(--yt); } .dot.tt { background: var(--tt); } .dot.ig { background: var(--ig); }
 
 /* headline tiles */
@@ -118,7 +118,7 @@ main { display: flex; flex-direction: column; gap: 20px; padding-block: 20px 56p
 
 /* channel cards with the profile links */
 .chcard { display: flex; flex-direction: column; gap: 14px; border-top: 4px solid var(--line); }
-.chcard.to { border-top-color: var(--to); } .chcard.obh { border-top-color: var(--obh); } .chcard.dih { border-top-style: dashed; border-top-color: var(--axis); }
+.chcard.to { border-top-color: var(--to); } .chcard.obh { border-top-color: var(--obh); } .chcard.dih { border-top-color: var(--dih); }
 .chcard .chtop { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .chname { font: 600 24px/1.1 var(--display); margin: 0; display: flex; align-items: center; gap: 8px; }
 .angle { color: var(--muted); font-size: 13.5px; margin: 0; }
@@ -287,10 +287,10 @@ a.chip:hover { border-color: var(--fg-2); }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 
 /* series colours for SVG marks and legends (classes, so a theme switch recolours without redrawing) */
-.f-to { fill: var(--to); } .f-obh { fill: var(--obh); } .f-yt { fill: var(--yt); } .f-tt { fill: var(--tt); } .f-ig { fill: var(--ig); }
-.st-to { stroke: var(--to); } .st-obh { stroke: var(--obh); } .st-yt { stroke: var(--yt); } .st-tt { stroke: var(--tt); } .st-ig { stroke: var(--ig); }
-.bg-to { background: var(--to); } .bg-obh { background: var(--obh); } .bg-yt { background: var(--yt); } .bg-tt { background: var(--tt); } .bg-ig { background: var(--ig); }
-.chart tspan.chm-to { fill: var(--to); } .chart tspan.chm-obh { fill: var(--obh); }
+.f-to { fill: var(--to); } .f-obh { fill: var(--obh); } .f-dih { fill: var(--dih); } .f-yt { fill: var(--yt); } .f-tt { fill: var(--tt); } .f-ig { fill: var(--ig); }
+.st-to { stroke: var(--to); } .st-obh { stroke: var(--obh); } .st-dih { stroke: var(--dih); } .st-yt { stroke: var(--yt); } .st-tt { stroke: var(--tt); } .st-ig { stroke: var(--ig); }
+.bg-to { background: var(--to); } .bg-obh { background: var(--obh); } .bg-dih { background: var(--dih); } .bg-yt { background: var(--yt); } .bg-tt { background: var(--tt); } .bg-ig { background: var(--ig); }
+.chart tspan.chm-to { fill: var(--to); } .chart tspan.chm-obh { fill: var(--obh); } .chart tspan.chm-dih { fill: var(--dih); }
 .kpi b { white-space: nowrap; }
 .grid-3 .plinks { grid-template-columns: 1fr; gap: 6px; }
 .grid-3 .plink { padding: 8px 10px; }
@@ -314,3 +314,27 @@ a.chip:hover { border-color: var(--fg-2); }
 }
 @media (max-width: 640px) { .slot { grid-template-columns: 1fr; gap: 2px; } }
 @media (max-width: 640px) { .tiles .tile:last-child:nth-child(odd) { grid-column: span 2; } }
+
+/* Links tab: big labelled buttons, a group per channel; the creator page sits under each profile */
+.lhint { margin: 0 0 16px; }
+.lgroups { display: grid; gap: 20px; }
+.lgroup .lgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .lgroup .lgrid { grid-template-columns: 1fr; } }
+.lcol { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.lbtn { display: flex; align-items: center; gap: 12px; padding: 14px 16px; min-height: 64px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel); text-decoration: none; color: var(--fg); min-width: 0; }
+.lbtn:hover { border-color: var(--fg-2); }
+.lbtn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.lbtn .ico { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; flex: none; color: #fff; background: var(--fg-2); }
+.lbtn .ico svg { width: 20px; height: 20px; fill: currentColor; }
+.lbtn.yt .ico { background: var(--yt); } .lbtn.tt .ico { background: var(--tt); } .lbtn.ig .ico { background: var(--ig); }
+.lbtn.studio, .lbtn.other { background: var(--panel-2); min-height: 56px; padding: 10px 14px; }
+.lbtn.studio .ico, .lbtn.other .ico { width: 32px; height: 32px; background: transparent; color: var(--fg-2); border: 1px solid var(--line); }
+.lbtn.studio .ico svg, .lbtn.other .ico svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; width: 17px; height: 17px; }
+.lbtn .pl { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+.lbtn .pl b { font-size: 16px; }
+.lbtn.studio .pl b, .lbtn.other .pl b { font-size: 14.5px; }
+.lbtn .pl small { color: var(--muted); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lbtn .arrow { margin-left: auto; color: var(--muted); font-size: 16px; }
+.lnote { font-size: 12.5px; color: var(--muted); padding: 4px 4px 0; margin: 0; }
+.chcard.dih .plinks { grid-template-columns: 1fr; }
+@media (max-width: 420px) { .tabs a { padding: 7px 7px; font-size: 12.5px; } }

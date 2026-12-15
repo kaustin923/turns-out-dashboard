@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""youtube_feed.py <out.json> [channel-id]: read a channel's (Turns Out by default; Okay But How is UCLbwaCjAvlOVcYvRpicZuLQ) public YouTube feed (the newest 15 videos with their view and like
+"""youtube_feed.py <out.json> [channel-id]: read a channel's (Turns Out by default; Okay But How is UCLbwaCjAvlOVcYvRpicZuLQ, Do I Have To? UCuUhv997_4jSoWG_B3H9Pdw) public YouTube feed (the newest 15 videos with their view and like
 counts) and write it as JSON. Run by .github/workflows/youtube.yml every 15 minutes; no login, no key, no AI."""
 import json, re, sys, datetime, urllib.request, xml.etree.ElementTree as ET
 CHANNEL = sys.argv[2] if len(sys.argv) > 2 else 'UCtmU7HMr2vINZPzE5QyMZ7A'

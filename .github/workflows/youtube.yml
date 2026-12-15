@@ -18,14 +18,15 @@ jobs:
         run: |
           python3 tools/youtube_feed.py /tmp/youtube.json
           python3 tools/youtube_feed.py /tmp/youtube-obh.json UCLbwaCjAvlOVcYvRpicZuLQ
+          python3 tools/youtube_feed.py /tmp/youtube-kids.json UCuUhv997_4jSoWG_B3H9Pdw
       - name: Save to the live-data branch
         run: |
           git config user.name "Turns Out dashboard"
           git config user.email "165967420+kaustin923@users.noreply.github.com"
           git fetch origin live-data || true
           if git show-ref --quiet refs/remotes/origin/live-data; then git checkout -B live-data origin/live-data; else git checkout --orphan live-data; git rm -rf . >/dev/null 2>&1 || true; fi
-          cp /tmp/youtube.json youtube.json; cp /tmp/youtube-obh.json youtube-obh.json
-          git add youtube.json youtube-obh.json
+          cp /tmp/youtube.json youtube.json; cp /tmp/youtube-obh.json youtube-obh.json; cp /tmp/youtube-kids.json youtube-kids.json
+          git add youtube.json youtube-obh.json youtube-kids.json
           git diff --cached --quiet && exit 0
           git commit -m "YouTube numbers"
           git push origin live-data
