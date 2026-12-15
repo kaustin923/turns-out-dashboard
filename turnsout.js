@@ -1,10 +1,10 @@
-// Turns Out dashboard. Reads data.json (the plan, posts, links and the numbers that need a login, published by the Mac)
+// Turns Out's page (turnsout.html). Reads data.json (the plan, posts, links and the numbers that need a login, published by the Mac)
 // and youtube.json (YouTube views and likes, read by GitHub every 15 minutes). Refresh re-reads both straight from
 // GitHub, so a new reading shows without waiting for the site to rebuild. No server and no AI.
 (() => {
   "use strict";
   const REPO = "kaustin923/turns-out-dashboard";
-  const PLATFORMS = ["YouTube", "TikTok", "Instagram"];
+  const PLATFORMS = ["YouTube", "TikTok", "Instagram"], CLS = { YouTube: "yt", TikTok: "tt", Instagram: "ig" };
   const GOOD_STAYED = 60;   // stayed-to-watch share YouTube creators treat as healthy
   const $ = (s) => document.querySelector(s);
   const fmt = new Intl.NumberFormat("en-US");
@@ -117,9 +117,16 @@
     const rows = videos.filter((v) => v.first).sort((a, b) => b.first - a.first);
     if (!rows.length) { const tr = el("tr"); const td = el("td", "empty", "Nothing is public yet."); td.colSpan = 8; tr.append(td); tb.append(tr); return; }
     for (const v of rows) {
-      const tr = el("tr"), t = el("td", "title"); t.append(link((v.posts.YouTube || {}).url, v.title || v.video), el("small", null, v.video + " · up since " + clock(v.first) + (localDay(v.first) === localDay(new Date()) ? "" : ", " + v.first.toLocaleDateString("en-US", { month: "short", day: "numeric" }))));
+      const tr = el("tr"), t = el("td", "title"), id = (v.posts.YouTube || {}).ytId;
+      if (id) { const im = el("img", "tthumb"); im.alt = ""; im.loading = "lazy"; im.src = "https://i.ytimg.com/vi/" + id + "/hq720.jpg"; im.onerror = () => { if (!im.dataset.f) { im.dataset.f = 1; im.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"; } }; t.append(im); }
+      t.append(link((v.posts.YouTube || {}).url, v.title || v.video), el("small", null, v.video + " · up since " + clock(v.first) + (localDay(v.first) === localDay(new Date()) ? "" : ", " + v.first.toLocaleDateString("en-US", { month: "short", day: "numeric" }))));
       tr.append(t);
-      for (const pl of PLATFORMS) { const p = v.posts[pl], td = el("td", "n"); if (p && p.status === "Public") td.append(link(p.url, show(p.views))); else td.textContent = p ? p.status : "–"; tr.append(td); }
+      for (const pl of PLATFORMS) {
+        const p = v.posts[pl], td = el("td", "n");
+        if (p && p.status === "Public") { const c = link(p.url, "", "pc " + CLS[pl]); c.append(el("span", "pdot"), document.createTextNode(show(p.views))); td.append(c); }
+        else td.textContent = p ? p.status : "–";
+        tr.append(td);
+      }
       tr.append(el("td", "n", show(v.total)));
       const st = el("td", "n"); if (v.stayed !== null) st.append(el("span", v.stayed >= GOOD_STAYED ? "good" : "weak", v.stayed + "%")); else st.textContent = "–"; tr.append(st);
       tr.append(el("td", "n", v.avgView ? v.avgView + (v.length ? " of " + v.length : "") : "–"), el("td", "n", v.perHour ? show(Math.round(v.perHour)) : "–"));
@@ -140,7 +147,8 @@
       const t = el("td", "title", s.title || s.video); tr.append(t);
       for (const pl of PLATFORMS) {
         const p = s.posts[pl], td = el("td");
-        if (p) { const st = p.status || ""; const c = link(p.status === "Public" ? p.url : null, st, "chip " + st.toLowerCase().replace(/[^a-z]/g, "")); if (p.status === "Public" && p.views !== null) c.append(el("span", "v", show(p.views))); td.append(c); }
+        // "Posting": the scheduler started it and could not confirm it went out; shown as a warning to check by hand
+        if (p) { const st = p.status === "Posting" ? "Check" : p.status || ""; const c = link(p.status === "Public" ? p.url : null, st, "chip " + (p.status === "Posting" ? "due" : st.toLowerCase().replace(/[^a-z]/g, ""))); if (p.status === "Posting") c.title = p.note || "Started but not confirmed: check it by hand"; if (p.status === "Public" && p.views !== null) c.append(el("span", "v", show(p.views))); td.append(c); }
         tr.append(td);
       }
       tb.append(tr); lastDay = s.day;
@@ -153,14 +161,13 @@
     const ul = $("#needs-list"); ul.replaceChildren();
     for (const r of data.needs || []) { const li = el("li", null, r.item); if (r.why) li.append(el("small", null, r.why)); ul.append(li); }
     if (!(data.needs || []).length) ul.append(el("li", "empty", "Nothing right now."));
-    const p = $("#links"); p.replaceChildren(); for (const [pl, url] of Object.entries((data.channel || {}).links || {})) p.append(link(url, pl + " @turnsoutminute"));
-    const an = document.createElement("a"); an.href = "analytics.html"; an.textContent = "Both channels: analytics"; p.append(an);
+    const p = $("#links"); p.replaceChildren(); const an = el("a", null, "Both channels: analytics and findings"); an.href = "./"; p.append(an);
   }
 
   let busy = false;
   async function refresh(manual) {
     if (busy) return; busy = true;
-    const btn = $("#refresh"); btn.disabled = true; btn.querySelector("span").textContent = "Refreshing…"; $("#feedback").textContent = "";
+    const btn = $("#refresh"); btn.disabled = true; btn.querySelector(".label").textContent = "Refreshing…"; $("#feedback").textContent = "";
     try {
       const [data, yt] = await Promise.all([branchFile("main", "data.json"), branchFile("live-data", "youtube.json")]);
       if (!data) throw Error("no data");
@@ -171,7 +178,7 @@
       if (manual) $("#feedback").textContent = "Updated " + clock(new Date()) + ".";
     } catch (e) {
       $("#feedback").textContent = "Couldn't refresh. The last numbers are still shown.";
-    } finally { busy = false; btn.disabled = false; btn.querySelector("span").textContent = "Refresh"; }
+    } finally { busy = false; btn.disabled = false; btn.querySelector(".label").textContent = "Refresh"; }
   }
   $("#refresh").addEventListener("click", () => refresh(true));
   refresh(false);

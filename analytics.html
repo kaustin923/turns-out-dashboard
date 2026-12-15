@@ -2,79 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Channel analytics</title>
-<meta name="description" content="Turns Out and Okay But How side by side: views, watch-through, what is working and what is next.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314110F'/%3E%3Crect x='12' y='34' width='10' height='18' fill='%23FFC93C'/%3E%3Crect x='27' y='22' width='10' height='30' fill='%23E8453C'/%3E%3Crect x='42' y='12' width='10' height='40' fill='%23FFC93C'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="analytics.css">
+<title>Channel Desk</title>
+<meta http-equiv="refresh" content="0; url=./">
+<link rel="canonical" href="./">
 </head>
 <body>
-<header class="top">
-  <div class="brand">
-    <span class="mark two" aria-hidden="true"></span>
-    <div>
-      <h1>Channel analytics</h1>
-      <p class="sub" id="freshness">Loading…</p>
-    </div>
-  </div>
-  <div class="actions">
-    <button id="refresh" type="button"><span>Refresh</span></button>
-    <p class="note" id="feedback" role="status" aria-live="polite"></p>
-  </div>
-</header>
-
-<main id="main">
-  <section class="tiles" id="tiles" aria-label="Headline numbers"></section>
-
-  <section class="card" id="analysis">
-    <h2>What the numbers say</h2>
-    <p class="hint">Worked out from the numbers on this page every time it loads. Nothing here is written by hand or by AI.</p>
-    <ul class="findings" id="findings"></ul>
-  </section>
-
-  <section class="card" id="compare">
-    <h2>The two channels</h2>
-    <div class="compare" id="compare-grid"></div>
-  </section>
-
-  <section class="card" id="growth">
-    <h2>Views over time</h2>
-    <p class="hint">Total views on each channel, all platforms, recorded every 15 minutes since the Mac started keeping count.</p>
-    <div id="growth-chart" class="growth" role="img" aria-label="Total views over time for each channel"></div>
-  </section>
-
-  <section class="card" id="videos">
-    <div class="head-row">
-      <h2>Every video</h2>
-      <div class="seg" role="tablist" aria-label="Which channel">
-        <button type="button" role="tab" data-ch="all" aria-selected="true">Both</button>
-        <button type="button" role="tab" data-ch="turnsout" aria-selected="false">Turns Out</button>
-        <button type="button" role="tab" data-ch="obh" aria-selected="false">Okay But How</button>
-      </div>
-    </div>
-    <p class="hint">Click a column to sort. Click a number to open that post. Stayed to watch is YouTube's share of people shown the Short who did not swipe away; above 60% is good.</p>
-    <div class="legend"><span><i style="background:var(--yt)"></i>YouTube</span><span><i style="background:var(--tt)"></i>TikTok</span><span><i style="background:var(--ig)"></i>Instagram</span></div>
-    <div class="chart" id="chart" role="img" aria-label="Views by video and platform"></div>
-    <div class="scroll"><table id="video-table"><thead><tr>
-      <th data-sort="title">Video</th><th data-sort="published">Posted</th><th class="n" data-sort="YouTube">YouTube</th><th class="n" data-sort="TikTok">TikTok</th><th class="n" data-sort="Instagram">Instagram</th><th class="n" data-sort="total">Total</th><th class="n" data-sort="stayed">Stayed to watch</th><th class="n" data-sort="watched">Watched</th><th class="n" data-sort="length">Length</th>
-    </tr></thead><tbody></tbody></table></div>
-  </section>
-
-  <section class="card" id="next">
-    <h2>Coming up</h2>
-    <div class="compare" id="upcoming"></div>
-  </section>
-
-  <footer class="foot">
-    <p id="links"></p>
-    <details>
-      <summary>How this page updates</summary>
-      <p>GitHub reads both channels' public YouTube feeds every 15 minutes. TikTok, Instagram and YouTube's watch-through numbers need each channel's login, so the Mac reads them every 15 minutes from each channel's own browser while it is on, and publishes them here. Refresh re-reads everything; the page also refreshes itself every five minutes. Nothing here needs Claude to run.</p>
-    </details>
-  </footer>
-</main>
-<script src="analytics.js"></script>
+<p>The analytics page is now the front page: <a href="./">Channel Desk</a>.</p>
 </body>
 </html>
