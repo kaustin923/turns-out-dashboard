@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:16:58+00:00",
+ "generatedAt": "2026-12-15T12:31:59+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T12:16:17.586Z",
-    "Instagram": "2026-12-15T12:16:26.137Z",
+    "TikTok": "2026-12-15T12:31:17.249Z",
+    "Instagram": "2026-12-15T12:31:25.832Z",
     "YouTube Studio": "2026-12-15T12:01:25.807Z"
    },
    "upcoming": [
@@ -184,8 +184,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T12:16:49.715Z",
-    "Instagram": "2026-12-15T12:16:58.331Z",
+    "TikTok": "2026-12-15T12:31:49.928Z",
+    "Instagram": "2026-12-15T12:31:58.632Z",
     "YouTube Studio": "2026-12-15T12:04:09.999Z"
    },
    "upcoming": [
@@ -208,6 +208,24 @@
      "status": "Planned"
     },
     {
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "\"Are You a Nurse?\" She Was in Ninth Grade 🚇",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "\"Are You a Nurse?\" She Was in Ninth Grade 🚇",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "\"Are You a Nurse?\" She Was in Ninth Grade 🚇",
+     "status": "Planned"
+    },
+    {
      "when": "2026-12-15T18:15:00-05:00",
      "platform": "YouTube",
      "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
@@ -224,6 +242,42 @@
      "platform": "Instagram",
      "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
      "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T09:00:00-05:00",
+     "platform": "YouTube",
+     "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T09:00:00-05:00",
+     "platform": "TikTok",
+     "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T09:00:00-05:00",
+     "platform": "Instagram",
+     "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Gran's Last Christmas Pudding Was From 1974 🎄",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Gran's Last Christmas Pudding Was From 1974 🎄",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Gran's Last Christmas Pudding Was From 1974 🎄",
+     "status": "Planned"
     }
    ]
   }
@@ -236,7 +290,7 @@
    "published": "2026-12-14T19:30:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/c6BF-i-M1mQ",
-    "views": 1195,
+    "views": 1196,
     "likes": 11,
     "stayed": 60.8,
     "avgView": 25
@@ -252,7 +306,7 @@
     "views": 1556
    },
    "length": "00:37",
-   "total": 2751
+   "total": 2752
   },
   {
    "channel": "obh",
@@ -321,10 +375,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 635
+    "views": 644
    },
    "length": "00:38",
-   "total": 832
+   "total": 841
   },
   {
    "channel": "obh",
@@ -396,10 +450,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
-    "views": 273
+    "views": 276
    },
    "length": "00:31",
-   "total": 1499
+   "total": 1502
   },
   {
    "channel": "turnsout",
@@ -540,7 +594,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7718919716558949645",
-    "views": 65,
+    "views": 66,
     "likes": 1,
     "comments": 0
    },
@@ -549,7 +603,7 @@
     "views": 1416
    },
    "length": "01:03",
-   "total": 2686
+   "total": 2687
   },
   {
    "channel": "obh",
@@ -2072,6 +2126,33 @@
     "views": {
      "YouTube": 13423,
      "TikTok": 34664,
+     "Instagram": 19949
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T12:31+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5014,
+     "TikTok": 804,
+     "Instagram": 7980
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 13423,
+     "TikTok": 34665,
      "Instagram": 19949
     },
     "followers": {
