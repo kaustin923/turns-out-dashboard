@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""youtube_feed.py <out.json>: read the channel's public YouTube feed (the newest 15 videos with their view and like
+"""youtube_feed.py <out.json> [channel-id]: read a channel's (Turns Out by default; Okay But How is UCLbwaCjAvlOVcYvRpicZuLQ) public YouTube feed (the newest 15 videos with their view and like
 counts) and write it as JSON. Run by .github/workflows/youtube.yml every 15 minutes; no login, no key, no AI."""
 import json, re, sys, datetime, urllib.request, xml.etree.ElementTree as ET
-CHANNEL = 'UCtmU7HMr2vINZPzE5QyMZ7A'
+CHANNEL = sys.argv[2] if len(sys.argv) > 2 else 'UCtmU7HMr2vINZPzE5QyMZ7A'
 FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL
 NS = {'a': 'http://www.w3.org/2005/Atom', 'y': 'http://www.youtube.com/xml/schemas/2015', 'm': 'http://search.yahoo.com/mrss/'}
 body = urllib.request.urlopen(urllib.request.Request(FEED, headers={'Accept': 'application/atom+xml', 'User-Agent': 'turns-out-dashboard'}), timeout=20).read(512 * 1024)

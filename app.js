@@ -154,6 +154,7 @@
     for (const r of data.needs || []) { const li = el("li", null, r.item); if (r.why) li.append(el("small", null, r.why)); ul.append(li); }
     if (!(data.needs || []).length) ul.append(el("li", "empty", "Nothing right now."));
     const p = $("#links"); p.replaceChildren(); for (const [pl, url] of Object.entries((data.channel || {}).links || {})) p.append(link(url, pl + " @turnsoutminute"));
+    const an = document.createElement("a"); an.href = "analytics.html"; an.textContent = "Both channels: analytics"; p.append(an);
   }
 
   let busy = false;
