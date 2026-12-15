@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:07:37+00:00",
+ "generatedAt": "2026-12-15T12:16:58+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T12:01:17.194Z",
-    "Instagram": "2026-12-15T12:01:25.695Z",
+    "TikTok": "2026-12-15T12:16:17.586Z",
+    "Instagram": "2026-12-15T12:16:26.137Z",
     "YouTube Studio": "2026-12-15T12:01:25.807Z"
    },
    "upcoming": [
@@ -184,11 +184,48 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T12:04:01.127Z",
-    "Instagram": "2026-12-15T12:04:09.823Z",
+    "TikTok": "2026-12-15T12:16:49.715Z",
+    "Instagram": "2026-12-15T12:16:58.331Z",
     "YouTube Studio": "2026-12-15T12:04:09.999Z"
    },
-   "upcoming": []
+   "upcoming": [
+    {
+     "when": "2026-12-15T12:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Jacky Liang: Why a Few Days Mean 18 Months or Life",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T12:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Jacky Liang: Why a Few Days Mean 18 Months or Life",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T12:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Jacky Liang: Why a Few Days Mean 18 Months or Life",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T18:15:00-05:00",
+     "platform": "YouTube",
+     "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T18:15:00-05:00",
+     "platform": "TikTok",
+     "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-15T18:15:00-05:00",
+     "platform": "Instagram",
+     "title": "60 Million Watched It Free. 2030 May Come With a Bill ⚽",
+     "status": "Planned"
+    }
+   ]
   }
  ],
  "videos": [
@@ -284,10 +321,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 623
+    "views": 635
    },
    "length": "00:38",
-   "total": 820
+   "total": 832
   },
   {
    "channel": "obh",
@@ -509,10 +546,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg59NwOhGNH/",
-    "views": 1415
+    "views": 1416
    },
    "length": "01:03",
-   "total": 2685
+   "total": 2686
   },
   {
    "channel": "obh",
@@ -2009,6 +2046,33 @@
      "YouTube": 13423,
      "TikTok": 34664,
      "Instagram": 19948
+    },
+    "followers": {
+     "YouTube": 13,
+     "TikTok": 11,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T12:16+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5013,
+     "TikTok": 804,
+     "Instagram": 7968
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 13423,
+     "TikTok": 34664,
+     "Instagram": 19949
     },
     "followers": {
      "YouTube": 13,
