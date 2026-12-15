@@ -59,8 +59,8 @@
   const trunc = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
   const noEmoji = (s) => String(s || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').trim();
 
-  const state = { a: null, d: null, tab: 'overview', ch: 'all', pl: 'all', vsort: 'new', noteKind: 'all' };
-  try { const s = JSON.parse(localStorage.getItem('desk') || '{}'); if (TABS[s.tab]) state.tab = s.tab; if (s.ch === 'all' || CHS.includes(s.ch)) state.ch = s.ch; if (s.vsort) state.vsort = s.vsort; } catch (e) { /* no storage */ }
+  const state = { a: null, d: null, tab: 'overview', ch: 'all', noteKind: 'all', an: null, vq: null, vid: null, focus: null };
+  try { const s = JSON.parse(localStorage.getItem('desk') || '{}'); if (TABS[s.tab]) state.tab = s.tab; if (s.ch === 'all' || CHS.includes(s.ch)) state.ch = s.ch; } catch (e) { /* no storage */ }
   const inScope = (ch) => state.ch === 'all' || state.ch === ch;
 
   // ---------- data ----------
@@ -189,7 +189,7 @@
       const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width, py = (e.clientY - r.top) * H / r.height;
       if (o.mode === 'nearest') {
         let best = null; for (const s of series) for (const p of s.pts) { const dx = X(p[0]) - px, dy = Y(p[1]) - py, dd = dx * dx + dy * dy; if (!best || dd < best.dd) best = { s, p, dd }; }
-        if (!best) return; xh.setAttribute('visibility', 'hidden');
+        if (!best) return; picked = best.s; hit.style.cursor = best.s.href ? 'pointer' : ''; xh.setAttribute('visibility', 'hidden');
         hl.innerHTML = `<circle cx="${X(best.p[0])}" cy="${Y(best.p[1])}" r="5" class="f-${best.s.cls}" stroke="var(--panel)" stroke-width="2"/>`;
         showTip(`<b>${esc(best.s.name)}</b>${trow(best.s.cls, o.xname ? o.xname(best.p[0]) : '', fmt(best.p[1]) + ' views')}`, e.clientX, e.clientY);
       } else {
@@ -200,6 +200,7 @@
         showTip(`<b>${esc(o.xname ? o.xname(at) : at)}</b>${rows}`, e.clientX, e.clientY);
       }
     });
+    let picked = null; hit.addEventListener('click', () => { if (picked && picked.href) location.hash = picked.href.slice(1); });
     hit.addEventListener('pointerleave', () => { xh.setAttribute('visibility', 'hidden'); hl.innerHTML = ''; hideTip(); });
   }
   const timeTicks = (x0, x1, W) => {
@@ -230,43 +231,159 @@
       let vx = bx + Math.max(S(r.value), o.track ? S(o.track(r)) : 0) + 6;
       if (o.ref != null && vx < bx + S(o.ref) + 4 && vx > bx + S(o.ref) - 40) vx = bx + S(o.ref) + 6;   // never write the value across the reference line
       g += `<text class="val" x="${vx}" y="${by + bh / 2 + 4}">${esc(r.valueLabel ?? fmt(r.value))}</text>`;
-      g += `<rect class="hit" x="0" y="${y0}" width="${W}" height="${rowH}" data-tip="${tipId(r.tip)}"/>`;
+      const hit = `<rect class="hit" x="0" y="${y0}" width="${W}" height="${rowH}" data-tip="${tipId(r.tip)}"/>`;
+      g += r.href ? `<a href="${esc(r.href)}" aria-label="${esc(r.label)}">${hit}</a>` : hit;
     });
     el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(o.aria || 'Bar chart')}">${g}</svg>`;
   }
 
   const videoTip = (v, extra = '') => `<b>${esc(v.title)}</b><div style="color:var(--muted)">${NAMES[v.channel]} · ${esc(when(v.published))}</div>${PL.filter((p) => v[p]).map((p) => trow(PC[p], p, fmt(v[p].views))).join('')}${trow('', 'Total', fmt(v.total))}${extra}`;
 
-  // ---------- Overview ----------
-  function renderOverview() {
-    const ch = state.ch, vs = vids(ch), tot = vs.reduce((s, v) => s + v.total, 0), td = viewsToday(ch), fo = followers(ch), pt = postsToday(ch);
-    const split = (fn) => ch === 'all' ? CHS.map((c) => `<span><span class="dot ${CC[c]}"></span>${NAMES[c]} ${fn(c)}</span>`).join('') : '';
-    const tile = (label, num, small) => `<div class="tile"><div class="label">${label}</div><div class="num">${num}</div><div class="small">${small}</div></div>`;
-    const meter = (p) => `<div class="meter" aria-hidden="true">${Array.from({ length: p.target }, (_, i) => `<i class="${i < p.posted ? 'on' : i < p.posted + p.planned ? 'plan' : ''}"></i>`).join('')}</div>`;
-    const week = vs.filter((v) => v.hours <= 24 * 7).length;
-    $('#ov-tiles').innerHTML = [
-      tile('Total views', fmt(tot), split((c) => fmt(vids(c).reduce((s, v) => s + v.total, 0))) || `<span>All platforms, ${vs.length} videos</span>`),
-      tile('Views today', td == null ? '–' : '+' + fmt(td), split((c) => { const x = viewsToday(c); return x == null ? '–' : '+' + fmt(x); }) || '<span>Since midnight, all platforms</span>'),
-      tile('Followers', fmt(fo.total), PL.map((p) => `<span><span class="dot ${PC[p]}"></span>${p} ${fmt(fo.by[p])}</span>`).join('')),
-      tile('Videos posted', fmt(vs.length), split((c) => fmt(vids(c).length)) || `<span>${week} in the last 7 days</span>`),
-      tile('Posted today', `${pt.posted}<small>of ${pt.target}</small>`, `${meter(pt)}<span>${pt.planned ? `${pt.planned} more planned today` : 'Nothing else planned today'}${pt.open ? ` · ${pt.open} open` : ''}</span>`),
-    ].join('');
-    // channel cards
-    const cards = (ch === 'all' ? CHS : [ch]).map((c) => {
-      const cv = vids(c), f = followers(c), p = postsToday(c), cc = chan(c), links = cc.links || LINKS[c], t2 = viewsToday(c);
-      return `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2><p class="angle">${esc(cc.angle || '')}</p></div>
-        <div class="kpis"><div class="kpi"><b>${short(cv.reduce((s, v) => s + v.total, 0))}</b><span>views</span></div><div class="kpi"><b>${t2 == null ? '–' : '+' + short(t2)}</b><span>today</span></div>
-        <div class="kpi"><b>${fmt(f.total)}</b><span>followers</span></div><div class="kpi"><b>${p.posted}/${p.target}</b><span>posted today</span></div></div>
-        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(f.by[pl])}</b>followers</span></a>`).join('')}</div></section>`;
+  // ---------- shared numbers ----------
+  const scopeChs = (ch = state.ch) => (ch === 'all' ? CHS : [ch]);
+  const plsFor = (ch = state.ch) => (ch === 'all' ? PL : plOf(ch));
+  const likesOf = (v, p) => p ? ((v[p] && v[p].likes) || 0) : PL.reduce((s, q) => s + ((v[q] && v[q].likes) || 0), 0);
+  const likeViews = (v) => PL.filter((p) => v[p] && v[p].likes != null).reduce((s, p) => s + (v[p].views || 0), 0);   // views on the platforms that report likes
+  const likeRate = (v) => { const lv = likeViews(v); return lv >= 50 ? 1000 * likesOf(v) / lv : null; };
+  const vhref = (v) => `#video/${encodeURIComponent(v.channel)}/${encodeURIComponent(v.key)}`;
+  const chPath = (ch = state.ch) => ch;   // channel segment of a drill-down address ("all" for every channel)
+  const qstr = (q) => Object.entries(q).map(([k, v]) => `${k}=${encodeURIComponent(v).replace(/%2C/g, ',')}`).join('&');
+  const link = (tab, q = {}, ch = state.ch) => `#${tab}/${chPath(ch)}${Object.keys(q).length ? '?' + qstr(q) : ''}`;
+  const todayKey = () => dkey(Date.now());
+  const addDays = (k, n) => { const d = new Date(k + 'T12:00'); d.setDate(d.getDate() + n); return dkey(d); };
+  const wkey = (k) => { const d = new Date(k + 'T12:00'); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return dkey(d); };   // the Monday of that week
+  const dlabel = (k) => tfmt(k + 'T12:00', { month: 'short', day: 'numeric' });
+
+  // gains per day from the daily readings (first and last reading of each local day), counted per channel so a channel that
+  // starts later never inflates a day; metric is views, likes or followers
+  function dayGains(metric, cs = scopeChs(), pls = plsFor()) {
+    const rows = state.a.daily || [], out = [];
+    rows.forEach((e, i) => {
+      const prev = rows[i - 1], by = {}; let any = false, partial = false;
+      for (const p of pls) by[p] = null;
+      for (const c of cs) {
+        const last = ((e.last || {})[c] || {})[metric]; let base = prev && ((prev.last || {})[c] || {})[metric];
+        if (!last) continue;
+        if (!base) { base = ((e.first || {})[c] || {})[metric]; if (!prev) partial = true; }   // a channel that starts later begins at its first reading
+        if (!base) continue;
+        for (const p of pls) if (last[p] != null && base[p] != null) { by[p] = (by[p] || 0) + (last[p] - base[p]); any = true; }
+      }
+      if (any) out.push({ key: e.day, by, total: pls.reduce((s, p) => s + Math.max(0, by[p] || 0), 0), partial, from: partial ? e.firstT : null });
     });
-    $('#ov-channels').innerHTML = cards.join('');
-    $('#ov-channels').className = ch === 'all' ? 'grid-3' : 'grid-2';
+    return out;
+  }
+  // readings over time, summed over the channels in scope: [{t, by:{platform: value}}] for views, likes or followers
+  function series(metric, cs = scopeChs(), pls = plsFor()) {
+    return (state.a.history || []).map((h) => {
+      const by = {}; let any = false;
+      for (const p of pls) { let s = null; for (const c of cs) { const x = (((h[c] || {})[metric]) || {})[p]; if (x != null) { s = (s || 0) + x; any = true; } } by[p] = s; }
+      return any ? { t: +new Date(h.t), by } : null;
+    }).filter(Boolean).sort((a, b) => a.t - b.t);
+  }
+  // change since midnight, from the readings; null when there is no reading from before midnight
+  function sinceMidnight(metric, cs = scopeChs(), pls = plsFor()) {
+    const mid = new Date(); mid.setHours(0, 0, 0, 0);
+    let tot = null;
+    for (const c of cs) {
+      const h = series(metric, [c], pls); const before = h.filter((x) => x.t <= +mid).pop(), last = h[h.length - 1];
+      if (!before || !last) continue;
+      for (const p of pls) if (last.by[p] != null && before.by[p] != null) tot = (tot || 0) + last.by[p] - before.by[p];
+    }
+    return tot;
+  }
+  function hourGains(metric) {   // today, per hour
+    const cs = scopeChs(), pls = plsFor(), mid = new Date(); mid.setHours(0, 0, 0, 0);
+    const out = [];
+    for (let hr = 0; hr <= new Date().getHours(); hr++) {
+      const t0 = +mid + hr * 3.6e6, t1 = t0 + 3.6e6, by = {}; let any = false;
+      for (const p of pls) by[p] = null;
+      for (const c of cs) {
+        const h = series(metric, [c], pls), a = h.filter((x) => x.t <= t0).pop(), b = h.filter((x) => x.t <= t1).pop();
+        if (!a || !b || b.t <= t0) continue;
+        for (const p of pls) if (a.by[p] != null && b.by[p] != null) { by[p] = (by[p] || 0) + b.by[p] - a.by[p]; any = true; }
+      }
+      out.push({ key: String(hr), label: tfmt(t0, { hour: 'numeric' }), by, total: any ? pls.reduce((s, p) => s + Math.max(0, by[p] || 0), 0) : 0 });
+    }
+    return out;
+  }
+  const followersNow = (ch = state.ch) => { const by = {}; for (const p of PL) { const xs = scopeChs(ch).map((c) => (chan(c).followers || {})[p]).filter((x) => x != null); by[p] = xs.length ? xs.reduce((a, b) => a + b, 0) : null; } return by; };
+
+  // vertical bars over periods: rows [{label, by:{p: v}, total, tip}], stacked by platform (or one colour)
+  function vbars(el, rows, o = {}) {
+    if (!rows.length || rows.every((r) => !r.total)) return emptyChart(el, o.empty || 'No data yet.');
+    const W = width(el), H = o.h || (W < 500 ? 200 : 230), L = 42, R = 10, T = 16, B = 30;
+    let ym = nice(Math.max(...rows.map((r) => r.total), o.ref || 0) || 1, 4); if (o.int && ym.step % 1) { const st = Math.ceil(ym.step), top = Math.ceil(ym.max / st) * st; ym = { max: top, step: st, ticks: Array.from({ length: top / st + 1 }, (_, i) => i * st) }; }
+    const bw = (W - L - R) / rows.length, inner = Math.min(bw * 0.72, 44);
+    const Y = (v) => T + (H - T - B) * (1 - v / ym.max);
+    let g = '';
+    for (const v of ym.ticks) g += `<line class="gl" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${short(v)}</text>`;
+    const every = Math.ceil(rows.length / Math.max(2, Math.floor((W - L) / 64)));
+    rows.forEach((r, i) => {
+      const x = L + i * bw + (bw - inner) / 2; let y = Y(0);
+      const parts = (o.parts || []).filter(([cls, k]) => (r.by[k] || 0) > 0);
+      parts.forEach(([cls, k], j) => { const h = Y(0) - Y(r.by[k]), gap = j < parts.length - 1 ? 2 : 0; if (h - gap > 0.5) g += `<rect x="${x}" y="${y - h + gap}" width="${inner}" height="${h - gap}" rx="${Math.min(3, inner / 2)}" class="f-${cls}"${r.partial ? ' opacity=".55"' : ''}/>`; y -= h; });
+      if (i % every === 0 || i === rows.length - 1) g += `<text x="${x + inner / 2}" y="${H - 10}" text-anchor="middle">${esc(r.label)}</text>`;
+      g += `<rect class="hit" x="${L + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" data-tip="${tipId(r.tip)}"/>`;
+    });
+    g += `<line class="base" x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+    if (o.ref) g += `<line class="ref" x1="${L}" x2="${W - R}" y1="${Y(o.ref)}" y2="${Y(o.ref)}"/><text class="lab" x="${W - R}" y="${Y(o.ref) - 6}" text-anchor="end">${esc(o.refLabel)}</text>`;
+    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(o.aria || 'Bar chart')}">${g}</svg>`;
+  }
+
+  // ---------- Overview ----------
+  const CHEV = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+  const sub = (label, value, href, dot) => `<a class="ksub" href="${esc(href)}"><span class="kl">${dot ? `<span class="dot ${dot}"></span>` : ''}${label}</span><span class="kv">${value}</span>${CHEV}</a>`;
+  function kpis(ch) {
+    const vs = vids(ch), org = vs.filter((v) => !v.paid), pls = plsFor(ch), likePls = pls.filter((p) => p !== 'Instagram');
+    const views = vs.reduce((s, v) => s + v.total, 0), likes = vs.reduce((s, v) => s + likesOf(v), 0), lviews = vs.reduce((s, v) => s + likeViews(v), 0);
+    const fo = followersNow(ch), foTot = pls.map((p) => fo[p]).filter((x) => x != null), pt = postsToday(ch);
+    const best = [...org].sort((a, b) => b.total - a.total)[0], liked = [...org].sort((a, b) => likesOf(b) - likesOf(a))[0];
+    const vToday = sinceMidnight('views', scopeChs(ch)), lToday = sinceMidnight('likes', scopeChs(ch), likePls), fToday = sinceMidnight('followers', scopeChs(ch));
+    const wk = vs.filter((v) => v.day >= addDays(todayKey(), -6)).length;
+    return {
+      views: { label: 'Views', value: views, href: link('analytics', { r: '7d', g: 'day', f: 'views' }, ch), subs: [
+        vToday != null && ['Today', '+' + fmt(vToday), link('analytics', { r: 'today', f: 'views' }, ch)],
+        best && ['Best video', `${esc(trunc(noEmoji(best.title), 26))} · ${short(best.total)}`, vhref(best)],
+        ...(pls.length > 1 ? pls.map((p) => [p, fmt(vs.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)), link('analytics', { r: 'all', p, f: 'platforms', o: 'platforms' }, ch), PC[p]]) : []),
+      ].filter(Boolean) },
+      likes: { label: 'Likes', value: likes, href: link('videos', { sort: 'likes' }, ch), note: 'YouTube and TikTok', subs: [
+        lToday != null && ['Today', '+' + fmt(lToday), link('analytics', { r: 'today', f: 'likes' }, ch)],
+        lviews >= 50 && ['Per 1,000 views', (1000 * likes / lviews).toFixed(1), link('videos', { sort: 'likerate' }, ch)],
+        liked && likesOf(liked) > 0 && ['Most liked', `${esc(trunc(noEmoji(liked.title), 26))} · ${fmt(likesOf(liked))}`, vhref(liked)],
+        ...(likePls.length > 1 ? likePls.map((p) => [p, fmt(vs.reduce((s, v) => s + likesOf(v, p), 0)), link('videos', { sort: 'likes', p }, ch), PC[p]]) : []),
+      ].filter(Boolean) },
+      followers: { label: 'Followers', value: foTot.length ? foTot.reduce((a, b) => a + b, 0) : null, href: link('analytics', { r: 'all', f: 'followers' }, ch), subs: [
+        fToday != null && ['Today', (fToday >= 0 ? '+' : '') + fmt(fToday), link('analytics', { r: 'today', f: 'followers' }, ch)],
+        ...pls.filter((p) => fo[p] != null).map((p) => [p, fmt(fo[p]), link('analytics', { r: 'all', p, f: 'followers' }, ch), PC[p]]),
+      ].filter(Boolean) },
+      videos: { label: 'Videos', value: vs.length, href: link('videos', { sort: 'new' }, ch), subs: [
+        ['Posted today', `${pt.posted} of ${pt.target}`, link('soon', {}, ch)],
+        ['Last 7 days', fmt(wk), link('analytics', { r: '7d', g: 'day', f: 'posts' }, ch)],
+        org.length && ['Views per video', fmt(org.reduce((s, v) => s + v.total, 0) / org.length), link('analytics', { r: 'all', o: 'videos', f: 'videos' }, ch)],
+      ].filter(Boolean), pt },
+    };
+  }
+  function renderOverview() {
+    const k = kpis(state.ch);
+    const meter = (p) => `<div class="meter" aria-hidden="true">${Array.from({ length: p.target }, (_, i) => `<i class="${i < p.posted ? 'on' : i < p.posted + p.planned ? 'plan' : ''}"></i>`).join('')}</div>`;
+    $('#ov-tiles').innerHTML = ['views', 'likes', 'followers', 'videos'].map((id) => { const x = k[id];
+      return `<div class="tile"><a class="kmain" href="${esc(x.href)}"><span class="label">${x.label}${x.note ? `<small> · ${x.note}</small>` : ''}</span><span class="num">${fmt(x.value)}</span>${CHEV}</a>
+        ${id === 'videos' ? meter(x.pt) : ''}<div class="ksubs">${x.subs.map((s) => sub(...s)).join('')}</div></div>`; }).join('');
+    // channel cards: the same four KPIs, compact, each a link
+    $('#ov-channels').innerHTML = scopeChs().map((c) => {
+      const x = kpis(c), cc = chan(c), links = cc.links || LINKS[c], f = followersNow(c), vt = sinceMidnight('views', [c]);
+      const mini = (id, smallTxt) => `<a class="kpi" href="${esc(x[id].href)}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? ` · ${smallTxt}` : ''}</span></a>`;
+      return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2><p class="angle">${esc(cc.angle || '')}</p></div>
+        <div class="kpis">${mini('views', vt != null ? '+' + short(vt) + ' today' : '')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
+        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(f[pl])}</b>followers</span></a>`).join('')}</div></section>`;
+    }).join('');
+    $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
     alerts(); hero(); growth(); platformSplit();
   }
 
   function alerts() {
     const out = [], add = (lvl, tag, html) => out.push(`<li>${S[lvl]}<div><span class="stag">${tag}</span>${html}</div></li>`);
-    const cs = state.ch === 'all' ? CHS : [state.ch], t = dkey(Date.now());
+    const cs = scopeChs(), vl = (v) => `<a href="${vhref(v)}"><b>${esc(noEmoji(v.title))}</b></a>`;
     for (const c of cs) for (const r of sched(c)) {
       const st = effStatus(r), nm = `<b>${esc(noEmoji(r.title))}</b> on ${r.platform} (${NAMES[c]}, ${esc(hm(r.when))})`;
       if (st === 'Posting') add('critical', 'Stuck at Posting', `${nm}: the poster started but did not confirm. Check it by hand on ${r.platform}.`);
@@ -276,10 +393,10 @@
     // an empty slot is not flagged here (Kyle, 12-15): filling the day is the schedule's job, not a public warning
     for (const p of ['TikTok', 'Instagram']) {
       const z = vids().filter((v) => v[p] && v.hours > 3 && v.hours < 72 && !(v[p].views > 0));
-      if (z.length) add('warning', `Zero views on ${p}`, `${z.slice(0, 4).map((v) => `<b>${esc(noEmoji(v.title))}</b>`).join(', ')}: shown to nobody after 3+ hours. Check it in ${p}'s app.`);
+      if (z.length) add('warning', `Zero views on ${p}`, `${z.slice(0, 4).map(vl).join(', ')}: shown to nobody after 3+ hours. Check it in ${p}'s app.`);
     }
     const ys = vids().filter((v) => v.YouTube && v.hours > 2 && v.hours < 48 && (v.YouTube.views || 0) <= 2);
-    if (ys.length) add('warning', 'Held back on YouTube', `${ys.slice(0, 4).map((v) => `<b>${esc(noEmoji(v.title))}</b>`).join(', ')}: almost no YouTube views after 2+ hours.`);
+    if (ys.length) add('warning', 'Held back on YouTube', `${ys.slice(0, 4).map(vl).join(', ')}: almost no YouTube views after 2+ hours.`);
     const age = (Date.now() - new Date(state.a.generatedAt)) / 6e4;
     if (age > 60) add('serious', 'Stale numbers', `The Mac last published numbers ${ago(state.a.generatedAt)}. It may be asleep, or the 15-minute job stopped.`);
     $('#ov-alerts').innerHTML = out.join('') || `<li>${S.good}<div><span class="stag">All clear</span>Nothing needs attention: no stuck or overdue posts, and every recent post is being shown.</div></li>`;
@@ -288,95 +405,208 @@
   function hero() {
     const pool = vids().filter((v) => !v.paid), recent = pool.filter((v) => v.hours <= 24);
     const v = [...(recent.length ? recent : pool)].sort((a, b) => b.total - a.total)[0], h = $('#ov-hero');
-    if (!v) { h.innerHTML = '<span class="badge">Best video</span><h3>No videos yet</h3>'; return; }
-    const link = vlink(v); h.href = link || '#videos'; h.target = link ? '_blank' : ''; h.rel = 'noopener';
+    if (!v) { h.innerHTML = '<span class="badge">Best video</span><h3>No videos yet</h3>'; h.href = '#videos'; return; }
+    h.href = vhref(v); h.removeAttribute('target');
     h.innerHTML = `${thumb(ytId(v))}<span class="badge">${recent.length ? 'Best of the last 24 hours' : 'Most watched'}</span><h3>${esc(v.title)}</h3>
-      <p><span class="dot ${CC[v.channel]}"></span> ${NAMES[v.channel]} · ${fmt(v.total)} views in ${v.hours < 48 ? Math.round(v.hours) + ' hours' : Math.round(v.hours / 24) + ' days'} · ${PL.filter((p) => v[p]).map((p) => `${p} ${fmt(v[p].views)}`).join(' · ')}</p>`;
+      <p><span class="dot ${CC[v.channel]}"></span> ${NAMES[v.channel]} · ${fmt(v.total)} views in ${v.hours < 48 ? Math.round(v.hours) + ' hours' : Math.round(v.hours / 24) + ' days'} · ${PL.filter((p) => v[p]).map((p) => `${p} ${fmt(v[p].views)}`).join(' · ')}</p><span class="more">Open the video's numbers ${CHEV}</span>`;
   }
 
   function growth() {
     const el = $('#ov-growth'), ch = state.ch;
-    let series;
-    if (ch === 'all') { series = CHS.map((c) => ({ name: NAMES[c], cls: CC[c], pts: histTotals(c).map((h) => [h.t, h.views]) })); $('#ov-growth-title').textContent = 'Views over time'; $('#ov-growth-hint').textContent = 'Total views on each channel, all platforms together, recorded every 15 minutes by the Mac.'; }
-    else { const h = histTotals(ch); series = PL.map((p) => ({ name: p, cls: PC[p], pts: h.map((x) => [x.t, x.by[p]]) })); $('#ov-growth-title').textContent = `${NAMES[ch]}: views over time`; $('#ov-growth-hint').textContent = 'Total views on each platform, recorded every 15 minutes by the Mac.'; }
-    legend($('#ov-growth-legend'), series.map((s) => [s.cls, s.name, true]));
-    lineChart(el, series, { endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Views over time', empty: 'The Mac records totals every 15 minutes; the lines appear after two readings.' });
+    let ser;
+    if (ch === 'all') { ser = CHS.map((c) => ({ name: NAMES[c], cls: CC[c], pts: histTotals(c).map((h) => [h.t, h.views]) })).filter((s) => s.pts.some((p) => p[1] > 0)); $('#ov-growth-title').textContent = 'Views over time'; $('#ov-growth-hint').textContent = 'Total views on each channel, all platforms together, recorded every 15 minutes by the Mac.'; }
+    else { const h = histTotals(ch); ser = plOf(ch).map((p) => ({ name: p, cls: PC[p], pts: h.map((x) => [x.t, x.by[p]]) })); $('#ov-growth-title').textContent = `${NAMES[ch]}: views over time`; $('#ov-growth-hint').textContent = 'Total views on each platform, recorded every 15 minutes by the Mac.'; }
+    legend($('#ov-growth-legend'), ser.map((s) => [s.cls, s.name, true]));
+    lineChart(el, ser, { endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Views over time', empty: 'The Mac records totals every 15 minutes; the lines appear after two readings.' });
   }
 
   function platformSplit() {
-    legend($('#ov-split-legend'), PL.map((p) => [PC[p], p]));
-    $('#ov-split').innerHTML = (state.ch === 'all' ? CHS : [state.ch]).map((c) => {
-      const vs = vids(c), by = Object.fromEntries(PL.map((p) => [p, vs.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)])), tot = PL.reduce((s, p) => s + by[p], 0);
+    legend($('#ov-split-legend'), plsFor().map((p) => [PC[p], p]));
+    $('#ov-split').innerHTML = scopeChs().map((c) => {
+      const vs = vids(c), pls = plOf(c), by = Object.fromEntries(pls.map((p) => [p, vs.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)])), tot = pls.reduce((s, p) => s + by[p], 0);
       if (!tot) return `<div class="splitrow"><div class="head"><span><span class="dot ${CC[c]}"></span>${NAMES[c]}</span></div><p class="empty">No views yet.</p></div>`;
       return `<div class="splitrow"><div class="head"><span><span class="dot ${CC[c]}"></span>${NAMES[c]}</span><span>${fmt(tot)}</span></div>
-        <div class="split">${PL.filter((p) => by[p]).map((p) => `<span class="${PC[p]}" style="width:${100 * by[p] / tot}%" data-tip="${tipId(`<b>${NAMES[c]}</b>${trow(PC[p], p, fmt(by[p]) + ` (${Math.round(100 * by[p] / tot)}%)`)}`)}"></span>`).join('')}</div>
-        <div class="splitlab">${PL.map((p) => `<span><span class="dot ${PC[p]}"></span>${p} ${fmt(by[p])} · ${Math.round(100 * by[p] / tot)}%</span>`).join('')}</div></div>`;
+        <div class="split">${pls.filter((p) => by[p]).map((p) => `<span class="${PC[p]}" style="width:${100 * by[p] / tot}%" data-tip="${tipId(`<b>${NAMES[c]}</b>${trow(PC[p], p, fmt(by[p]) + ` (${Math.round(100 * by[p] / tot)}%)`)}`)}"></span>`).join('')}</div>
+        <div class="splitlab">${pls.map((p) => `<a href="${esc(link('analytics', { r: 'all', p, f: 'platforms', o: 'platforms' }, c))}"><span class="dot ${PC[p]}"></span>${p} ${fmt(by[p])} · ${Math.round(100 * by[p] / tot)}%</a>`).join('')}</div></div>`;
     }).join('');
   }
 
   // ---------- Videos ----------
+  const VSORT = { new: 'Newest first', views: 'Most viewed', likes: 'Most liked', likerate: 'Likes per 1,000 views', stayed: 'Best stayed to watch' };
   function renderVideos() {
-    let vs = vids().filter((v) => state.pl === 'all' || v[state.pl]);
-    const val = (v) => state.pl === 'all' ? v.total : ((v[state.pl] && v[state.pl].views) || 0);
-    vs.sort(state.vsort === 'views' ? (a, b) => val(b) - val(a) : state.vsort === 'stayed' ? (a, b) => (b.stayed ?? -1) - (a.stayed ?? -1) : (a, b) => b.published.localeCompare(a.published));
+    const q = state.vq, pl = q.p || 'all';
+    $$('#plseg button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.pl === pl)));
+    $('#vsort').value = VSORT[q.sort] ? q.sort : 'new';
+    let vs = vids().filter((v) => pl === 'all' || v[pl]);
+    const val = (v) => pl === 'all' ? v.total : ((v[pl] && v[pl].views) || 0);
+    const lk = (v) => likesOf(v, pl === 'all' ? null : pl);
+    const cmp = { views: (a, b) => val(b) - val(a), likes: (a, b) => lk(b) - lk(a), likerate: (a, b) => (likeRate(b) ?? -1) - (likeRate(a) ?? -1), stayed: (a, b) => (b.stayed ?? -1) - (a.stayed ?? -1) }[q.sort] || ((a, b) => b.published.localeCompare(a.published));
+    vs.sort(cmp);
     $('#vcount').textContent = `${vs.length} video${vs.length === 1 ? '' : 's'}`;
     $('#vgrid').innerHTML = vs.map((v) => {
-      const id = ytId(v), link = vlink(v);
-      const chip = (p) => { const x = v[p]; if (!x) return `<span class="pc none"><span class="dot ${PC[p]}"></span>${p} –</span>`;
+      const id = ytId(v), lr = likeRate(v);
+      const chip = (p) => { const x = v[p]; if (!x) return plOf(v.channel).includes(p) ? `<span class="pc none"><span class="dot ${PC[p]}"></span>${p} –</span>` : '';
         const u = safe(x.url); return u ? `<a class="pc" href="${esc(u)}" target="_blank" rel="noopener" title="Open on ${p}"><span class="dot ${PC[p]}"></span>${p} ${fmt(x.views)} <span class="arrow">↗</span></a>` : `<span class="pc"><span class="dot ${PC[p]}"></span>${p} ${fmt(x.views)}</span>`; };
-      return `<article class="vcard"><a class="vthumb" ${link ? `href="${esc(link)}" target="_blank" rel="noopener"` : ''} aria-label="Watch ${esc(v.title)}"><span class="ph">${esc(noEmoji(v.title))}</span>${thumb(id)}
+      const big = q.sort === 'likes' ? [fmt(lk(v)), 'likes'] : q.sort === 'likerate' ? [lr == null ? '–' : lr.toFixed(1), 'likes per 1,000 views'] : [fmt(val(v)), pl === 'all' ? 'views, all platforms' : pl + ' views'];
+      return `<article class="vcard"><a class="vthumb" href="${vhref(v)}" aria-label="Numbers for ${esc(v.title)}"><span class="ph">${esc(noEmoji(v.title))}</span>${thumb(id)}
           <span class="chtag"><span class="dot ${CC[v.channel]}"></span>${NAMES[v.channel]}</span>${v.lengthS ? `<span class="len">${mmss(v.lengthS)}</span>` : ''}</a>
-        <div class="vbody"><h3 class="vtitle">${esc(v.title)}${v.paid ? '<span class="tag">paid views</span>' : ''}</h3>
+        <div class="vbody"><h3 class="vtitle"><a href="${vhref(v)}">${esc(v.title)}</a>${v.paid ? '<span class="tag">paid views</span>' : ''}</h3>
           <div class="vmeta">${esc(when(v.published))} · ${ago(v.published)}</div>
-          <div class="vtotal"><strong>${fmt(val(v))}</strong><span>${state.pl === 'all' ? 'views, all platforms' : state.pl + ' views'}</span></div>
+          <div class="vtotal"><strong>${big[0]}</strong><span>${big[1]}</span></div>
           <div class="split" aria-hidden="true">${PL.filter((p) => v[p] && v[p].views).map((p) => `<span class="${PC[p]}" style="width:${100 * v[p].views / (v.total || 1)}%"></span>`).join('')}</div>
-          <div class="vstats">${v.stayed != null ? `<span>Stayed <b>${Math.round(v.stayed)}%</b></span>` : ''}${v.watched ? `<span>Watched <b>${mmss(v.watched)}</b></span>` : ''}${v.YouTube && v.YouTube.likes ? `<span>Likes <b>${fmt(v.YouTube.likes + ((v.TikTok && v.TikTok.likes) || 0))}</b></span>` : ''}</div>
+          <div class="vstats">${q.sort === 'likes' || q.sort === 'likerate' ? `<span>Views <b>${fmt(v.total)}</b></span>` : `<span>Likes <b>${fmt(likesOf(v))}</b></span>`}${v.stayed != null ? `<span>Stayed <b>${Math.round(v.stayed)}%</b></span>` : ''}${v.watched ? `<span>Watched <b>${mmss(v.watched)}</b></span>` : ''}</div>
           <div class="pcs">${PL.map(chip).join('')}</div></div></article>`;
     }).join('') || '<p class="empty">No videos match.</p>';
-    $('#vtable').innerHTML = `<table><thead><tr><th>Video</th><th>Posted</th>${PL.map((p) => `<th class="n">${p}</th>`).join('')}<th class="n">Total</th><th class="n">Stayed</th><th class="n">Watched</th><th class="n">Length</th></tr></thead><tbody>${vs.map((v) => `<tr><td class="t"><span class="dot ${CC[v.channel]}"></span> ${esc(v.title)}</td><td>${esc(when(v.published))}</td>${PL.map((p) => `<td class="n">${v[p] ? fmt(v[p].views) : '–'}</td>`).join('')}<td class="n"><b>${fmt(v.total)}</b></td><td class="n">${v.stayed != null ? Math.round(v.stayed) + '%' : '–'}</td><td class="n">${mmss(v.watched)}</td><td class="n">${mmss(v.lengthS)}</td></tr>`).join('')}</tbody></table>`;
+    $('#vtable').innerHTML = `<table><thead><tr><th>Video</th><th>Posted</th>${PL.map((p) => `<th class="n">${p}</th>`).join('')}<th class="n">Total</th><th class="n">Likes</th><th class="n">Stayed</th><th class="n">Watched</th><th class="n">Length</th></tr></thead><tbody>${vs.map((v) => `<tr><td class="t"><span class="dot ${CC[v.channel]}"></span> <a href="${vhref(v)}">${esc(v.title)}</a></td><td>${esc(when(v.published))}</td>${PL.map((p) => `<td class="n">${v[p] ? fmt(v[p].views) : '–'}</td>`).join('')}<td class="n"><b>${fmt(v.total)}</b></td><td class="n">${fmt(likesOf(v))}</td><td class="n">${v.stayed != null ? Math.round(v.stayed) + '%' : '–'}</td><td class="n">${mmss(v.watched)}</td><td class="n">${mmss(v.lengthS)}</td></tr>`).join('')}</tbody></table>`;
   }
 
   // ---------- Analytics ----------
-  function renderAnalytics() {
-    $$('.plat-legend').forEach((e) => legend(e, PL.map((p) => [PC[p], p])));
-    $$('.ch-legend').forEach((e) => legend(e, (state.ch === 'all' ? CHS : [state.ch]).map((c) => [CC[c], NAMES[c]])));
-    const vs = vids(), org = vs.filter((v) => !v.paid);
-    findings(vs);
-    // ranked views
-    const rank = [...org].sort((a, b) => b.total - a.total);
-    hbars($('#an-rank'), rank.map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: v.total, parts: PL.map((p) => [PC[p], (v[p] && v[p].views) || 0]), tip: videoTip(v) })), { aria: 'Views per video, ranked', empty: 'No videos yet.' });
-    $('#an-rank-t').innerHTML = `<summary>Show as a table</summary><div class="scroll"><table><thead><tr><th>Video</th>${PL.map((p) => `<th class="n">${p}</th>`).join('')}<th class="n">Total</th></tr></thead><tbody>${rank.map((v) => `<tr><td class="t">${esc(v.title)}</td>${PL.map((p) => `<td class="n">${v[p] ? fmt(v[p].views) : '–'}</td>`).join('')}<td class="n"><b>${fmt(v.total)}</b></td></tr>`).join('')}</tbody></table></div>`;
-    // platform share
-    const sh = [...org].filter((v) => v.total >= 50).sort((a, b) => b.published.localeCompare(a.published));
-    hbars($('#an-share'), sh.map((v) => { const top = PL.filter((p) => v[p]).sort((x, y) => (v[y].views || 0) - (v[x].views || 0))[0];
-      return { label: noEmoji(v.title), ch: CC[v.channel], value: 100, valueLabel: `${{ YouTube: 'YT', TikTok: 'TT', Instagram: 'IG' }[top]} ${Math.round(100 * (v[top].views || 0) / v.total)}%`, parts: PL.map((p) => [PC[p], 100 * ((v[p] && v[p].views) || 0) / v.total]),
-        tip: `<b>${esc(v.title)}</b>${PL.filter((p) => v[p]).map((p) => trow(PC[p], p, `${Math.round(100 * (v[p].views || 0) / v.total)}% · ${fmt(v[p].views)}`)).join('')}` }; }),
-      { max: 100, valW: 64, aria: 'Platform share of each video', empty: 'No video has 50 views yet.' });
-    // early hours
-    const curves = state.a.curves || {}, early = [];
-    for (const v of org) { const c = curves[v.channel + ':' + v.key]; if (!c) continue; const pts = c.filter((p) => p[1] != null && p[0] <= 48).map((p) => [p[0], p[1]]); if (pts.length >= 2) early.push({ v, pts: [[0, 0], ...pts] }); }
-    early.sort((a, b) => b.pts[b.pts.length - 1][1] - a.pts[a.pts.length - 1][1]);
-    legend($('#an-early-legend'), [...new Set(early.map((e) => e.v.channel))].map((c) => [CC[c], NAMES[c], true]));
-    lineChart($('#an-early'), early.map((e, i) => ({ name: e.v.title, label: i < 3 ? noEmoji(e.v.title) : false, cls: CC[e.v.channel], pts: e.pts, w: i < 3 ? 2.2 : 1.4, faint: i >= 3 })),
-      { x0: 0, x1: Math.min(48, Math.max(6, ...early.flatMap((e) => e.pts.map((p) => p[0])))), endLabels: true, endDots: false, mode: 'nearest', xname: (h) => `${h < 1 ? Math.round(h * 60) + ' min' : h.toFixed(1) + ' h'} after posting`,
-        xticks: (a, b) => [0, 6, 12, 24, 36, 48].filter((h) => h <= b).map((h) => [h, h + 'h']), aria: 'YouTube views in the first 48 hours',
-        empty: 'Hour-by-hour views are recorded for each new video from Dec 15; the lines fill in over its first two days.' });
-    // stayed to watch
-    const st = vs.filter((v) => v.stayed != null).sort((a, b) => b.stayed - a.stayed);
-    hbars($('#an-stayed'), st.map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: v.stayed, valueLabel: Math.round(v.stayed) + '%', parts: [[CC[v.channel], v.stayed]], tip: `<b>${esc(v.title)}</b>${trow(CC[v.channel], 'Stayed to watch', Math.round(v.stayed) + '%')}${trow('yt', 'YouTube views', fmt(v.YouTube.views))}` })),
-      { max: 100, ref: GOOD, refLabel: `${GOOD}%`, aria: 'Stayed to watch per video', empty: 'YouTube Studio numbers have not been read yet.' });
-    // average view duration against length
-    const av = vs.filter((v) => v.watched && v.lengthS).map((v) => ({ v, pct: 100 * v.watched / v.lengthS })).sort((a, b) => b.pct - a.pct);
-    const amax = Math.max(1, ...av.map((x) => Math.max(x.v.lengthS, x.v.watched)));
-    hbars($('#an-avd'), av.map(({ v, pct }) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: v.watched, length: v.lengthS, valueLabel: `${Math.round(pct)}%`, parts: [[CC[v.channel], v.watched]],
-      tip: `<b>${esc(v.title)}</b>${trow(CC[v.channel], 'Average view', mmss(v.watched))}${trow('', 'Length', mmss(v.lengthS))}${trow('', 'Watched', Math.round(pct) + '%')}` })),
-      { max: amax, track: (r) => r.length, valW: 48, aria: 'Average view duration against length', empty: 'No video has both a length and a YouTube average view yet.' });
-    lengthScatter(org); perDay(vs);
+  const RANGES = { today: 'Today', '7d': '7 days', '30d': '30 days', all: 'All' }, GROUPS = { day: 'By day', week: 'By week', video: 'By video' };
+  const SECTIONS = ['videos', 'platforms', 'watch', 'length', 'hours'];
+  const rangeStart = (r) => r === 'today' ? todayKey() : r === '7d' ? addDays(todayKey(), -6) : r === '30d' ? addDays(todayKey(), -29) : '0000-00-00';
+  const showAll = new Set();   // lists opened past their top 5 or 10 (until the page reloads)
+  function anControls(q) {
+    const seg = (name, opts, cur, aria) => `<div class="seg" role="group" aria-label="${aria}">${Object.entries(opts).map(([k, l]) => `<a role="button" href="${esc(anLink({ ...q, [name]: k }))}" aria-pressed="${k === cur}">${l}</a>`).join('')}</div>`;
+    const pls = { all: innerWidth < 640 ? 'All' : 'All platforms', ...Object.fromEntries(plsFor().map((p) => [p, p])) };
+    $('#an-controls').innerHTML = `<div class="ctl"><span class="ctl-l">Range</span>${seg('r', RANGES, q.r, 'Time range')}</div>
+      <div class="ctl"><span class="ctl-l">Group</span>${seg('g', GROUPS, q.g, 'Group by')}</div>
+      <div class="ctl"><span class="ctl-l">Platform</span>${seg('p', pls, q.p, 'Platform')}</div>`;
   }
+  const anLink = (q, ch = state.ch) => { const x = {}; for (const k of ['r', 'g', 'p', 'o']) if (q[k] && !(k === 'o' && !q[k].length) && !(k === 'p' && q[k] === 'all')) x[k] = Array.isArray(q[k]) ? q[k].join(',') : q[k]; return link('analytics', x, ch); };
+  function anVideos(q) {   // videos posted inside the range, with views on the chosen platform
+    const start = rangeStart(q.r);
+    return vids().filter((v) => v.day >= start && (q.p === 'all' || v[q.p]));
+  }
+  const vval = (v, p) => p === 'all' ? v.total : ((v[p] && v[p].views) || 0);
+
+  function renderAnalytics() {
+    const q = state.an; if (!plsFor().includes(q.p)) q.p = 'all';
+    anControls(q);
+    const vs = anVideos(q), org = vs.filter((v) => !v.paid), pls = q.p === 'all' ? plsFor() : [q.p], parts = pls.map((p) => [PC[p], p]);
+    const rangeTxt = q.r === 'today' ? 'today' : q.r === 'all' ? 'since we started counting' : `over the last ${RANGES[q.r]}`;
+    $$('.plat-legend').forEach((e) => legend(e, pls.map((p) => [PC[p], p])));
+    findings(vids());
+    legend($('#an-card-posts .ch-legend'), q.r === 'today' ? [] : scopeChs().map((c) => [CC[c], NAMES[c]]));
+    legend($('#an-card-likes .plat-legend'), pls.filter((p) => p !== 'Instagram').map((p) => [PC[p], p]));
+    // --- summary: views, likes, posts, followers ---
+    const periodRows = (metric, ps) => {
+      if (q.r === 'today') return hourGains(metric).map((r) => ({ ...r, tip: `<b>${esc(r.label)}</b>${ps.map((p) => trow(PC[p], p, fmt(r.by[p]))).join('')}` }));
+      const start = rangeStart(q.r); let rows = dayGains(metric, scopeChs(), ps).filter((r) => r.key >= start);
+      if (q.g === 'week') { const m = new Map(); for (const r of rows) { const k = wkey(r.key); const e = m.get(k) || { key: k, by: {}, total: 0, partial: false }; for (const p of ps) e.by[p] = (e.by[p] || 0) + (r.by[p] || 0); e.total += r.total; e.partial = e.partial || r.partial; m.set(k, e); } rows = [...m.values()]; }
+      return rows.map((r) => ({ ...r, label: q.g === 'week' ? 'wk ' + dlabel(r.key) : dlabel(r.key), tip: `<b>${q.g === 'week' ? 'Week of ' : ''}${esc(dlabel(r.key))}${r.key === todayKey() ? ' (so far)' : ''}</b>${r.partial ? `<div style="color:var(--muted)">counted from ${esc(hm(r.from))}, the first reading</div>` : ''}${ps.map((p) => trow(PC[p], p, fmt(r.by[p]))).join('')}${trow('', 'Total', fmt(r.total))}` }));
+    };
+    const sumCard = (id, title, line, head) => { $(`#an-${id}-title`).textContent = title; $(`#an-${id}-line`).textContent = line; $(`#an-${id}-head`).innerHTML = head; };
+    const rankRows = (list, valFn, fmtFn) => list.slice(0, 10).map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: valFn(v), valueLabel: fmtFn ? fmtFn(v) : undefined, parts: [[CC[v.channel], valFn(v)]], tip: videoTip(v), href: vhref(v) }));
+    if (q.g === 'video') {
+      const byV = [...org].sort((a, b) => vval(b, q.p) - vval(a, q.p));
+      sumCard('views', 'Views by video', `The ten most viewed videos posted ${rangeTxt}${q.p === 'all' ? '' : ', ' + q.p + ' views'}. Tap one for its numbers.`, `<b>${fmt(byV.reduce((s, v) => s + vval(v, q.p), 0))}</b> views`);
+      hbars($('#an-views'), byV.slice(0, 10).map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: vval(v, q.p), parts: pls.map((p) => [PC[p], (v[p] && v[p].views) || 0]), tip: videoTip(v), href: vhref(v) })), { empty: 'No videos posted in this range.' });
+      const lp = pls.filter((p) => p !== 'Instagram'), byL = [...org].sort((a, b) => likesOf(b, q.p === 'all' ? null : q.p) - likesOf(a, q.p === 'all' ? null : q.p));
+      sumCard('likes', 'Likes by video', `The ten most liked videos posted ${rangeTxt} (YouTube and TikTok; Instagram likes are not read yet).`, `<b>${fmt(byL.reduce((s, v) => s + likesOf(v, q.p === 'all' ? null : q.p), 0))}</b> likes`);
+      hbars($('#an-likes'), byL.slice(0, 10).filter((v) => likesOf(v) > 0).map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: likesOf(v, q.p === 'all' ? null : q.p), parts: lp.map((p) => [PC[p], likesOf(v, p)]), tip: videoTip(v, trow('', 'Likes', fmt(likesOf(v)))), href: vhref(v) })), { empty: q.p === 'Instagram' ? 'Instagram likes are not read yet.' : 'No likes in this range yet.' });
+    } else {
+      const vr = periodRows('views', pls), vt = vr.reduce((s, r) => s + r.total, 0);
+      sumCard('views', q.r === 'today' ? 'Views gained each hour today' : `Views gained ${q.g === 'week' ? 'each week' : 'each day'}`, `New views on every video, all posts counted, ${rangeTxt}. Faded bars started mid-day, at the Mac's first reading.`, `<b>+${fmt(vt)}</b> views`);
+      vbars($('#an-views'), vr, { parts, aria: 'Views gained per period', empty: 'The Mac has not kept readings for this range yet.' });
+      const lp = pls.filter((p) => p !== 'Instagram'), lr = lp.length ? periodRows('likes', lp) : [], lt = lr.reduce((s, r) => s + r.total, 0);
+      if (lr.some((r) => r.total)) {
+        sumCard('likes', q.r === 'today' ? 'Likes gained each hour today' : `Likes gained ${q.g === 'week' ? 'each week' : 'each day'}`, `New likes on YouTube and TikTok ${rangeTxt}. Counted since Dec 15; Instagram likes are not read yet.`, `<b>+${fmt(lt)}</b> likes`);
+        vbars($('#an-likes'), lr, { parts: lp.map((p) => [PC[p], p]), aria: 'Likes gained per period' });
+      } else {   // likes readings started on Dec 15 evening: until there are two days, show likes by the day the video went out
+        const start = rangeStart(q.r), days = {}; for (const v of org.filter((v) => v.day >= start)) { const k = q.g === 'week' ? wkey(v.day) : v.day; days[k] = days[k] || { key: k, by: {}, total: 0 }; for (const p of lp) { days[k].by[p] = (days[k].by[p] || 0) + likesOf(v, p); days[k].total += likesOf(v, p); } }
+        const rows = Object.values(days).sort((a, b) => a.key.localeCompare(b.key)).map((r) => ({ ...r, label: dlabel(r.key), tip: `<b>Posted ${q.g === 'week' ? 'the week of ' : ''}${esc(dlabel(r.key))}</b>${lp.map((p) => trow(PC[p], p, fmt(r.by[p]))).join('')}` }));
+        sumCard('likes', 'Likes, by the day the video went out', `Likes so far on the videos posted each ${q.g === 'week' ? 'week' : 'day'} (YouTube and TikTok). Likes gained per day appear once the Mac has two days of likes readings.`, `<b>${fmt(rows.reduce((s, r) => s + r.total, 0))}</b> likes`);
+        vbars($('#an-likes'), rows, { parts: lp.map((p) => [PC[p], p]), aria: 'Likes by posting day', empty: q.p === 'Instagram' ? 'Instagram likes are not read yet.' : 'No videos posted in this range.' });
+      }
+    }
+    // posts
+    const start = rangeStart(q.r), cs = scopeChs(), inR = vids().filter((v) => v.day >= start), tgt = cs.reduce((s, c) => s + target(c), 0);
+    if (q.r === 'today') {
+      $('#an-posts-title').textContent = 'Posted today'; $('#an-posts-line').textContent = 'New videos today against the target (each goes to every platform the channel is on).'; $('#an-posts-head').innerHTML = `<b>${inR.length}</b> of ${tgt}`;
+      $('#an-posts').innerHTML = `<div class="statbig"><b>${inR.length}</b><span>of ${tgt} posted today</span></div>${inR.length ? `<ul class="vlist">${inR.map((v) => `<li><a href="${vhref(v)}"><span class="dot ${CC[v.channel]}"></span>${esc(noEmoji(v.title))}<span class="n">${esc(hm(v.published))}</span></a></li>`).join('')}</ul>` : ''}`;
+    } else {
+      const first = inR.map((v) => v.day).sort()[0] || todayKey(), keys = []; for (let k = first; k <= todayKey(); k = addDays(k, 1)) keys.push(k);
+      const per = new Map(); for (const k of keys) { const kk = q.g === 'week' ? wkey(k) : k; if (!per.has(kk)) per.set(kk, { key: kk, by: Object.fromEntries(cs.map((c) => [c, 0])), total: 0 }); }
+      for (const v of inR) { const kk = q.g === 'week' ? wkey(v.day) : v.day; const e = per.get(kk); if (e) { e.by[v.channel]++; e.total++; } }
+      const rows = [...per.values()].map((r) => ({ ...r, label: q.g === 'week' ? 'wk ' + dlabel(r.key) : dlabel(r.key), tip: `<b>${q.g === 'week' ? 'Week of ' : ''}${esc(dlabel(r.key))}</b>${cs.map((c) => trow(CC[c], NAMES[c], r.by[c])).join('')}` }));
+      $('#an-posts-title').textContent = `Videos posted ${q.g === 'week' ? 'each week' : 'each day'}`; $('#an-posts-line').textContent = `New videos ${rangeTxt}, by channel. The line is the target: ${tgt * (q.g === 'week' ? 7 : 1)} a ${q.g === 'week' ? 'week' : 'day'}${cs.length > 1 ? ' for these channels together' : ''}.`;
+      $('#an-posts-head').innerHTML = `<b>${inR.length}</b> videos`;
+      vbars($('#an-posts'), rows, { parts: cs.map((c) => [CC[c], c]), ref: tgt * (q.g === 'week' ? 7 : 1), refLabel: `target ${tgt * (q.g === 'week' ? 7 : 1)}`, int: true, aria: 'Videos posted per period', empty: 'No videos posted in this range.' });
+    }
+    // followers
+    const fr = series('followers', cs, pls).filter((x) => dkey(x.t) >= start), fl = followersNow(), ftot = pls.map((p) => fl[p]).filter((x) => x != null).reduce((a, b) => a + b, 0);
+    $('#an-followers-head').innerHTML = `<b>${fmt(ftot)}</b> followers`;
+    $('#an-followers-line').textContent = `Followers on each platform ${rangeTxt}, read every 15 minutes.`;
+    lineChart($('#an-followers'), pls.map((p) => ({ name: p, cls: PC[p], pts: fr.filter((x) => x.by[p] != null).map((x) => [x.t, x.by[p]]) })).filter((s) => s.pts.length), { endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Followers over time', empty: 'No follower readings for this range yet.' });
+    legend($('#an-followers-legend'), pls.map((p) => [PC[p], p, true]));
+    sections(q, vs, org);
+    // a drill-down asked for one chart: open its section if it has one, bring it into view and mark it for a moment
+    if (state.focus) { const f = state.focus; state.focus = null; const el = $(`#an-card-${f}`) || $(`#an-sec-${f}`); if (el) { if (el.tagName === 'DETAILS') el.open = true; requestAnimationFrame(() => { el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }); } }
+  }
+
+  function sections(q, vs, org) {
+    const open = new Set(q.o || []);
+    const sec = (id, title, head, body) => `<details class="card sec" id="an-sec-${id}" data-sec="${id}"${open.has(id) ? ' open' : ''}><summary><span class="st">${title}</span><span class="sh">${head}</span>${CHEV}</summary><div class="sbody">${open.has(id) ? body() : ''}</div></details>`;
+    const more = (id, n, shown) => n > shown ? `<button type="button" class="more-btn" data-more="${id}">Show all ${n}</button>` : (showAll.has(id) && n > 5 ? `<button type="button" class="more-btn" data-less="${id}">Show fewer</button>` : '');
+    const lim = (id, n) => showAll.has(id) ? Infinity : n;
+    const rk = [...org].sort((a, b) => vval(b, q.p) - vval(a, q.p)), topV = rk[0];
+    const sh = PL.filter((p) => plsFor().includes(p)), byP = Object.fromEntries(sh.map((p) => [p, org.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)])), tp = sh.reduce((s, p) => s + byP[p], 0), lead = [...sh].sort((a, b) => byP[b] - byP[a])[0];
+    const st = vs.filter((v) => v.stayed != null), stAvg = st.length ? st.reduce((s, v) => s + v.stayed, 0) / st.length : null;
+    const lk = org.filter((v) => v.lengthS && v.hours > 6), shrt = lk.filter((v) => v.lengthS <= 50), lng = lk.filter((v) => v.lengthS > 60);
+    const curves = state.a.curves || {}, early = []; for (const v of org) { const c = curves[v.channel + ':' + v.key]; if (!c) continue; const pts = c.filter((p) => p[1] != null && p[0] <= 48).map((p) => [p[0], p[1]]); if (pts.length >= 2) early.push({ v, pts: [[0, 0], ...pts] }); }
+    const at6 = (e) => { const p = e.pts.filter((x) => x[0] <= 6).pop(); return p ? p[1] : 0; }; early.sort((a, b) => at6(b) - at6(a));
+    const filt = (state.vfilter || '').toLowerCase(), rkF = filt ? rk.filter((v) => v.title.toLowerCase().includes(filt)) : rk;
+    $('#an-sections').innerHTML = [
+      sec('videos', 'Videos', rk.length ? `${rk.length} videos · top: ${esc(trunc(noEmoji(topV.title), 30))} ${short(vval(topV, q.p))}` : 'No videos in this range', () => `<div class="sec-tools"><label class="sr" for="vfind">Find a video</label><input id="vfind" type="search" placeholder="Find a video" value="${esc(state.vfilter || '')}"></div>
+        <div class="legend plat-legend"></div><div class="chart" id="an-rank"></div>${more('rank', rkF.length, Math.min(rkF.length, lim('rank', 5)))}`),
+      sec('platforms', 'Platforms', tp ? `${lead} ${Math.round(100 * byP[lead] / tp)}% of views` : 'No views yet', () => `<div id="an-psplit"></div><h3 class="subh">Where each video lands</h3><div class="legend plat-legend"></div><div class="chart" id="an-share"></div>${more('share', org.filter((v) => v.total >= 50).length, Math.min(org.filter((v) => v.total >= 50).length, lim('share', 5)))}`),
+      sec('watch', 'Watch-through', stAvg != null ? `stayed ${Math.round(stAvg)}% on average · ${st.filter((v) => v.stayed >= GOOD).length} of ${st.length} at ${GOOD}%+` : 'No YouTube Studio numbers yet', () => `<h3 class="subh">Stayed to watch</h3><p class="hint">Share of people shown the Short on YouTube who did not swipe away. The line is ${GOOD}%.</p><div class="chart" id="an-stayed"></div>${more('stayed', st.length, Math.min(st.length, lim('stayed', 5)))}
+        <h3 class="subh">How much of each video gets watched</h3><p class="hint">Average view (filled) against the video's length (track).</p><div class="chart" id="an-avd"></div>${more('avd', vs.filter((v) => v.watched && v.lengthS).length, Math.min(vs.filter((v) => v.watched && v.lengthS).length, lim('avd', 5)))}`),
+      sec('length', 'Length', shrt.length && lng.length ? `50 s or less: median ${short(median(shrt.map((v) => v.total)))} · over 1 min: ${short(median(lng.map((v) => v.total)))}` : `${lk.length} videos with a known length`, () => `<p class="hint">Each dot is a video: its length across, its views up. TikTok only pays for videos over a minute (the line). Tap a dot for the video.</p><div class="legend ch-legend"></div><div class="chart" id="an-len"></div>`),
+      sec('hours', 'First hours on YouTube', early.length ? `fastest first 6 h: ${esc(trunc(noEmoji(early[0].v.title), 28))} ${short(at6(early[0]))}` : 'Recorded for new videos from Dec 15', () => `<p class="hint">YouTube views by hours since posting, one line per video. Where a line flattens, YouTube stopped showing it. Tap a line for the video.</p><div class="legend" id="an-early-legend"></div><div class="chart" id="an-early"></div>`),
+    ].join('');
+    $$('#an-sections .plat-legend').forEach((e) => legend(e, (q.p === 'all' ? plsFor() : [q.p]).map((p) => [PC[p], p])));
+    $$('#an-sections .ch-legend').forEach((e) => legend(e, scopeChs().map((c) => [CC[c], NAMES[c]])));
+    const pls = q.p === 'all' ? plsFor() : [q.p];
+    if (open.has('videos')) hbars($('#an-rank'), rkF.slice(0, lim('rank', 5)).map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: vval(v, q.p), parts: pls.map((p) => [PC[p], (v[p] && v[p].views) || 0]), tip: videoTip(v), href: vhref(v) })), { aria: 'Views per video, ranked', empty: filt ? 'No video matches.' : 'No videos in this range.' });
+    if (open.has('platforms')) {
+      $('#an-psplit').innerHTML = scopeChs().map((c) => { const cv = org.filter((v) => v.channel === c), ps = plOf(c), by = Object.fromEntries(ps.map((p) => [p, cv.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)])), tot = ps.reduce((s, p) => s + by[p], 0);
+        return tot ? `<div class="splitrow"><div class="head"><span><span class="dot ${CC[c]}"></span>${NAMES[c]}</span><span>${fmt(tot)}</span></div><div class="split">${ps.filter((p) => by[p]).map((p) => `<span class="${PC[p]}" style="width:${100 * by[p] / tot}%"></span>`).join('')}</div><div class="splitlab">${ps.map((p) => `<span><span class="dot ${PC[p]}"></span>${p} ${fmt(by[p])} · ${Math.round(100 * by[p] / tot)}%</span>`).join('')}</div></div>` : ''; }).join('') || '<p class="empty">No views in this range.</p>';
+      const shv = org.filter((v) => v.total >= 50).sort((a, b) => b.published.localeCompare(a.published));
+      hbars($('#an-share'), shv.slice(0, lim('share', 5)).map((v) => { const top = PL.filter((p) => v[p]).sort((x, y) => (v[y].views || 0) - (v[x].views || 0))[0];
+        return { label: noEmoji(v.title), ch: CC[v.channel], value: 100, valueLabel: `${{ YouTube: 'YT', TikTok: 'TT', Instagram: 'IG' }[top]} ${Math.round(100 * (v[top].views || 0) / v.total)}%`, parts: PL.map((p) => [PC[p], 100 * ((v[p] && v[p].views) || 0) / v.total]), href: vhref(v),
+          tip: `<b>${esc(v.title)}</b>${PL.filter((p) => v[p]).map((p) => trow(PC[p], p, `${Math.round(100 * (v[p].views || 0) / v.total)}% · ${fmt(v[p].views)}`)).join('')}` }; }), { max: 100, valW: 64, aria: 'Platform share of each video', empty: 'No video has 50 views yet.' });
+    }
+    if (open.has('watch')) {
+      const s2 = [...st].sort((a, b) => b.stayed - a.stayed);
+      hbars($('#an-stayed'), s2.slice(0, lim('stayed', 5)).map((v) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: v.stayed, valueLabel: Math.round(v.stayed) + '%', parts: [[CC[v.channel], v.stayed]], href: vhref(v), tip: `<b>${esc(v.title)}</b>${trow(CC[v.channel], 'Stayed to watch', Math.round(v.stayed) + '%')}${trow('yt', 'YouTube views', fmt(v.YouTube.views))}` })), { max: 100, ref: GOOD, refLabel: `${GOOD}%`, aria: 'Stayed to watch per video', empty: 'YouTube Studio numbers have not been read for these videos.' });
+      const av = vs.filter((v) => v.watched && v.lengthS).map((v) => ({ v, pct: 100 * v.watched / v.lengthS })).sort((a, b) => b.pct - a.pct), amax = Math.max(1, ...av.map((x) => Math.max(x.v.lengthS, x.v.watched)));
+      hbars($('#an-avd'), av.slice(0, lim('avd', 5)).map(({ v, pct }) => ({ label: noEmoji(v.title), ch: CC[v.channel], value: v.watched, length: v.lengthS, valueLabel: `${Math.round(pct)}%`, parts: [[CC[v.channel], v.watched]], href: vhref(v), tip: `<b>${esc(v.title)}</b>${trow(CC[v.channel], 'Average view', mmss(v.watched))}${trow('', 'Length', mmss(v.lengthS))}` })), { max: amax, track: (r) => r.length, valW: 48, aria: 'Average view against length', empty: 'No video has both a length and an average view yet.' });
+    }
+    if (open.has('length')) lengthScatter(org);
+    if (open.has('hours')) {
+      legend($('#an-early-legend'), [...new Set(early.map((e) => e.v.channel))].map((c) => [CC[c], NAMES[c], true]));
+      lineChart($('#an-early'), early.map((e, i) => ({ name: e.v.title, label: i < 3 ? noEmoji(e.v.title) : false, cls: CC[e.v.channel], pts: e.pts, w: i < 3 ? 2.2 : 1.4, faint: i >= 3, href: vhref(e.v) })),
+        { x0: 0, x1: Math.min(48, Math.max(6, ...early.flatMap((e) => e.pts.map((p) => p[0])))), endLabels: true, endDots: false, mode: 'nearest', xname: (h) => `${h < 1 ? Math.round(h * 60) + ' min' : h.toFixed(1) + ' h'} after posting`,
+          xticks: (a, b) => [0, 6, 12, 24, 36, 48].filter((h) => h <= b).map((h) => [h, h + 'h']), aria: 'YouTube views in the first 48 hours', empty: 'Hour-by-hour views are recorded for each new video from Dec 15.' });
+    }
+    const fi = $('#vfind'); if (fi) fi.addEventListener('input', () => { state.vfilter = fi.value; const pos = fi.selectionStart; sections(state.an, anVideos(state.an), anVideos(state.an).filter((v) => !v.paid)); const f2 = $('#vfind'); f2.focus(); f2.setSelectionRange(pos, pos); });
+  }
+  // sections: remember which are open (in the address and in this browser); "show all" buttons
+  document.addEventListener('toggle', (e) => {
+    const d = e.target; if (!d.matches || !d.matches('details.sec')) return;
+    const o = new Set(state.an.o || []); const had = o.has(d.dataset.sec); if (d.open === had) return;
+    if (d.open) o.add(d.dataset.sec); else o.delete(d.dataset.sec);
+    state.an.o = SECTIONS.filter((s) => o.has(s)); saveAn(); history.replaceState(null, '', anLink(state.an)); draw();
+  }, true);
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest && e.target.closest('[data-more],[data-less]'); if (!b) return;
+    if (b.dataset.more) showAll.add(b.dataset.more); else showAll.delete(b.dataset.less); draw();
+  });
 
   function lengthScatter(org) {
     const el = $('#an-len'), pts = org.filter((v) => v.lengthS && v.total > 0);
-    if (pts.length < 2) return emptyChart(el, 'Lengths come from TikTok Studio; not enough videos have one yet.');
+    if (pts.length < 2) return emptyChart(el, 'Lengths come from TikTok Studio; not enough videos in this range have one yet.');
     const W = width(el), H = W < 500 ? 240 : 280, L = 46, R = 16, T = 12, B = 34;
     const xmax = Math.max(...pts.map((v) => v.lengthS), 70), xst = xmax <= 150 ? 30 : xmax <= 360 ? 60 : 120, xm = { max: Math.ceil(xmax / xst) * xst, ticks: Array.from({ length: Math.ceil(xmax / xst) + 1 }, (_, i) => i * xst) }, ym = nice(Math.max(...pts.map((v) => v.total)));
     const X = (s) => L + (W - L - R) * s / xm.max, Y = (v) => T + (H - T - B) * (1 - v / ym.max);
@@ -385,55 +615,59 @@
     for (const s of xm.ticks) g += `<text x="${X(s)}" y="${H - 14}" text-anchor="middle">${mmss(s)}</text>`;
     g += `<line class="base" x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}"/><line class="ref" x1="${X(60)}" x2="${X(60)}" y1="${T}" y2="${Y(0)}"/><text class="lab" x="${X(60) + 6}" y="${Y(0) - 6}">1 min</text>`;
     const top = [...pts].sort((a, b) => b.total - a.total).slice(0, 2);
-    for (const v of pts) g += `<circle cx="${X(v.lengthS)}" cy="${Y(v.total)}" r="5.5" class="f-${CC[v.channel]}" stroke="var(--panel)" stroke-width="2"/><circle class="hit" cx="${X(v.lengthS)}" cy="${Y(v.total)}" r="13" data-tip="${tipId(videoTip(v, trow('', 'Length', mmss(v.lengthS))))}"/>`;
+    for (const v of pts) g += `<circle cx="${X(v.lengthS)}" cy="${Y(v.total)}" r="5.5" class="f-${CC[v.channel]}" stroke="var(--panel)" stroke-width="2"/><a href="${vhref(v)}" aria-label="${esc(v.title)}"><circle class="hit" cx="${X(v.lengthS)}" cy="${Y(v.total)}" r="13" data-tip="${tipId(videoTip(v, trow('', 'Length', mmss(v.lengthS))))}"/></a>`;
     for (const v of top) { const x = X(v.lengthS), right = x < W * .6; g += `<text class="lab" x="${right ? x + 10 : x - 10}" y="${Y(v.total) + 4}" text-anchor="${right ? 'start' : 'end'}">${esc(trunc(noEmoji(v.title), Math.floor(W / 16)))}</text>`; }
     el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Video length against views">${g}<text x="${W - R}" y="${H - 1}" text-anchor="end">length</text></svg>`;
   }
 
-  function perDay(vs) {
-    const el = $('#an-perday'), cs = state.ch === 'all' ? CHS : [state.ch];
-    if (!vs.length) return emptyChart(el, 'No videos yet.');
-    const first = vs.map((v) => v.day).sort()[0], days = []; for (let d = new Date(first + 'T12:00'); dkey(d) <= dkey(Date.now()); d.setDate(d.getDate() + 1)) days.push(dkey(d));
-    const n = Object.fromEntries(days.map((d) => [d, Object.fromEntries(cs.map((c) => [c, vs.filter((v) => v.day === d && v.channel === c).length]))]));
-    const W = width(el), H = W < 500 ? 220 : 250, L = 34, R = 10, T = 14, B = 32, ym = nice(Math.max(TARGET + 1, ...days.flatMap((d) => cs.map((c) => n[d][c]))), 4);
-    const X0 = (i) => L + (W - L - R) * i / days.length, bw = (W - L - R) / days.length, Y = (v) => T + (H - T - B) * (1 - v / ym.max);
-    const inner = Math.min(bw * .8, cs.length * 26), each = inner / cs.length;
-    let g = '';
-    for (const v of ym.ticks) g += `<line class="gl" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
-    days.forEach((d, i) => {
-      const cx = X0(i) + bw / 2;
-      cs.forEach((c, j) => { const v = n[d][c], x = cx - inner / 2 + j * each; if (v) g += `<rect x="${x + 1}" y="${Y(v)}" width="${Math.max(2, each - 2)}" height="${Y(0) - Y(v)}" rx="${Math.min(4, (each - 2) / 2)}" class="f-${CC[c]}"/>`; });
-      g += `<rect class="hit" x="${X0(i)}" y="${T}" width="${bw}" height="${H - T - B}" data-tip="${tipId(`<b>${esc(tfmt(d + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))}</b>${cs.map((c) => trow(CC[c], NAMES[c], n[d][c] + ' video' + (n[d][c] === 1 ? '' : 's'))).join('')}`)}"/>`;
-      if (days.length <= 10 || i % Math.ceil(days.length / 8) === 0) g += `<text x="${cx}" y="${H - 12}" text-anchor="middle">${esc(tfmt(d + 'T12:00', { month: 'short', day: 'numeric' }))}</text>`;
-    });
-    g += `<line class="base" x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}"/><line class="ref" x1="${L}" x2="${W - R}" y1="${Y(TARGET)}" y2="${Y(TARGET)}"/><text class="lab" x="${W - R}" y="${Y(TARGET) - 6}" text-anchor="end">target ${TARGET}</text>`;
-    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Videos posted per day">${g}</svg>`;
+  function findings(vs) {
+    const out = [], add = (lvl, pri, html) => out.push({ pri, html: `<li>${S[lvl]}<span>${html}</span></li>` });
+    const org = vs.filter((v) => !v.paid), name = (v) => `<a href="${vhref(v)}"><b>${esc(noEmoji(v.title))}</b></a>`;
+    const fresh = org.filter((v) => v.hours <= 24 && v.hours >= 1).sort((a, b) => b.total / b.hours - a.total / a.hours)[0];
+    if (fresh) add('good', 1, `Fastest in the last day: ${name(fresh)}, ${fmt(fresh.total / fresh.hours)} views an hour.`);
+    const rated = org.filter((v) => v.stayed != null && v.YouTube.views >= 100);
+    const weak = rated.filter((v) => v.stayed < 50), good = rated.filter((v) => v.stayed >= GOOD);
+    if (weak.length) add('warning', 2, `Lost people in the first second (under 50% stayed): ${weak.map((v) => `${name(v)} ${Math.round(v.stayed)}%`).join(', ')}. The opening picture is the fix.`);
+    const days = [...new Set(vs.map((v) => v.day))].sort().slice(-7), pcs = scopeChs().filter((c) => target(c) === TARGET);
+    if (days.length >= 2 && pcs.length) { const per = vs.filter((v) => days.includes(v.day) && pcs.includes(v.channel)).length / days.length / pcs.length; add(per >= TARGET ? 'good' : 'warning', 3, `Pace: ${per.toFixed(1)} new videos a day per channel over the last ${days.length} posting days, against a target of ${TARGET}.`); }
+    const top = [...org].sort((a, b) => b.total - a.total).slice(0, 3);
+    if (top.length) add('good', 4, `Most watched without paid help: ${top.map((v) => `${name(v)} ${fmt(v.total)}`).join(', ')}.`);
+    if (good.length) add('good', 5, `Held people on YouTube (${GOOD}%+ stayed): ${good.map((v) => `${name(v)} ${Math.round(v.stayed)}%`).join(', ')}.`);
+    const lr = org.filter((v) => likeRate(v) != null).sort((a, b) => likeRate(b) - likeRate(a))[0];
+    if (lr) add('info', 6, `Most liked for its views: ${name(lr)}, ${likeRate(lr).toFixed(1)} likes per 1,000 views.`);
+    for (const c of scopeChs()) {
+      const cv = vids(c), ps = plOf(c), by = Object.fromEntries(ps.map((p) => [p, cv.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)])), tot = ps.reduce((s, p) => s + by[p], 0); if (!tot || ps.length < 2) continue;
+      add('info', 7, `${NAMES[c]}: ${ps.filter((p) => by[p]).sort((x, y) => by[y] - by[x]).map((p) => `${p} ${Math.round(100 * by[p] / tot)}%`).join(', ')} of views.`);
+    }
+    const lk = org.filter((v) => v.lengthS && v.hours > 6), sh = lk.filter((v) => v.lengthS <= 50), lg = lk.filter((v) => v.lengthS > 60);
+    if (sh.length >= 2 && lg.length >= 2) add('info', 8, `Length: 50 seconds or less, median ${fmt(median(sh.map((v) => v.total)))} views a video (${sh.length} videos); over a minute, median ${fmt(median(lg.map((v) => v.total)))} (${lg.length}). Over a minute is what TikTok pays for.`);
+    for (const v of vs.filter((x) => x.paid)) add('warning', 9, `${name(v)}: ${esc(v.note)}. Left out of the rankings and medians.`);
+    out.sort((a, b) => a.pri - b.pri);
+    const all = showAll.has('find');
+    $('#an-findings').innerHTML = out.slice(0, all ? 99 : 5).map((x) => x.html).join('') || '<li class="empty">Not enough numbers yet.</li>';
+    $('#an-find-more').innerHTML = out.length > 5 ? (all ? '<button type="button" class="more-btn" data-less="find">Show the top 5</button>' : `<button type="button" class="more-btn" data-more="find">Show all ${out.length}</button>`) : '';
   }
 
-  function findings(vs) {
-    const out = [], add = (lvl, html) => out.push(`<li>${S[lvl]}<span>${html}</span></li>`);
-    const org = vs.filter((v) => !v.paid), name = (v) => `<b>${esc(noEmoji(v.title))}</b>`;
-    const top = [...org].sort((a, b) => b.total - a.total).slice(0, 3);
-    if (top.length) add('good', `Most watched without paid help: ${top.map((v) => `${name(v)} ${fmt(v.total)}`).join(', ')}.`);
-    for (const c of (state.ch === 'all' ? CHS : [state.ch])) {
-      const cv = vids(c), by = Object.fromEntries(PL.map((p) => [p, cv.reduce((s, v) => s + ((v[p] && v[p].views) || 0), 0)])), tot = PL.reduce((s, p) => s + by[p], 0); if (!tot) continue;
-      const order = PL.filter((p) => by[p]).sort((x, y) => by[y] - by[x]);
-      add('info', `${NAMES[c]}: ${order.map((p) => `${p} ${Math.round(100 * by[p] / tot)}%`).join(', ')} of views.`);
-    }
-    const rated = org.filter((v) => v.stayed != null && v.YouTube.views >= 100);
-    const good = rated.filter((v) => v.stayed >= GOOD), weak = rated.filter((v) => v.stayed < 50);
-    if (good.length) add('good', `Held people on YouTube (${GOOD}%+ stayed): ${good.map((v) => `${name(v)} ${Math.round(v.stayed)}%`).join(', ')}.`);
-    if (weak.length) add('warning', `Lost people in the first second (under 50% stayed): ${weak.map((v) => `${name(v)} ${Math.round(v.stayed)}%`).join(', ')}. The opening picture is the fix.`);
-    const lk = org.filter((v) => v.lengthS && v.hours > 6), sh = lk.filter((v) => v.lengthS <= 50), lg = lk.filter((v) => v.lengthS > 60);
-    if (sh.length >= 2 && lg.length >= 2) add('info', `Length: 50 seconds or less, median ${fmt(median(sh.map((v) => v.total)))} views a video (${sh.length} videos); over a minute, median ${fmt(median(lg.map((v) => v.total)))} (${lg.length}). Over a minute is what TikTok pays for.`);
-    const fresh = org.filter((v) => v.hours <= 24 && v.hours >= 1).sort((a, b) => b.total / b.hours - a.total / a.hours)[0];
-    if (fresh) add('good', `Fastest in the last day: ${name(fresh)}, ${fmt(fresh.total / fresh.hours)} views an hour.`);
-    const days = [...new Set(vs.map((v) => v.day))].sort().slice(-7), cs = state.ch === 'all' ? CHS : [state.ch];
-    const pcs = cs.filter((c) => target(c) === TARGET);   // the pace is for the four-a-day channels (the kids channel posts once a day)
-    if (days.length >= 2 && pcs.length) { const per = vs.filter((v) => days.includes(v.day) && pcs.includes(v.channel)).length / days.length / pcs.length; add(per >= TARGET ? 'good' : 'warning', `Pace: ${per.toFixed(1)} new videos a day per channel over the last ${days.length} posting days, against a target of ${TARGET}.`); }
-    for (const v of vs.filter((x) => x.paid)) add('warning', `${name(v)}: ${esc(v.note)}. Left out of the rankings and medians.`);
-    if (state.ch === 'all') { const ma = median(vids('turnsout').filter((v) => !v.paid).map((v) => v.total)), mb = median(vids('obh').filter((v) => !v.paid).map((v) => v.total)); if (ma != null && mb != null) add('info', `Typical video: Turns Out ${fmt(ma)} views, Okay But How ${fmt(mb)}.`); }
-    $('#an-findings').innerHTML = out.join('') || '<li class="empty">Not enough numbers yet.</li>';
+  // ---------- one video ----------
+  function renderVideo() {
+    const [c, key] = (state.vid || '').split('/'), v = state.a.videos.find((x) => x.channel === c && x.key === key), el = $('#video-view');
+    if (!v) { el.innerHTML = `<section class="card"><p class="empty">That video is not in the numbers (it may have been taken down). <a href="#videos">All videos</a></p></section>`; $('#page-title').textContent = 'Video'; return; }
+    $('#page-title').textContent = 'Video'; document.title = `${noEmoji(v.title)} · Channel Desk`;
+    const same = vids(v.channel).filter((x) => !x.paid).sort((a, b) => b.total - a.total), rank = same.indexOf(v) + 1, med = median(same.map((x) => x.total));
+    const pls = plOf(v.channel), row = (p) => { const x = v[p]; const u = x && safe(x.url);
+      return `<tr><td><span class="dot ${PC[p]}"></span> ${p}</td><td class="n"><b>${x ? fmt(x.views) : '–'}</b></td><td class="n">${x && x.likes != null ? fmt(x.likes) : '–'}</td><td class="n">${x && x.comments != null ? fmt(x.comments) : '–'}</td><td class="n">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Open ↗</a>` : '–'}</td></tr>`; };
+    const k = (label, val, small) => `<div class="kpi"><b>${val}</b><span>${label}${small ? ` · ${small}` : ''}</span></div>`;
+    el.innerHTML = `<p><a class="back" href="${esc(link('videos', {}, state.ch))}" data-back>${CHEV.replace('class="chev"', 'class="chev left"')}Back</a></p>
+      <section class="card vdetail"><a class="vd-thumb" ${vlink(v) ? `href="${esc(vlink(v))}" target="_blank" rel="noopener"` : ''} aria-label="Watch it"><span class="ph">${esc(noEmoji(v.title))}</span>${thumb(ytId(v))}</a>
+        <div class="vd-body"><p class="vd-ch"><span class="dot ${CC[v.channel]}"></span> ${NAMES[v.channel]}</p><h2 class="vd-title">${esc(v.title)}${v.paid ? '<span class="tag">paid views</span>' : ''}</h2>
+          <p class="sub">Posted ${esc(when(v.published))} · ${ago(v.published)}${v.lengthS ? ` · ${mmss(v.lengthS)} long` : ''}</p>
+          <div class="kpis vd-k">${k('views', fmt(v.total), rank ? `#${rank} of ${same.length}` : '')}${k('likes', fmt(likesOf(v)), likeRate(v) != null ? likeRate(v).toFixed(1) + ' per 1,000 views' : '')}${k('stayed to watch', v.stayed != null ? Math.round(v.stayed) + '%' : '–', 'YouTube')}${k('average view', v.watched ? mmss(v.watched) : '–', v.watched && v.lengthS ? Math.round(100 * v.watched / v.lengthS) + '% of it' : '')}</div>
+          ${med ? `<p class="hint">${v.total >= med ? `${(v.total / med).toFixed(1)}× the channel's typical video` : `${Math.round(100 * v.total / med)}% of the channel's typical video`} (median ${fmt(med)} views).</p>` : ''}
+          <div class="scroll"><table><thead><tr><th>Platform</th><th class="n">Views</th><th class="n">Likes</th><th class="n">Comments</th><th class="n">Post</th></tr></thead><tbody>${pls.map(row).join('')}</tbody></table></div></div></section>
+      <section class="card"><div class="card-head"><div><h2>Views in its first hours</h2><p class="hint">Views by hours since it went out, per platform, from the Mac's readings (YouTube from Dec 14, TikTok and Instagram from Dec 15).</p></div></div><div class="legend" id="vd-legend"></div><div class="chart" id="vd-curve"></div></section>`;
+    const c2 = (state.a.curves || {})[v.channel + ':' + v.key] || [], ser = pls.map((p) => { const i = PL.indexOf(p) + 1; return { name: p, cls: PC[p], pts: c2.filter((x) => x[i] != null).map((x) => [x[0], x[i]]) }; }).filter((s) => s.pts.length >= 2);
+    legend($('#vd-legend'), ser.map((s) => [s.cls, s.name, true]));
+    lineChart($('#vd-curve'), ser, { x0: 0, x1: Math.max(1, ...ser.flatMap((s) => s.pts.map((p) => p[0]))), endLabels: true, xticks: (a, b) => [0, 1, 2, 3, 6, 12, 24, 36, 48, 72].filter((h) => h <= b && (b < 12 || h >= 6 || h === 0)).map((h) => [h, h + 'h']), xname: (h) => `${h < 1 ? Math.round(h * 60) + ' min' : h.toFixed(1) + ' h'} after posting`, aria: 'Views in the first hours', empty: v.hours > 72 ? 'This video went out before the Mac kept hour-by-hour readings.' : 'Not enough readings yet; they come every 15 minutes.' });
   }
 
   // ---------- Coming soon ----------
@@ -485,33 +719,63 @@
   }
 
   // ---------- routing ----------
-  const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, soon: renderSoon, notes: renderNotes, links: renderLinks };
+  // addresses: #tab[/channel][?options]. #analytics/obh?r=7d&g=day&p=YouTube&o=videos,watch&f=views, #videos/all?sort=likes&p=TikTok,
+  // #video/<channel>/<key> for one video. Drill-down links push a new address, so the back button returns; changing a filter
+  // replaces it. The analytics and video-list options are also remembered in this browser.
+  const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, soon: renderSoon, notes: renderNotes, links: renderLinks, video: renderVideo };
+  const AN0 = { r: '7d', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new', p: 'all' };
+  const load = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } };
+  const saveAn = () => { try { localStorage.setItem('deskAn', JSON.stringify(state.an)); localStorage.setItem('deskVq', JSON.stringify(state.vq)); } catch (e) { /* no storage */ } };
+  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0);
+  if (!RANGES[state.an.r]) state.an.r = '7d'; if (!GROUPS[state.an.g]) state.an.g = 'day'; if (!Array.isArray(state.an.o)) state.an.o = [];
   function parseHash() {
-    const h = decodeURIComponent(location.hash.slice(1)), [a, b] = h.split('/');
+    const raw = location.hash.slice(1), qi = raw.indexOf('?'), path = qi < 0 ? raw : raw.slice(0, qi), qs = qi < 0 ? null : raw.slice(qi + 1);
+    const [a, b, c] = path.split('/').map((x) => { try { return decodeURIComponent(x); } catch (e) { return x; } });
+    const q = qs == null ? null : Object.fromEntries(new URLSearchParams(qs));
+    if (a === 'video' && b && c) return { tab: 'video', vid: b + '/' + c };
     if (CHS.includes(a)) return { tab: 'overview', ch: a };
     if (a === 'next' || a === 'schedule') return { tab: 'soon', ch: b };
-    if (TABS[a]) return { tab: a, ch: b };
+    if (TABS[a]) return { tab: a, ch: b, q };
     return null;
   }
+  function take(p) {   // put a parsed address into the state; options given in the address replace the remembered ones
+    state.tab = p.tab; if (p.ch === 'all' || CHS.includes(p.ch)) state.ch = p.ch;
+    if (p.tab === 'video') state.vid = p.vid;
+    if (p.tab === 'analytics' && p.q) { state.an = { r: RANGES[p.q.r] ? p.q.r : AN0.r, g: GROUPS[p.q.g] ? p.q.g : AN0.g, p: p.q.p || 'all', o: (p.q.o || '').split(',').filter((x) => SECTIONS.includes(x)) }; state.focus = p.q.f || null; if (state.focus && SECTIONS.includes(state.focus) && !state.an.o.includes(state.focus)) state.an.o.push(state.focus); }
+    if (p.tab === 'videos' && p.q) state.vq = { sort: VSORT[p.q.sort] ? p.q.sort : 'new', p: p.q.p || 'all' };
+    saveAn();
+  }
+  function canonical() {
+    if (state.tab === 'video') return '#video/' + state.vid.split('/').map(encodeURIComponent).join('/');
+    const base = '#' + state.tab + (state.ch === 'all' ? '' : '/' + state.ch);
+    if (state.tab === 'analytics') { const u = anLink(state.an); const i = u.indexOf('?'); return base + (i < 0 ? '' : u.slice(i)); }
+    if (state.tab === 'videos') { const x = {}; if (state.vq.sort !== 'new') x.sort = state.vq.sort; if (state.vq.p !== 'all') x.p = state.vq.p; return base + (Object.keys(x).length ? '?' + qstr(x) : ''); }
+    return base;
+  }
   function apply() {
-    $$('.tabs a').forEach((a) => a.toggleAttribute('aria-current', false) || (a.dataset.tab === state.tab && a.setAttribute('aria-current', 'page')));
+    const navTab = state.tab === 'video' ? 'videos' : state.tab;
+    $$('.tabs a').forEach((a) => { if (a.dataset.tab === navTab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     $$('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== state.tab; });
     // on a phone the tab strip scrolls sideways: keep the current tab in view (Links is the sixth)
     const cur = $('.tabs a[aria-current]'); if (cur && cur.parentElement.scrollWidth > cur.parentElement.clientWidth) cur.parentElement.scrollLeft = cur.offsetLeft - (cur.parentElement.clientWidth - cur.offsetWidth) / 2;
     $$('#chseg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ch === state.ch)));
-    $('#page-title').textContent = TABS[state.tab] + (state.ch === 'all' ? '' : ` · ${NAMES[state.ch]}`);
-    document.title = `${TABS[state.tab]} · Channel Desk`;
-    const want = '#' + state.tab + (state.ch === 'all' ? '' : '/' + state.ch);
+    $('#chseg').hidden = state.tab === 'video';
+    if (state.tab !== 'video') { $('#page-title').textContent = TABS[state.tab] + (state.ch === 'all' ? '' : ` · ${NAMES[state.ch]}`); document.title = `${TABS[state.tab]} · Channel Desk`; }
+    const want = canonical();
     if (location.hash !== want) history.replaceState(null, '', want);
-    try { localStorage.setItem('desk', JSON.stringify({ tab: state.tab, ch: state.ch, vsort: state.vsort })); } catch (e) { /* no storage */ }
+    try { localStorage.setItem('desk', JSON.stringify({ tab: state.tab === 'video' ? 'videos' : state.tab, ch: state.ch })); } catch (e) { /* no storage */ }
     draw();
   }
   function draw() { if (!state.a) return; tips = []; hideTip(); try { RENDER[state.tab](); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
-  addEventListener('hashchange', () => { const p = parseHash(); if (!p) return; const moved = p.tab !== state.tab; state.tab = p.tab; if (p.ch === 'all' || CHS.includes(p.ch)) state.ch = p.ch; apply(); if (moved) scrollTo(0, 0); });
+  let depth = 0;   // in-page steps taken, so Back can use the browser's history
+  addEventListener('hashchange', () => { const p = parseHash(); if (!p) return; depth++; const moved = p.tab !== state.tab || p.tab === 'video' || (p.q && p.q.f); take(p); apply(); if (moved && !state.focus) scrollTo(0, 0); });
+  document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-back]'); if (b && depth > 0) { e.preventDefault(); history.back(); } });
   $$('#chseg button').forEach((b) => b.addEventListener('click', () => { state.ch = b.dataset.ch; apply(); }));
-  $$('#plseg button').forEach((b) => b.addEventListener('click', () => { state.pl = b.dataset.pl; $$('#plseg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); draw(); }));
+  $$('#plseg button').forEach((b) => b.addEventListener('click', () => { state.vq.p = b.dataset.pl; saveAn(); apply(); }));
   $$('#noteseg button').forEach((b) => b.addEventListener('click', () => { state.noteKind = b.dataset.k; $$('#noteseg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); draw(); }));
-  $('#vsort').value = state.vsort; $('#vsort').addEventListener('change', (e) => { state.vsort = e.target.value; apply(); });
+  $('#vsort').addEventListener('change', (e) => { state.vq.sort = e.target.value; saveAn(); apply(); });
+  // analytics control bar: its options are links; follow them without adding a history step
+  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('#an-controls a'); if (!a) return; e.preventDefault(); history.replaceState(null, '', a.getAttribute('href')); const q = parseHash(); take(q); state.focus = null; apply(); });
   let rz, lastW = innerWidth; addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rz); rz = setTimeout(draw, 150); });
 
   async function refresh(manual) {
@@ -526,7 +790,7 @@
     btn.disabled = false; lab.textContent = 'Refresh';
   }
   $('#refresh').addEventListener('click', () => refresh(true));
-  const p0 = parseHash(); if (p0) { state.tab = p0.tab; if (p0.ch === 'all' || CHS.includes(p0.ch)) state.ch = p0.ch; }
+  const p0 = parseHash(); if (p0) take(p0);
   apply(); refresh(false);
   setInterval(() => { if (document.visibilityState === 'visible') refresh(false); }, 5 * 60 * 1000);
 })();

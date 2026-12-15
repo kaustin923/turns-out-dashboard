@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181510'/%3E%3Crect x='12' y='34' width='10' height='18' rx='2' fill='%23FFC93C'/%3E%3Crect x='27' y='22' width='10' height='30' rx='2' fill='%239085E9'/%3E%3Crect x='42' y='12' width='10' height='40' rx='2' fill='%23FFC93C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 </head>
 <body>
 <header class="mast">
@@ -66,30 +66,30 @@
         <button type="button" data-pl="Instagram" aria-pressed="false"><span class="dot ig"></span>Instagram</button>
       </div>
       <label class="sr" for="vsort">Sort videos</label>
-      <select id="vsort"><option value="new">Newest first</option><option value="views">Most viewed</option><option value="stayed">Best stayed to watch</option></select>
+      <select id="vsort"><option value="new">Newest first</option><option value="views">Most viewed</option><option value="likes">Most liked</option><option value="likerate">Likes per 1,000 views</option><option value="stayed">Best stayed to watch</option></select>
       <span class="count" id="vcount"></span>
     </div>
     <div class="vgrid" id="vgrid"></div>
     <details class="tv card"><summary>All videos as a table</summary><div class="scroll" id="vtable"></div></details>
   </section>
 
-  <!-- Analytics -->
+  <!-- Analytics: a control bar, the findings, four summary charts, then sections that open on click -->
   <section class="panel" id="tab-analytics" data-panel="analytics" hidden>
-    <section class="card"><div class="card-head"><div><h2>What the numbers say</h2><p class="hint">Worked out in this page from the numbers every time it loads. Nothing here is written by hand or by AI.</p></div></div><ul class="findings" id="an-findings"></ul></section>
-    <section class="card"><div class="card-head"><div><h2>Views per video</h2><p class="hint">Every video ranked by total views, split by platform. Videos with bought views are left out.</p></div></div><div class="legend plat-legend"></div><div class="chart" id="an-rank"></div><details class="tv" id="an-rank-t"><summary>Show as a table</summary></details></section>
+    <nav class="card ctlbar" id="an-controls" aria-label="Analytics filters"></nav>
+    <section class="card" id="an-card-findings"><div class="card-head"><div><h2>What the numbers say</h2><p class="hint">The five that matter most, worked out in this page from the numbers. Nothing here is written by hand or by AI.</p></div></div><ul class="findings" id="an-findings"></ul><div id="an-find-more"></div></section>
     <div class="grid-2">
-      <section class="card"><div class="card-head"><div><h2>Which platform each video lands on</h2><p class="hint">Share of each video's views by platform, newest first. Videos with under 50 views are left out.</p></div></div><div class="legend plat-legend"></div><div class="chart" id="an-share"></div></section>
-      <section class="card"><div class="card-head"><div><h2>The first 48 hours on YouTube</h2><p class="hint">YouTube views by hours since posting, one line per video. Where the line flattens is where YouTube stopped showing it.</p></div></div><div class="legend" id="an-early-legend"></div><div class="chart" id="an-early"></div></section>
+      <section class="card sumcard" id="an-card-views"><div class="card-head"><div><h2 id="an-views-title"></h2><p class="hint" id="an-views-line"></p></div><p class="headnum" id="an-views-head"></p></div><div class="legend plat-legend"></div><div class="chart" id="an-views"></div></section>
+      <section class="card sumcard" id="an-card-likes"><div class="card-head"><div><h2 id="an-likes-title"></h2><p class="hint" id="an-likes-line"></p></div><p class="headnum" id="an-likes-head"></p></div><div class="legend plat-legend"></div><div class="chart" id="an-likes"></div></section>
     </div>
     <div class="grid-2">
-      <section class="card"><div class="card-head"><div><h2>Stayed to watch</h2><p class="hint">YouTube: share of people shown the Short who did not swipe away. The line is 60%, where a Short starts to travel. Videos with 20+ YouTube views.</p></div></div><div class="chart" id="an-stayed"></div></section>
-      <section class="card"><div class="card-head"><div><h2>How much of each video gets watched</h2><p class="hint">YouTube's average view duration (dark) against the video's length (track). Over 100% means people watched it more than once.</p></div></div><div class="chart" id="an-avd"></div></section>
+      <section class="card sumcard" id="an-card-posts"><div class="card-head"><div><h2 id="an-posts-title"></h2><p class="hint" id="an-posts-line"></p></div><p class="headnum" id="an-posts-head"></p></div><div class="legend ch-legend"></div><div class="chart" id="an-posts"></div></section>
+      <section class="card sumcard" id="an-card-followers"><div class="card-head"><div><h2>Followers</h2><p class="hint" id="an-followers-line"></p></div><p class="headnum" id="an-followers-head"></p></div><div class="legend" id="an-followers-legend"></div><div class="chart" id="an-followers"></div></section>
     </div>
-    <div class="grid-2">
-      <section class="card"><div class="card-head"><div><h2>Long against short</h2><p class="hint">Each dot is a video: its length across, its total views up. TikTok only pays for videos over a minute (the line).</p></div></div><div class="legend ch-legend"></div><div class="chart" id="an-len"></div></section>
-      <section class="card"><div class="card-head"><div><h2>Videos posted per day</h2><p class="hint">New videos each day (each goes to all three platforms). The line is the target: 4 a day per channel.</p></div></div><div class="legend ch-legend"></div><div class="chart" id="an-perday"></div></section>
-    </div>
+    <div class="secs" id="an-sections"></div>
   </section>
+
+  <!-- One video: its numbers per platform and its first hours -->
+  <section class="panel" id="tab-video" data-panel="video" hidden><div id="video-view" class="panel"></div></section>
 
   <!-- Coming soon -->
   <section class="panel" id="tab-soon" data-panel="soon" hidden>
@@ -121,6 +121,6 @@
 </main>
 <div class="tip" id="tip" role="tooltip"></div>
 <script src="site.js?v=2"></script>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
