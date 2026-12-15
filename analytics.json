@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:20:20+00:00",
+ "generatedAt": "2026-12-15T23:32:26+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-15T23:19:35.317Z",
-    "Instagram": "2026-12-15T23:19:43.832Z",
+    "TikTok": "2026-12-15T23:31:41.696Z",
+    "Instagram": "2026-12-15T23:31:50.254Z",
     "YouTube Studio": "2026-12-15T23:01:26.429Z"
    },
    "upcoming": [
@@ -538,8 +538,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T23:20:11.104Z",
-    "Instagram": "2026-12-15T23:20:19.710Z",
+    "TikTok": "2026-12-15T23:32:17.061Z",
+    "Instagram": "2026-12-15T23:32:25.612Z",
     "YouTube Studio": "2026-12-15T23:04:52.702Z"
    },
    "upcoming": [
@@ -559,6 +559,24 @@
      "when": "2026-12-16T09:00:00-05:00",
      "platform": "Instagram",
      "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T12:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Would You Pay $799 for This Blood Test? 🩸",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T12:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Would You Pay $799 for This Blood Test? 🩸",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T12:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned"
     }
    ],
@@ -682,6 +700,30 @@
      "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
      "status": "Planned",
      "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T12:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Would You Pay $799 for This Blood Test? 🩸",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T12:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Would You Pay $799 for This Blood Test? 🩸",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T12:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Would You Pay $799 for This Blood Test? 🩸",
+     "status": "Planned",
+     "url": null
     }
    ]
   },
@@ -739,15 +781,15 @@
    "published": "2026-12-15T18:16:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/OStYsag3q4s",
-    "views": 0,
-    "likes": 0,
+    "views": 104,
+    "likes": 2,
     "stayed": null,
     "avgView": null
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 0,
-    "likes": 0,
+    "views": 57,
+    "likes": 3,
     "comments": 0
    },
    "Instagram": {
@@ -755,7 +797,7 @@
     "views": 0
    },
    "length": "01:10",
-   "total": 0
+   "total": 161
   },
   {
    "channel": "kids",
@@ -794,10 +836,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
-    "views": 1216
+    "views": 1297
    },
    "length": "02:04",
-   "total": 1419
+   "total": 1500
   },
   {
    "channel": "obh",
@@ -813,7 +855,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 113,
+    "views": 114,
     "likes": 2,
     "comments": 0
    },
@@ -822,7 +864,7 @@
     "views": 148
    },
    "length": "00:57",
-   "total": 569
+   "total": 570
   },
   {
    "channel": "turnsout",
@@ -844,10 +886,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
-    "views": 1716
+    "views": 1718
    },
    "length": "02:24",
-   "total": 3006
+   "total": 3008
   },
   {
    "channel": "turnsout",
@@ -869,10 +911,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
-    "views": 1738
+    "views": 1740
    },
    "length": "02:11",
-   "total": 3169
+   "total": 3171
   },
   {
    "channel": "obh",
@@ -914,7 +956,7 @@
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
     "views": 20000,
-    "likes": 60,
+    "likes": 61,
     "comments": 0
    },
    "Instagram": {
@@ -1163,7 +1205,7 @@
    "published": "2026-12-13T22:00:08-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/YUHaE9XLXUM",
-    "views": 1472,
+    "views": 1474,
     "likes": 23,
     "stayed": 59.6,
     "avgView": 36
@@ -1179,7 +1221,7 @@
     "views": 1613
    },
    "length": "00:52",
-   "total": 3093
+   "total": 3095
   },
   {
    "channel": "obh",
@@ -4551,6 +4593,60 @@
      "Instagram": null
     }
    }
+  },
+  {
+   "t": "2026-12-15T23:32+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 7360,
+     "TikTok": 1396,
+     "Instagram": 13275
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 95,
+     "TikTok": 59,
+     "Instagram": null
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 15801,
+     "TikTok": 54949,
+     "Instagram": 20330
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 344,
+     "TikTok": 81,
+     "Instagram": null
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "followers": {
+     "YouTube": null,
+     "TikTok": null,
+     "Instagram": null
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 0,
+     "Instagram": null
+    }
+   }
   }
  ],
  "daily": [
@@ -4640,13 +4736,13 @@
      }
     }
    },
-   "lastT": "2026-12-15T23:20+00:00",
+   "lastT": "2026-12-15T23:32+00:00",
    "last": {
     "turnsout": {
      "views": {
       "YouTube": 7360,
       "TikTok": 1396,
-      "Instagram": 13190
+      "Instagram": 13275
      },
      "followers": {
       "YouTube": 8,
@@ -4661,8 +4757,8 @@
     },
     "obh": {
      "views": {
-      "YouTube": 15695,
-      "TikTok": 54891,
+      "YouTube": 15801,
+      "TikTok": 54949,
       "Instagram": 20330
      },
      "followers": {
@@ -4671,8 +4767,8 @@
       "Instagram": 4
      },
      "likes": {
-      "YouTube": 342,
-      "TikTok": 77,
+      "YouTube": 344,
+      "TikTok": 81,
       "Instagram": null
      }
     },
@@ -5543,6 +5639,18 @@
     null,
     208,
     1802
+   ],
+   [
+    34.45,
+    1255,
+    null,
+    null
+   ],
+   [
+    34.46,
+    null,
+    208,
+    1802
    ]
   ],
   "turnsout:ice": [
@@ -6373,6 +6481,18 @@
     null,
     null,
     1983
+   ],
+   [
+    31.66,
+    1339,
+    null,
+    null
+   ],
+   [
+    31.67,
+    null,
+    null,
+    1983
    ]
   ],
   "turnsout:tree": [
@@ -7149,6 +7269,18 @@
     1221,
     null,
     null
+   ],
+   [
+    30.53,
+    1221,
+    null,
+    null
+   ],
+   [
+    30.54,
+    null,
+    null,
+    311
    ]
   ],
   "turnsout:molasses": [
@@ -7919,6 +8051,18 @@
     2,
     null,
     null
+   ],
+   [
+    28.53,
+    2,
+    null,
+    null
+   ],
+   [
+    28.54,
+    null,
+    195,
+    228
    ]
   ],
   "turnsout:bulb": [
@@ -8689,6 +8833,18 @@
     3,
     null,
     null
+   ],
+   [
+    26.53,
+    3,
+    null,
+    null
+   ],
+   [
+    26.54,
+    null,
+    196,
+    1064
    ]
   ],
   "turnsout:champagne": [
@@ -9429,6 +9585,18 @@
     3,
     null,
     null
+   ],
+   [
+    24.53,
+    3,
+    null,
+    null
+   ],
+   [
+    24.54,
+    null,
+    207,
+    1565
    ]
   ],
   "turnsout:pipes": [
@@ -10133,6 +10301,18 @@
     1200,
     null,
     null
+   ],
+   [
+    23.03,
+    1200,
+    null,
+    null
+   ],
+   [
+    23.04,
+    null,
+    null,
+    1567
    ]
   ],
   "turnsout:honda": [
@@ -10459,6 +10639,18 @@
     1234,
     null,
     null
+   ],
+   [
+    7.51,
+    1234,
+    null,
+    null
+   ],
+   [
+    7.52,
+    null,
+    197,
+    1740
    ]
   ],
   "turnsout:knox": [
@@ -10665,6 +10857,18 @@
     890,
     null,
     null
+   ],
+   [
+    4.76,
+    904,
+    null,
+    null
+   ],
+   [
+    4.77,
+    null,
+    190,
+    1718
    ]
   ],
   "turnsout:eastland": [
@@ -10751,6 +10955,18 @@
     0,
     null,
     null
+   ],
+   [
+    2.01,
+    0,
+    null,
+    null
+   ],
+   [
+    2.02,
+    null,
+    203,
+    1297
    ]
   ],
   "obh:old-bergen": [
@@ -10906,6 +11122,12 @@
    ],
    [
     53.15,
+    1335,
+    159,
+    1539
+   ],
+   [
+    53.54,
     1335,
     159,
     1539
@@ -11067,6 +11289,12 @@
     1268,
     474,
     1598
+   ],
+   [
+    55.03,
+    1268,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -11222,6 +11450,12 @@
    ],
    [
     48.66,
+    1232,
+    29,
+    1418
+   ],
+   [
+    49.04,
     1232,
     29,
     1418
@@ -11383,6 +11617,12 @@
     33,
     674,
     1972
+   ],
+   [
+    50.53,
+    33,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -11538,6 +11778,12 @@
    ],
    [
     26.91,
+    374,
+    0,
+    null
+   ],
+   [
+    27.29,
     374,
     0,
     null
@@ -11699,6 +11945,12 @@
     1220,
     1192,
     2265
+   ],
+   [
+    52.03,
+    1220,
+    1192,
+    2265
    ]
   ],
   "obh:old-owl": [
@@ -11855,6 +12107,12 @@
    [
     44.16,
     1472,
+    8,
+    1613
+   ],
+   [
+    44.54,
+    1474,
     8,
     1613
    ]
@@ -12015,6 +12273,12 @@
     1251,
     10,
     2272
+   ],
+   [
+    33.54,
+    1251,
+    11,
+    2272
    ]
   ],
   "obh:old-snow": [
@@ -12172,6 +12436,12 @@
     45.66,
     1417,
     9,
+    4077
+   ],
+   [
+    46.04,
+    1417,
+    2,
     4077
    ]
   ],
@@ -12331,6 +12601,12 @@
     1415,
     31700,
     1663
+   ],
+   [
+    56.53,
+    1415,
+    31700,
+    1663
    ]
   ],
   "obh:plow": [
@@ -12486,6 +12762,12 @@
    ],
    [
     23.91,
+    1300,
+    181,
+    null
+   ],
+   [
+    24.29,
     1300,
     181,
     null
@@ -12659,6 +12941,12 @@
     1437,
     19000,
     198
+   ],
+   [
+    9.52,
+    1437,
+    20000,
+    200
    ]
   ],
   "obh:news-worldcup": [
@@ -12829,6 +13117,12 @@
     273,
     130,
     3
+   ],
+   [
+    9.27,
+    273,
+    130,
+    3
    ]
   ],
   "obh:news-memory": [
@@ -12891,6 +13185,12 @@
     308,
     111,
     146
+   ],
+   [
+    3.27,
+    308,
+    114,
+    148
    ]
   ],
   "kids:bedtime": [
@@ -12923,6 +13223,12 @@
     2,
     null,
     null
+   ],
+   [
+    1.77,
+    2,
+    null,
+    null
    ]
   ],
   "obh:pudding": [
@@ -12930,6 +13236,12 @@
     0.07,
     0,
     0,
+    0
+   ],
+   [
+    0.27,
+    104,
+    57,
     0
    ]
   ]
