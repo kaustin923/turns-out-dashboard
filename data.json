@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:16:33+00:00",
+ "generatedAt": "2026-12-15T21:35:28+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 3
  },
  "checked": {
-  "TikTok": "2026-12-15T21:16:17.489Z",
-  "Instagram": "2026-12-15T21:16:25.884Z",
+  "TikTok": "2026-12-15T21:35:10.100Z",
+  "Instagram": "2026-12-15T21:35:18.773Z",
   "YouTube Studio": "2026-12-15T21:01:25.699Z"
  },
  "posts": [
@@ -47,7 +47,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T08:23:00-05:00",
    "key": "grease",
-   "views": 207,
+   "views": 208,
    "likes": 5,
    "comments": 0,
    "length": "00:40"
@@ -190,7 +190,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
    "key": "molasses",
-   "views": 219
+   "views": 222
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -235,7 +235,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 1007
+   "views": 1032
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -366,7 +366,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
    "when": "2026-12-15T13:49:00-05:00",
    "key": "knox",
-   "views": 597
+   "views": 893
   },
   {
    "id": "2026-12-15-1600-youtube",
@@ -375,10 +375,14 @@
    "platform": "YouTube",
    "video": "SS Eastland",
    "title": "Twice He Pulled the Ship Back Level 🚢",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T16:30:00-05:00",
-   "key": "eastland"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/04J7qvffhhc",
+   "when": "2026-12-15T16:31:00-05:00",
+   "key": "eastland",
+   "ytId": "04J7qvffhhc",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-15-1600-tiktok",
@@ -387,10 +391,14 @@
    "platform": "TikTok",
    "video": "SS Eastland",
    "title": "Twice He Pulled the Ship Back Level 🚢",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T16:30:00-05:00",
-   "key": "eastland"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-15T16:32:00-05:00",
+   "key": "eastland",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "02:04"
   },
   {
    "id": "2026-12-15-1600-instagram",
@@ -399,10 +407,11 @@
    "platform": "Instagram",
    "video": "SS Eastland",
    "title": "Twice He Pulled the Ship Back Level 🚢",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T16:30:00-05:00",
-   "key": "eastland"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
+   "when": "2026-12-15T16:34:00-05:00",
+   "key": "eastland",
+   "views": 0
   },
   {
    "id": "2026-12-15-1930-youtube",
@@ -519,7 +528,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
    "when": "2026-12-15T11:21:00-05:00",
    "key": "honda",
-   "views": 1729
+   "views": 1731
   },
   {
    "id": "2026-12-16-1600-youtube",
