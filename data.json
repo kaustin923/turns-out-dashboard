@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:31:35+00:00",
+ "generatedAt": "2026-12-15T18:50:16+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 3
  },
  "checked": {
-  "TikTok": "2026-12-15T18:31:17.262Z",
-  "Instagram": "2026-12-15T18:31:26.048Z",
+  "TikTok": "2026-12-15T18:50:00.025Z",
+  "Instagram": "2026-12-15T18:50:08.393Z",
   "YouTube Studio": "2026-12-15T18:01:27.203Z"
  },
  "posts": [
@@ -190,7 +190,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
    "key": "molasses",
-   "views": 208
+   "views": 210
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -235,7 +235,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 950
+   "views": 957
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -330,10 +330,14 @@
    "platform": "YouTube",
    "video": "Knox Mine",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T13:45:00-05:00",
-   "key": "knox"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/Jzg5lEoxhic",
+   "when": "2026-12-15T13:46:00-05:00",
+   "key": "knox",
+   "ytId": "Jzg5lEoxhic",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-15-1200-tiktok",
@@ -342,10 +346,14 @@
    "platform": "TikTok",
    "video": "Knox Mine",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T13:45:00-05:00",
-   "key": "knox"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-15T13:47:00-05:00",
+   "key": "knox",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "02:24"
   },
   {
    "id": "2026-12-15-1200-instagram",
@@ -354,10 +362,11 @@
    "platform": "Instagram",
    "video": "Knox Mine",
    "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T13:45:00-05:00",
-   "key": "knox"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
+   "when": "2026-12-15T13:49:00-05:00",
+   "key": "knox",
+   "views": 0
   },
   {
    "id": "2026-12-15-1600-youtube",
@@ -494,7 +503,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-15T11:23:00-05:00",
    "key": "honda",
-   "views": 193,
+   "views": 194,
    "likes": 11,
    "comments": 0,
    "length": "02:11"
@@ -510,7 +519,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
    "when": "2026-12-15T11:21:00-05:00",
    "key": "honda",
-   "views": 1681
+   "views": 1690
   },
   {
    "id": "2026-12-16-1600-youtube",

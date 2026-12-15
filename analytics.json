@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:32:02+00:00",
+ "generatedAt": "2026-12-15T18:50:44+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,29 +17,11 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-15T18:31:17.262Z",
-    "Instagram": "2026-12-15T18:31:26.048Z",
+    "TikTok": "2026-12-15T18:50:00.025Z",
+    "Instagram": "2026-12-15T18:50:08.393Z",
     "YouTube Studio": "2026-12-15T18:01:27.203Z"
    },
    "upcoming": [
-    {
-     "when": "2026-12-15T13:45:00-05:00",
-     "platform": "YouTube",
-     "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T13:45:00-05:00",
-     "platform": "TikTok",
-     "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T13:45:00-05:00",
-     "platform": "Instagram",
-     "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-     "status": "Planned"
-    },
     {
      "when": "2026-12-15T16:30:00-05:00",
      "platform": "YouTube",
@@ -165,6 +147,24 @@
      "platform": "Instagram",
      "title": "To be made",
      "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T12:00:00-05:00",
+     "platform": "YouTube",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T12:00:00-05:00",
+     "platform": "TikTok",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-17T12:00:00-05:00",
+     "platform": "Instagram",
+     "title": "To be made",
+     "status": "To be made"
     }
    ],
    "schedule": [
@@ -194,27 +194,27 @@
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T13:45:00-05:00",
+     "when": "2026-12-15T13:46:00-05:00",
      "platform": "YouTube",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://youtube.com/shorts/Jzg5lEoxhic"
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T13:45:00-05:00",
+     "when": "2026-12-15T13:47:00-05:00",
      "platform": "TikTok",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.tiktok.com/@turnsoutminute"
     },
     {
      "day": "2026-12-15",
-     "when": "2026-12-15T13:45:00-05:00",
+     "when": "2026-12-15T13:49:00-05:00",
      "platform": "Instagram",
      "title": "His Last Handhold Was a One-Inch Tree ⛏️",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/"
     },
     {
      "day": "2026-12-15",
@@ -538,8 +538,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T18:31:53.043Z",
-    "Instagram": "2026-12-15T18:32:01.570Z",
+    "TikTok": "2026-12-15T18:50:34.984Z",
+    "Instagram": "2026-12-15T18:50:43.551Z",
     "YouTube Studio": "2026-12-15T18:04:20.644Z"
    },
    "upcoming": [
@@ -762,28 +762,53 @@
  "videos": [
   {
    "channel": "turnsout",
+   "key": "knox",
+   "title": "His Last Handhold Was a One-Inch Tree ⛏️",
+   "published": "2026-12-15T13:46:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/Jzg5lEoxhic",
+    "views": 0,
+    "likes": 0,
+    "stayed": null,
+    "avgView": null
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@turnsoutminute",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
+    "views": 0
+   },
+   "length": "02:24",
+   "total": 0
+  },
+  {
+   "channel": "turnsout",
    "key": "honda",
    "title": "Seven Ships Followed the Leader. Four Didn't ⚓",
    "published": "2026-12-15T11:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/FHgKsqi8cb4",
-    "views": 572,
-    "likes": 18,
+    "views": 583,
+    "likes": 19,
     "stayed": 75.4,
     "avgView": 87
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 193,
+    "views": 194,
     "likes": 11,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
-    "views": 1681
+    "views": 1690
    },
    "length": "02:11",
-   "total": 2446
+   "total": 2467
   },
   {
    "channel": "obh",
@@ -817,7 +842,7 @@
    "published": "2026-12-15T09:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
-    "views": 1300,
+    "views": 1344,
     "likes": 43,
     "stayed": 55.7,
     "avgView": 46
@@ -825,15 +850,15 @@
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
     "views": 13000,
-    "likes": 45,
+    "likes": 46,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 183
+    "views": 185
    },
    "length": "01:08",
-   "total": 14483
+   "total": 14529
   },
   {
    "channel": "turnsout",
@@ -922,10 +947,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 950
+    "views": 957
    },
    "length": "00:38",
-   "total": 1147
+   "total": 1154
   },
   {
    "channel": "obh",
@@ -972,10 +997,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
-    "views": 208
+    "views": 210
    },
    "length": "02:05",
-   "total": 403
+   "total": 405
   },
   {
    "channel": "turnsout",
@@ -3457,6 +3482,45 @@
      "Instagram": null
     }
    }
+  },
+  {
+   "t": "2026-12-15T18:50+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 5589,
+     "TikTok": 999,
+     "Instagram": 10055
+    },
+    "followers": {
+     "YouTube": 6,
+     "TikTok": 0,
+     "Instagram": 3
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 15186,
+     "TikTok": 47761,
+     "Instagram": 20160
+    },
+    "followers": {
+     "YouTube": 15,
+     "TikTok": 13,
+     "Instagram": 4
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": null,
+     "Instagram": null
+    }
+   }
   }
  ],
  "curves": {
@@ -4078,6 +4142,18 @@
     null,
     207,
     1797
+   ],
+   [
+    29.75,
+    1253,
+    null,
+    null
+   ],
+   [
+    29.76,
+    null,
+    207,
+    1797
    ]
   ],
   "turnsout:ice": [
@@ -4680,6 +4756,18 @@
     null,
     null,
     1978
+   ],
+   [
+    26.97,
+    1337,
+    null,
+    null
+   ],
+   [
+    26.98,
+    null,
+    null,
+    1978
    ]
   ],
   "turnsout:tree": [
@@ -5252,6 +5340,18 @@
     null,
     null,
     306
+   ],
+   [
+    25.84,
+    1230,
+    null,
+    null
+   ],
+   [
+    25.85,
+    null,
+    null,
+    306
    ]
   ],
   "turnsout:molasses": [
@@ -5818,6 +5918,18 @@
     null,
     195,
     208
+   ],
+   [
+    23.84,
+    0,
+    null,
+    null
+   ],
+   [
+    23.85,
+    null,
+    195,
+    210
    ]
   ],
   "turnsout:bulb": [
@@ -6384,6 +6496,18 @@
     null,
     196,
     950
+   ],
+   [
+    21.84,
+    1,
+    null,
+    null
+   ],
+   [
+    21.85,
+    null,
+    196,
+    957
    ]
   ],
   "turnsout:champagne": [
@@ -6920,6 +7044,18 @@
     null,
     207,
     1560
+   ],
+   [
+    19.84,
+    0,
+    null,
+    null
+   ],
+   [
+    19.85,
+    null,
+    207,
+    1560
    ]
   ],
   "turnsout:pipes": [
@@ -7420,6 +7556,18 @@
     null,
     null,
     1557
+   ],
+   [
+    18.34,
+    1202,
+    null,
+    null
+   ],
+   [
+    18.35,
+    null,
+    null,
+    1557
    ]
   ],
   "turnsout:honda": [
@@ -7542,6 +7690,32 @@
     null,
     193,
     1681
+   ],
+   [
+    2.82,
+    583,
+    null,
+    null
+   ],
+   [
+    2.83,
+    null,
+    194,
+    1690
+   ]
+  ],
+  "turnsout:knox": [
+   [
+    0.07,
+    0,
+    null,
+    null
+   ],
+   [
+    0.08,
+    null,
+    0,
+    0
    ]
   ],
   "obh:old-bergen": [
@@ -7607,6 +7781,12 @@
    ],
    [
     48.53,
+    1335,
+    159,
+    1539
+   ],
+   [
+    48.84,
     1335,
     159,
     1539
@@ -7678,6 +7858,12 @@
     1266,
     474,
     1598
+   ],
+   [
+    50.34,
+    1266,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -7743,6 +7929,12 @@
    ],
    [
     44.03,
+    1231,
+    29,
+    1418
+   ],
+   [
+    44.35,
     1231,
     29,
     1418
@@ -7814,6 +8006,12 @@
     36,
     674,
     1972
+   ],
+   [
+    45.84,
+    36,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -7879,6 +8077,12 @@
    ],
    [
     22.28,
+    351,
+    0,
+    null
+   ],
+   [
+    22.6,
     351,
     0,
     null
@@ -7950,6 +8154,12 @@
     1218,
     1192,
     2264
+   ],
+   [
+    47.34,
+    1218,
+    1192,
+    2264
    ]
   ],
   "obh:old-owl": [
@@ -8015,6 +8225,12 @@
    ],
    [
     39.53,
+    1472,
+    7,
+    1613
+   ],
+   [
+    39.84,
     1472,
     7,
     1613
@@ -8086,6 +8302,12 @@
     1241,
     10,
     2267
+   ],
+   [
+    28.84,
+    1241,
+    10,
+    2267
    ]
   ],
   "obh:old-snow": [
@@ -8151,6 +8373,12 @@
    ],
    [
     41.03,
+    1417,
+    9,
+    4077
+   ],
+   [
+    41.35,
     1417,
     9,
     4077
@@ -8222,6 +8450,12 @@
     1412,
     31700,
     1663
+   ],
+   [
+    51.84,
+    1412,
+    31700,
+    1663
    ]
   ],
   "obh:plow": [
@@ -8287,6 +8521,12 @@
    ],
    [
     19.28,
+    1252,
+    169,
+    null
+   ],
+   [
+    19.6,
     1252,
     169,
     null
@@ -8370,6 +8610,12 @@
     1300,
     13000,
     183
+   ],
+   [
+    4.83,
+    1344,
+    13000,
+    185
    ]
   ],
   "obh:news-worldcup": [
@@ -8447,6 +8693,12 @@
    ],
    [
     4.27,
+    248,
+    120,
+    0
+   ],
+   [
+    4.58,
     248,
     120,
     0
