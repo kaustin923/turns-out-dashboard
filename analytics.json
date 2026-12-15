@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:26:40+00:00",
+ "generatedAt": "2026-12-15T00:38:30+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,30 +17,12 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-15T00:16:55.063Z",
-    "Instagram": "2026-12-15T00:17:03.873Z",
-    "YouTube Studio": "2026-12-15T00:17:03.873Z"
+    "TikTok": "2026-12-15T00:32:40.517Z",
+    "Instagram": "2026-12-15T00:32:49.184Z",
+    "YouTube Studio": "2026-12-15T00:32:49.292Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-14T19:30:00-05:00",
-     "platform": "YouTube",
-     "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-     "status": "Scheduled"
-    },
-    {
-     "when": "2026-12-14T19:30:00-05:00",
-     "platform": "TikTok",
-     "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-     "status": "Scheduled"
-    },
-    {
-     "when": "2026-12-14T19:30:00-05:00",
-     "platform": "Instagram",
-     "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-     "status": "Planned"
-    },
-    {
      "when": "2026-12-15T08:00:00-05:00",
      "platform": "YouTube",
      "title": "To be made",
@@ -162,6 +144,24 @@
     },
     {
      "when": "2026-12-16T16:00:00-05:00",
+     "platform": "Instagram",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-16T19:30:00-05:00",
+     "platform": "YouTube",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-16T19:30:00-05:00",
+     "platform": "TikTok",
+     "title": "To be made",
+     "status": "To be made"
+    },
+    {
+     "when": "2026-12-16T19:30:00-05:00",
      "platform": "Instagram",
      "title": "To be made",
      "status": "To be made"
@@ -180,13 +180,13 @@
    "youtubeChannelId": "UCLbwaCjAvlOVcYvRpicZuLQ",
    "followers": {
     "YouTube": 9,
-    "TikTok": 10,
+    "TikTok": 11,
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-15T00:20:08.017Z",
-    "Instagram": "2026-12-15T00:20:16.602Z",
-    "YouTube Studio": "2026-12-15T00:20:17.223Z"
+    "TikTok": "2026-12-15T00:34:57.533Z",
+    "Instagram": "2026-12-15T00:35:06.040Z",
+    "YouTube Studio": "2026-12-15T00:35:06.153Z"
    },
    "upcoming": [
     {
@@ -202,12 +202,6 @@
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T09:00:00-05:00",
-     "platform": "Instagram",
-     "title": "Gran's Last Christmas Pudding Was From 1974 🎄",
-     "status": "Planned"
-    },
-    {
      "when": "2026-12-15T15:15:00-05:00",
      "platform": "YouTube",
      "title": "She Thanks the Trooper Who Arrested Her, Every Year 🚔",
@@ -216,12 +210,6 @@
     {
      "when": "2026-12-15T15:15:00-05:00",
      "platform": "TikTok",
-     "title": "She Thanks the Trooper Who Arrested Her, Every Year 🚔",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-15T15:15:00-05:00",
-     "platform": "Instagram",
      "title": "She Thanks the Trooper Who Arrested Her, Every Year 🚔",
      "status": "Planned"
     },
@@ -238,15 +226,46 @@
      "status": "Planned"
     },
     {
-     "when": "2026-12-15T18:15:00-05:00",
-     "platform": "Instagram",
-     "title": "A 1982 Homework Assignment Turned Up on Sable Island 🍾",
+     "when": "2026-12-16T09:00:00-05:00",
+     "platform": "YouTube",
+     "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T09:00:00-05:00",
+     "platform": "TikTok",
+     "title": "A Dog's Chip Has No GPS. So How Did It Find Her? 🐾",
      "status": "Planned"
     }
    ]
   }
  ],
  "videos": [
+  {
+   "channel": "turnsout",
+   "key": "pipes",
+   "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
+   "published": "2026-12-14T19:30:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/c6BF-i-M1mQ",
+    "views": null,
+    "likes": null,
+    "stayed": null,
+    "avgView": null
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@turnsoutminute",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8v0kNg0yZ/",
+    "views": 0
+   },
+   "length": "00:37",
+   "total": 0
+  },
   {
    "channel": "obh",
    "key": "plow",
@@ -261,13 +280,13 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8",
-    "views": 9,
-    "likes": 0,
+    "views": 63,
+    "likes": 1,
     "comments": 0
    },
    "Instagram": null,
    "length": "01:15",
-   "total": 9
+   "total": 63
   },
   {
    "channel": "turnsout",
@@ -283,16 +302,16 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 204,
+    "views": 205,
     "likes": 9,
     "comments": 0
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
-    "views": 432
+    "views": 600
    },
    "length": "00:39",
-   "total": 636
+   "total": 805
   },
   {
    "channel": "turnsout",
@@ -314,10 +333,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
-    "views": 357
+    "views": 359
    },
    "length": "00:38",
-   "total": 554
+   "total": 556
   },
   {
    "channel": "obh",
@@ -358,8 +377,8 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute",
-    "views": 190,
-    "likes": 9,
+    "views": 191,
+    "likes": 10,
     "comments": 0
    },
    "Instagram": {
@@ -367,7 +386,7 @@
     "views": 172
    },
    "length": "02:05",
-   "total": 362
+   "total": 363
   },
   {
    "channel": "turnsout",
@@ -389,10 +408,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
-    "views": 236
+    "views": 237
    },
    "length": "00:31",
-   "total": 1448
+   "total": 1449
   },
   {
    "channel": "turnsout",
@@ -464,10 +483,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
-    "views": 357
+    "views": 380
    },
    "length": "00:40",
-   "total": 1790
+   "total": 1813
   },
   {
    "channel": "obh",
@@ -514,10 +533,10 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg6RyKWRY8c/",
-    "views": 4029
+    "views": 4030
    },
    "length": "00:56",
-   "total": 5440
+   "total": 5441
   },
   {
    "channel": "obh",
@@ -526,7 +545,7 @@
    "published": "2026-12-13T17:30:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/PyVEe3n5Nwg",
-    "views": 46,
+    "views": 47,
     "likes": 1,
     "stayed": 36.1,
     "avgView": 31
@@ -542,7 +561,7 @@
     "views": 1384
    },
    "length": "01:03",
-   "total": 1459
+   "total": 1460
   },
   {
    "channel": "obh",
@@ -576,7 +595,7 @@
    "published": "2026-12-13T14:30:30-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/HA3n32I-5eo",
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "stayed": 50,
     "avgView": 27
@@ -592,7 +611,7 @@
     "views": 2262
    },
    "length": null,
-   "total": 3467
+   "total": 3468
   },
   {
    "channel": "obh",
@@ -747,6 +766,33 @@
     "followers": {
      "YouTube": 9,
      "TikTok": 10,
+     "Instagram": 4
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T00:38+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 3745,
+     "TikTok": 793,
+     "Instagram": 3704
+    },
+    "followers": {
+     "YouTube": 5,
+     "TikTok": 0,
+     "Instagram": 0
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 7953,
+     "TikTok": 34524,
+     "Instagram": 19876
+    },
+    "followers": {
+     "YouTube": 9,
+     "TikTok": 11,
      "Instagram": 4
     }
    }

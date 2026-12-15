@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:18:57+00:00",
+ "generatedAt": "2026-12-15T00:34:40+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 0
  },
  "checked": {
-  "TikTok": "2026-12-15T00:16:55.063Z",
-  "Instagram": "2026-12-15T00:17:03.873Z",
-  "YouTube Studio": "2026-12-15T00:17:03.873Z"
+  "TikTok": "2026-12-15T00:32:40.517Z",
+  "Instagram": "2026-12-15T00:32:49.184Z",
+  "YouTube Studio": "2026-12-15T00:32:49.292Z"
  },
  "posts": [
   {
@@ -63,7 +63,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7kY_mAgqZ/",
    "when": "2026-12-14T08:32:00-05:00",
    "key": "grease",
-   "views": 357
+   "views": 380
   },
   {
    "id": "2026-12-14-1055-youtube",
@@ -153,7 +153,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
    "when": "2026-12-14T12:33:00-05:00",
    "key": "tree",
-   "views": 236
+   "views": 237
   },
   {
    "id": "2026-12-14-1400-youtube",
@@ -182,8 +182,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T14:00:00-05:00",
    "key": "molasses",
-   "views": 190,
-   "likes": 9,
+   "views": 191,
+   "likes": 10,
    "comments": 0,
    "length": "02:05"
   },
@@ -243,7 +243,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
    "key": "bulb",
-   "views": 357
+   "views": 359
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -272,7 +272,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
-   "views": 204,
+   "views": 205,
    "likes": 9,
    "comments": 0,
    "length": "00:39"
@@ -288,7 +288,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8l6S3AoCO/",
    "when": "2026-12-14T18:04:00-05:00",
    "key": "champagne",
-   "views": 432
+   "views": 600
   },
   {
    "id": "2026-12-14-1930-youtube",
@@ -297,7 +297,7 @@
    "platform": "YouTube",
    "video": "Frozen pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-   "status": "Scheduled",
+   "status": "Public",
    "url": "https://youtube.com/shorts/c6BF-i-M1mQ",
    "when": "2026-12-14T19:30:00-05:00",
    "key": "pipes",
@@ -313,7 +313,7 @@
    "platform": "TikTok",
    "video": "Frozen pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-   "status": "Scheduled",
+   "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T19:30:00-05:00",
    "key": "pipes",
@@ -329,10 +329,11 @@
    "platform": "Instagram",
    "video": "Frozen pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-14T19:30:00-05:00",
-   "key": "pipes"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dg8v0kNg0yZ/",
+   "when": "2026-12-14T19:31:00-05:00",
+   "key": "pipes",
+   "views": 0
   },
   {
    "id": "2026-12-15-0800-youtube",
@@ -896,15 +897,33 @@
   },
   {
    "date": "2026-12-14",
-   "kind": "Test",
-   "text": "The opening picture. Tree fire (12:00), dead bulb (4:00) and frozen pipes (7:30) each open differently; compare their stayed-to-watch share with the grease fire's 51.5% once each has a few hundred views. The next video made opens on its most striking picture in the first second.",
-   "evidence": "Read on 2026-12-15"
+   "kind": "Finding",
+   "text": "YouTube stopped showing Turns Out's Shorts after the third upload: the morning three passed 1,200 views each, the three that went public from 2 pm have 0 to 1 views and no feed impressions. YouTube also put up its daily upload limit.",
+   "evidence": "YouTube feed and Studio, 19:30. Six videos, one day"
   },
   {
    "date": "2026-12-14",
    "kind": "Finding",
-   "text": "Open subjects on our slate, where people watch and few short videos are fresh: the Knox Mine disaster (1959), the Knickerbocker Theatre roof collapse (1922), the SS Eastland (1915), and the Vajont dam (1963, one fresh short with 16,000 views). Fourteen of the other seventeen stories are crowded, most with look-alikes getting under 1,000 views.",
-   "evidence": "tools/topiccheck.py, 2026-12-14 09:40; docs/slate.md"
+   "text": "TikTok showed thin ice and the tree fire to nobody (0 views after 8 hours, public, no warning); the other TikToks got about 200 each.",
+   "evidence": "TikTok Studio, 19:30. Two videos"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "Finding",
+   "text": "Instagram is the steady platform for both channels: thin ice 1,956 plays; Okay But How's Reels 1,400 to 4,000 each.",
+   "evidence": "Instagram reels grids, 19:30"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "Change",
+   "text": "At most three YouTube uploads a day per channel until YouTube distributes again. Turns Out has three on 12-15, Okay But How three.",
+   "evidence": "output/posts.json, output/posts-obh.json"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "Test",
+   "text": "12-15: three long true stories on Turns Out (Knox Mine, Eastland, Knickerbocker, about two minutes each, each opening on a person). Compare with today's short explainers at 6 hours.",
+   "evidence": "Molasses was the only long one today and YouTube never showed it"
   }
  ],
  "needs": [
