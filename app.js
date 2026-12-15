@@ -273,7 +273,7 @@
       else if (st === 'Overdue') add('serious', 'Overdue', `${nm} is past its time and not up yet.`);
       else if (st === 'Held') add('warning', 'Held', `${nm} is held.`);
     }
-    for (const c of cs) { const miss = slotsOf(sched(c).filter((r) => r.day === t)).filter((s) => s.rows.every((r) => effStatus(r) === 'Missed')); if (miss.length) add('serious', 'Missed slot', `${NAMES[c]}: no video for ${miss.map((s) => hm(s.when)).join(', ')} today.`); }
+    // an empty slot is not flagged here (Kyle, 12-15): filling the day is the schedule's job, not a public warning
     for (const p of ['TikTok', 'Instagram']) {
       const z = vids().filter((v) => v[p] && v.hours > 3 && v.hours < 72 && !(v[p].views > 0));
       if (z.length) add('warning', `Zero views on ${p}`, `${z.slice(0, 4).map((v) => `<b>${esc(noEmoji(v.title))}</b>`).join(', ')}: shown to nobody after 3+ hours. Check it in ${p}'s app.`);
