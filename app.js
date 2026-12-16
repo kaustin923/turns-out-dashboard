@@ -385,7 +385,7 @@
       const byPl = { views: (pl) => vsC.reduce((t, v) => t + ((v[pl] && v[pl].views) || 0), 0), likes: (pl) => vsC.reduce((t, v) => t + likesOf(v, pl), 0), followers: (pl) => f[pl], videos: (pl) => vsC.filter((v) => v[pl]).length };
       // Facebook's own numbers (followers, reels, reel views) follow the same switch; likes are not read from Facebook, so that one shows a dash
       const fbP = state.a.facebook && state.a.facebook.pages && state.a.facebook.pages[c], fbBy = fbP ? { views: fbP.views, followers: fbP.followers, videos: fbP.reels, likes: null } : {};
-      const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? ` · ${smallTxt}` : ''}</span></button>`;
+      const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? `<i class="kt"> · ${smallTxt}</i>` : ''}</span></button>`;
       return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2></div>
         <div class="kpis">${mini('views', vt != null ? '+' + short(vt) + ' today' : '')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
         <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(byPl[op](pl))}</b>${op}</span></a>`).join('')}<a class="plink fb" href="${esc(FB[c].url)}" target="_blank" rel="noopener"><span class="ico">${ICON.Facebook}</span><span class="pl"><b>Facebook</b><small>${esc(FB[c].handle)}</small></span><span class="fol"><b>${fbP ? fmt(fbBy[op]) : 'New'}</b>${fbP ? (op === 'videos' ? 'reels' : op) : esc(FB[c].note)}</span></a></div></section>`;
@@ -794,7 +794,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 15;
+  const BUILD = 16;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }

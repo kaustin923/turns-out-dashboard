@@ -436,3 +436,32 @@ button.kpi:hover { background: color-mix(in srgb, var(--fg) 7%, var(--panel-2));
 button.kpi[aria-pressed="true"] { background: var(--fg); color: var(--bg, #fff); }
 button.kpi[aria-pressed="true"] span { color: color-mix(in srgb, var(--bg, #fff) 78%, transparent); }
 button.kpi:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+
+/* ---- phone pass (Kyle, 12-16: "can you also optimize for mobile?"): less scrolling before the channels, nothing cut off, thumb-sized targets ---- */
+.kpi i.kt { font-style: normal; }
+#vtable { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (max-width: 560px) {
+  /* channel picker: all four choices visible, two per row, no sideways scroll */
+  #chseg { display: grid; grid-template-columns: 1fr 1fr; width: 100%; border-radius: 18px; }
+  #chseg button { justify-content: center; padding: 9px 6px; }
+  /* headline numbers: a 2 x 2 block with the big number and its "today" line; the split by platform is on the channel cards just below */
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile { padding: 12px 12px 8px; gap: 4px; }
+  .kmain .num { font-size: 26px; }
+  .kmain .chev, .tile .ksub .chev { display: none; }
+  .tile .ksubs .ksub:not(:first-child) { display: none; }
+  .tile .ksub { padding: 4px 8px; font-size: 12.5px; }
+  /* channel cards: the four KPI switches in one row, account rows a little tighter */
+  .chcard .kpis, .grid-2 .chcard .kpis, .grid-3 .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .chcard .kpi { padding: 9px 4px; text-align: center; }
+  .chcard .kpi b, .grid-3 .kpi b { font-size: 17px; }
+  .chcard .kpi span { font-size: 10.5px; }
+  .chcard .kpi i.kt { display: none; }
+  .plink { padding: 9px 10px; }
+  /* video cards: a narrower picture so the three platform numbers sit on one line */
+  .vthumb { width: 92px; min-height: 140px; }
+  .vthumb .chtag { max-width: calc(100% - 12px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+  .pcs { gap: 4px; }
+  .pc { font-size: 11.5px; padding: 2px 7px 2px 5px; gap: 4px; }
+  .pc .arrow { display: none; }
+}
