@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:50:41+00:00",
+ "generatedAt": "2026-12-16T22:06:00+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -10,14 +10,14 @@
   }
  },
  "followers": {
-  "YouTube": 12,
+  "YouTube": 13,
   "TikTok": 0,
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-16T21:50:19.179Z",
-  "Instagram": "2026-12-16T21:50:27.648Z",
-  "YouTube Studio": "2026-12-16T21:05:43.320Z"
+  "TikTok": "2026-12-16T22:01:42.629Z",
+  "Instagram": "2026-12-16T22:01:51.050Z",
+  "YouTube Studio": "2026-12-16T22:01:51.174Z"
  },
  "posts": [
   {
@@ -112,7 +112,7 @@
    "when": "2026-12-14T12:00:00-05:00",
    "key": "tree",
    "ytId": "OCiB8cJmLyw",
-   "stayed": 56.1,
+   "stayed": 56,
    "avgView": 25,
    "studioViews": 1200
   },
@@ -194,9 +194,9 @@
    "when": "2026-12-14T16:00:00-05:00",
    "key": "bulb",
    "ytId": "-EQwZeE9cMo",
-   "stayed": null,
+   "stayed": 54.4,
    "avgView": 30,
-   "studioViews": null
+   "studioViews": 1000
   },
   {
    "id": "2026-12-14-1600-tiktok",
@@ -235,9 +235,9 @@
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
    "ytId": "U25IZ0vgndc",
-   "stayed": 60.4,
-   "avgView": 20,
-   "studioViews": 775
+   "stayed": 62,
+   "avgView": 21,
+   "studioViews": 1100
   },
   {
    "id": "2026-12-14-1800-tiktok",
@@ -362,9 +362,9 @@
    "when": "2026-12-15T16:31:00-05:00",
    "key": "eastland",
    "ytId": "04J7qvffhhc",
-   "stayed": 67.6,
-   "avgView": 67,
-   "studioViews": 646
+   "stayed": 70,
+   "avgView": 76,
+   "studioViews": 1300
   },
   {
    "id": "2026-12-15-1600-tiktok",
@@ -452,7 +452,7 @@
    "when": "2026-12-16T08:01:00-05:00",
    "key": "crib-fire",
    "ytId": "lFiQiwbBCYI",
-   "stayed": 66.2,
+   "stayed": 66.3,
    "avgView": 31,
    "studioViews": 1100
   },
@@ -543,7 +543,7 @@
    "key": "flying-enterprise",
    "ytId": "cb_9h5cl8L0",
    "stayed": 59.9,
-   "avgView": 37,
+   "avgView": 38,
    "studioViews": 1300
   },
   {
@@ -863,9 +863,9 @@
    "when": "2026-12-16T16:01:00-05:00",
    "key": "equitable-short",
    "ytId": "_TxIEN56pIE",
-   "stayed": 14.3,
-   "avgView": 16,
-   "studioViews": 6
+   "stayed": 61.7,
+   "avgView": 30,
+   "studioViews": 552
   },
   {
    "id": "2026-12-16-1200-tiktok-equitable-short",
@@ -878,7 +878,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T16:02:00-05:00",
    "key": "equitable-short",
-   "views": 52,
+   "views": 78,
    "likes": 1,
    "comments": 0,
    "length": "00:57"
@@ -894,7 +894,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhBhkaYAVNC/",
    "when": "2026-12-16T16:05:00-05:00",
    "key": "equitable-short",
-   "views": 108
+   "views": 126
   },
   {
    "id": "2026-12-17-0800-tiktok",
