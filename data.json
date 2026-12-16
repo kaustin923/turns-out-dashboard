@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:16:35+00:00",
+ "generatedAt": "2026-12-16T00:39:57+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 3
  },
  "checked": {
-  "TikTok": "2026-12-16T00:16:17.590Z",
-  "Instagram": "2026-12-16T00:16:26.179Z",
+  "TikTok": "2026-12-16T00:39:39.973Z",
+  "Instagram": "2026-12-16T00:39:48.345Z",
   "YouTube Studio": "2026-12-16T00:01:26.804Z"
  },
  "posts": [
@@ -46,11 +46,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T08:23:00-05:00",
-   "key": "grease",
-   "views": 208,
-   "likes": 5,
-   "comments": 0,
-   "length": "00:40"
+   "key": "grease"
   },
   {
    "id": "2026-12-14-0800-instagram",
@@ -411,7 +407,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
    "when": "2026-12-15T16:34:00-05:00",
    "key": "eastland",
-   "views": 1500
+   "views": 1514
   },
   {
    "id": "2026-12-15-1930-youtube",
@@ -420,10 +416,14 @@
    "platform": "YouTube",
    "video": "Knickerbocker Theatre",
    "title": "He Kept Saying Help the Women First ❄️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T19:30:00-05:00",
-   "key": "knickerbocker"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/hox8wdjwKP8",
+   "when": "2026-12-15T19:31:00-05:00",
+   "key": "knickerbocker",
+   "ytId": "hox8wdjwKP8",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-15-1930-tiktok",
@@ -432,10 +432,14 @@
    "platform": "TikTok",
    "video": "Knickerbocker Theatre",
    "title": "He Kept Saying Help the Women First ❄️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T19:30:00-05:00",
-   "key": "knickerbocker"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-15T19:37:00-05:00",
+   "key": "knickerbocker",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "02:07"
   },
   {
    "id": "2026-12-15-1930-instagram",
@@ -444,10 +448,11 @@
    "platform": "Instagram",
    "video": "Knickerbocker Theatre",
    "title": "He Kept Saying Help the Women First ❄️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-15T19:30:00-05:00",
-   "key": "knickerbocker"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
+   "when": "2026-12-15T19:39:00-05:00",
+   "key": "knickerbocker",
+   "views": 0
   },
   {
    "id": "2026-12-16-0800-youtube",
