@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:25:35+00:00",
+ "generatedAt": "2026-12-16T17:35:46+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 5
    },
    "checked": {
-    "TikTok": "2026-12-16T17:24:24.714Z",
-    "Instagram": "2026-12-16T17:24:33.394Z",
+    "TikTok": "2026-12-16T17:34:35.695Z",
+    "Instagram": "2026-12-16T17:34:44.185Z",
     "YouTube Studio": "2026-12-16T17:04:35.097Z"
    },
    "upcoming": [
@@ -546,8 +546,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-16T17:25:00.353Z",
-    "Instagram": "2026-12-16T17:25:08.888Z",
+    "TikTok": "2026-12-16T17:35:11.875Z",
+    "Instagram": "2026-12-16T17:35:20.423Z",
     "YouTube Studio": "2026-12-16T17:08:50.270Z"
    },
    "upcoming": [
@@ -937,30 +937,12 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-16T17:25:26.234Z",
-    "Instagram": "2026-12-16T17:25:34.649Z",
+    "TikTok": "2026-12-16T17:35:37.387Z",
+    "Instagram": "2026-12-16T17:35:46.096Z",
     "YouTube Studio": "2026-12-16T17:13:29.759Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-16T12:30:00-05:00",
-     "platform": "YouTube",
-     "title": "Why Am I So Hyper After Candy? 🍭",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T12:30:00-05:00",
-     "platform": "TikTok",
-     "title": "Why Am I So Hyper After Candy? 🍭",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T12:30:00-05:00",
-     "platform": "Instagram",
-     "title": "Why Am I So Hyper After Candy? 🍭",
-     "status": "Planned"
-    },
-    {
      "when": "2026-12-16T16:45:00-05:00",
      "platform": "YouTube",
      "title": "My Cousin Tickles Me and I'm on the Floor. Why Can't I Do It? 🤭",
@@ -1084,6 +1066,24 @@
      "when": "2026-12-18T08:30:00-05:00",
      "platform": "Instagram",
      "title": "My Fingers Turned Into Raisins in the Bath. Why? 🛁",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-18T12:30:00-05:00",
+     "platform": "YouTube",
+     "title": "My Friend Says We Only Use 10% of Our Brains. True? 🧠",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-18T12:30:00-05:00",
+     "platform": "TikTok",
+     "title": "My Friend Says We Only Use 10% of Our Brains. True? 🧠",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-18T12:30:00-05:00",
+     "platform": "Instagram",
+     "title": "My Friend Says We Only Use 10% of Our Brains. True? 🧠",
      "status": "Planned"
     }
    ],
@@ -1130,27 +1130,27 @@
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T12:30:00-05:00",
+     "when": "2026-12-16T12:31:00-05:00",
      "platform": "YouTube",
      "title": "Why Am I So Hyper After Candy? 🍭",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://youtube.com/shorts/AfqL5ID2UuQ"
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T12:30:00-05:00",
+     "when": "2026-12-16T12:32:00-05:00",
      "platform": "TikTok",
      "title": "Why Am I So Hyper After Candy? 🍭",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.tiktok.com/@do.i.have.to35"
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T12:30:00-05:00",
+     "when": "2026-12-16T12:33:00-05:00",
      "platform": "Instagram",
      "title": "Why Am I So Hyper After Candy? 🍭",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/doihavetoshow/reels/"
     },
     {
      "day": "2026-12-16",
@@ -1397,21 +1397,51 @@
  ],
  "videos": [
   {
+   "channel": "kids",
+   "key": "dih-candy",
+   "title": "Why Am I So Hyper After Candy? 🍭",
+   "published": "2026-12-16T12:31:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/AfqL5ID2UuQ",
+    "views": null,
+    "likes": null,
+    "stayed": null,
+    "avgView": null,
+    "posted": "2026-12-16T12:31:00-05:00"
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@do.i.have.to35/video/7719956014895762701",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "posted": "2026-12-16T12:32:00-05:00"
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/reel/DhBJg23BxHQ/",
+    "views": 0,
+    "likes": 0,
+    "comments": null,
+    "posted": "2026-12-16T12:33:00-05:00"
+   },
+   "length": "00:53",
+   "total": 0
+  },
+  {
    "channel": "obh",
    "key": "news-xmastravel",
    "title": "Every Week You Wait, the Flight Costs $50 More ✈️",
    "published": "2026-12-16T12:16:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/hleMEJs6BSU",
-    "views": 48,
-    "likes": 0,
+    "views": 136,
+    "likes": 2,
     "stayed": null,
     "avgView": null,
     "posted": "2026-12-16T12:16:00-05:00"
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719953213838937358",
-    "views": 1,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "posted": "2026-12-16T12:22:00-05:00"
@@ -1424,7 +1454,7 @@
     "posted": "2026-12-16T12:23:00-05:00"
    },
    "length": "00:36",
-   "total": 49
+   "total": 164
   },
   {
    "channel": "turnsout",
@@ -1433,28 +1463,28 @@
    "published": "2026-12-16T12:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/cb_9h5cl8L0",
-    "views": 74,
-    "likes": 2,
+    "views": 218,
+    "likes": 5,
     "stayed": 44.4,
     "avgView": 18,
     "posted": "2026-12-16T12:01:00-05:00"
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute/video/7719948286454451486",
-    "views": 44,
+    "views": 81,
     "likes": 1,
     "comments": 0,
     "posted": "2026-12-16T12:02:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/DhBGFghA0pG/",
-    "views": 0,
-    "likes": 0,
-    "comments": null,
+    "views": 58,
+    "likes": 1,
+    "comments": 0,
     "posted": "2026-12-16T12:04:00-05:00"
    },
    "length": "00:54",
-   "total": 118
+   "total": 357
   },
   {
    "channel": "obh",
@@ -1478,13 +1508,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/DhAv0aFSwH1/",
-    "views": 145,
+    "views": 148,
     "likes": 2,
     "comments": 0,
     "posted": "2026-12-16T08:49:00-05:00"
    },
    "length": "00:50",
-   "total": 872
+   "total": 875
   },
   {
    "channel": "kids",
@@ -1501,20 +1531,20 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719895365020912910",
-    "views": 105,
+    "views": 107,
     "likes": 5,
     "comments": 0,
     "posted": "2026-12-16T08:37:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/DhAulbiBs0T/",
-    "views": 210,
+    "views": 213,
     "likes": 1,
     "comments": 0,
     "posted": "2026-12-16T08:38:00-05:00"
    },
    "length": "00:55",
-   "total": 315
+   "total": 320
   },
   {
    "channel": "turnsout",
@@ -1538,13 +1568,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/",
-    "views": 1520,
-    "likes": 40,
+    "views": 1541,
+    "likes": 41,
     "comments": 0,
     "posted": "2026-12-16T08:06:00-05:00"
    },
    "length": "00:51",
-   "total": 2787
+   "total": 2808
   },
   {
    "channel": "kids",
@@ -1561,8 +1591,8 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719786968648797454",
-    "views": 172,
-    "likes": 4,
+    "views": 183,
+    "likes": 5,
     "comments": 1,
     "posted": "2026-12-16T01:36:00-05:00"
    },
@@ -1574,7 +1604,7 @@
     "posted": "2026-12-16T01:38:00-05:00"
    },
    "length": "00:59",
-   "total": 1358
+   "total": 1369
   },
   {
    "channel": "kids",
@@ -1628,13 +1658,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
-    "views": 1372,
-    "likes": 66,
+    "views": 1375,
+    "likes": 67,
     "comments": 0,
     "posted": "2026-12-15T19:39:00-05:00"
    },
    "length": "02:07",
-   "total": 2754
+   "total": 2757
   },
   {
    "channel": "obh",
@@ -1793,7 +1823,7 @@
    "published": "2026-12-15T11:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/FHgKsqi8cb4",
-    "views": 1303,
+    "views": 1306,
     "likes": 22,
     "stayed": 76.6,
     "avgView": 82,
@@ -1814,7 +1844,7 @@
     "posted": "2026-12-15T11:21:00-05:00"
    },
    "length": "02:11",
-   "total": 3275
+   "total": 3278
   },
   {
    "channel": "obh",
@@ -2204,13 +2234,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg6RyKWRY8c/",
-    "views": 4078,
+    "views": 4080,
     "likes": 79,
     "comments": 0,
     "posted": "2026-12-13T20:31:08-05:00"
    },
    "length": null,
-   "total": 5499
+   "total": 5501
   },
   {
    "channel": "obh",
@@ -9642,6 +9672,60 @@
      "Instagram": 66
     }
    }
+  },
+  {
+   "t": "2026-12-16T17:35+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 10114,
+     "TikTok": 1217,
+     "Instagram": 14811
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 5
+    },
+    "likes": {
+     "YouTube": 136,
+     "TikTok": 62,
+     "Instagram": 425
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 18028,
+     "TikTok": 60277,
+     "Instagram": 20775
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 14,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 308,
+     "TikTok": 97,
+     "Instagram": 288
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 578,
+     "Instagram": 4701
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 15,
+     "Instagram": 66
+    }
+   }
   }
  ],
  "daily": [
@@ -9854,13 +9938,13 @@
      }
     }
    },
-   "lastT": "2026-12-16T17:25+00:00",
+   "lastT": "2026-12-16T17:35+00:00",
    "last": {
     "turnsout": {
      "views": {
-      "YouTube": 9967,
-      "TikTok": 1180,
-      "Instagram": 14729
+      "YouTube": 10114,
+      "TikTok": 1217,
+      "Instagram": 14811
      },
      "followers": {
       "YouTube": 8,
@@ -9868,16 +9952,16 @@
       "Instagram": 5
      },
      "likes": {
-      "YouTube": 133,
+      "YouTube": 136,
       "TikTok": 62,
-      "Instagram": 422
+      "Instagram": 425
      }
     },
     "obh": {
      "views": {
-      "YouTube": 17940,
-      "TikTok": 60250,
-      "Instagram": 20770
+      "YouTube": 18028,
+      "TikTok": 60277,
+      "Instagram": 20775
      },
      "followers": {
       "YouTube": 14,
@@ -9885,7 +9969,7 @@
       "Instagram": 4
      },
      "likes": {
-      "YouTube": 306,
+      "YouTube": 308,
       "TikTok": 97,
       "Instagram": 288
      }
@@ -9893,8 +9977,8 @@
     "kids": {
      "views": {
       "YouTube": 2,
-      "TikTok": 565,
-      "Instagram": 4698
+      "TikTok": 578,
+      "Instagram": 4701
      },
      "followers": {
       "YouTube": 0,
@@ -9903,7 +9987,7 @@
      },
      "likes": {
       "YouTube": 1,
-      "TikTok": 14,
+      "TikTok": 15,
       "Instagram": 66
      }
     }
@@ -11603,6 +11687,18 @@
     1255,
     null,
     null
+   ],
+   [
+    52.5,
+    1255,
+    null,
+    null
+   ],
+   [
+    52.51,
+    null,
+    null,
+    null
    ]
   ],
   "turnsout:ice": [
@@ -13285,6 +13381,18 @@
     1363,
     null,
     null
+   ],
+   [
+    49.71,
+    1363,
+    null,
+    null
+   ],
+   [
+    49.73,
+    null,
+    null,
+    1986
    ]
   ],
   "turnsout:tree": [
@@ -32170,6 +32278,14 @@
     0.16,
     48,
     1,
+    0
+   ]
+  ],
+  "kids:dih-candy": [
+   [
+    0.08,
+    null,
+    0,
     0
    ]
   ]
