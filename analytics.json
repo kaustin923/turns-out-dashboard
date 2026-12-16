@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:11:11+00:00",
+ "generatedAt": "2026-12-16T02:17:38+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-16T02:01:43.547Z",
-    "Instagram": "2026-12-16T02:01:52.261Z",
+    "TikTok": "2026-12-16T02:16:18.842Z",
+    "Instagram": "2026-12-16T02:16:27.388Z",
     "YouTube Studio": "2026-12-16T02:01:52.446Z"
    },
    "upcoming": [
@@ -538,8 +538,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-16T02:05:35.658Z",
-    "Instagram": "2026-12-16T02:05:44.129Z",
+    "TikTok": "2026-12-16T02:16:58.958Z",
+    "Instagram": "2026-12-16T02:17:07.476Z",
     "YouTube Studio": "2026-12-16T02:05:44.738Z"
    },
    "upcoming": [
@@ -701,8 +701,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-16T02:10:22.617Z",
-    "Instagram": "2026-12-16T02:10:31.291Z",
+    "TikTok": "2026-12-16T02:17:28.812Z",
+    "Instagram": "2026-12-16T02:17:37.314Z",
     "YouTube Studio": "2026-12-16T02:10:31.478Z"
    },
    "upcoming": [
@@ -734,6 +734,24 @@
      "when": "2026-12-16T01:30:00-05:00",
      "platform": "Instagram",
      "title": "Why Do I Have to Brush My Teeth? I Brushed Them Yesterday! 🦷",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T08:30:00-05:00",
+     "platform": "YouTube",
+     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T08:30:00-05:00",
+     "platform": "TikTok",
+     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T08:30:00-05:00",
+     "platform": "Instagram",
+     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
      "status": "Planned"
     }
    ],
@@ -809,6 +827,30 @@
      "title": "Why Do I Have to Brush My Teeth? I Brushed Them Yesterday! 🦷",
      "status": "Planned",
      "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T08:30:00-05:00",
+     "platform": "YouTube",
+     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T08:30:00-05:00",
+     "platform": "TikTok",
+     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T08:30:00-05:00",
+     "platform": "Instagram",
+     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
+     "status": "Planned",
+     "url": null
     }
    ]
   }
@@ -847,20 +889,20 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute/video/7719694396140064031",
-    "views": 81,
-    "likes": 0,
+    "views": 97,
+    "likes": 3,
     "comments": 0,
     "posted": "2026-12-15T19:37:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
-    "views": 169,
+    "views": 177,
     "likes": 0,
     "comments": null,
     "posted": "2026-12-15T19:39:00-05:00"
    },
    "length": "02:07",
-   "total": 567
+   "total": 591
   },
   {
    "channel": "obh",
@@ -914,13 +956,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/Dg_Z21PBOuK/",
-    "views": 123,
-    "likes": 1,
+    "views": 138,
+    "likes": 3,
     "comments": 0,
     "posted": "2026-12-15T20:17:00-05:00"
    },
    "length": "00:45",
-   "total": 138
+   "total": 153
   },
   {
    "channel": "turnsout",
@@ -967,7 +1009,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719633110056520991",
-    "views": 131,
+    "views": 132,
     "likes": 3,
     "comments": 0,
     "posted": "2026-12-15T15:39:00-05:00"
@@ -980,7 +1022,7 @@
     "posted": "2026-12-15T15:18:00-05:00"
    },
    "length": "00:57",
-   "total": 720
+   "total": 721
   },
   {
    "channel": "turnsout",
@@ -1034,13 +1076,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
-    "views": 1750,
+    "views": 1751,
     "likes": 77,
     "comments": 0,
     "posted": "2026-12-15T11:21:00-05:00"
    },
    "length": "02:11",
-   "total": 3208
+   "total": 3209
   },
   {
    "channel": "obh",
@@ -1094,13 +1136,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 207,
+    "views": 208,
     "likes": 4,
     "comments": 0,
     "posted": "2026-12-15T09:09:00-05:00"
    },
    "length": "01:08",
-   "total": 24707
+   "total": 24708
   },
   {
    "channel": "turnsout",
@@ -5574,6 +5616,60 @@
      "Instagram": 1
     }
    }
+  },
+  {
+   "t": "2026-12-16T02:17+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 7795,
+     "TikTok": 1286,
+     "Instagram": 13711
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 102,
+     "TikTok": 57,
+     "Instagram": 337
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 17060,
+     "TikTok": 58014,
+     "Instagram": 20506
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 366,
+     "TikTok": 91,
+     "Instagram": 372
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 13,
+     "Instagram": 138
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 1,
+     "Instagram": 3
+    }
+   }
   }
  ],
  "daily": [
@@ -5675,13 +5771,13 @@
      }
     }
    },
-   "lastT": "2026-12-16T02:11+00:00",
+   "lastT": "2026-12-16T02:17+00:00",
    "last": {
     "turnsout": {
      "views": {
       "YouTube": 7795,
-      "TikTok": 1270,
-      "Instagram": 13702
+      "TikTok": 1286,
+      "Instagram": 13711
      },
      "followers": {
       "YouTube": 8,
@@ -5690,15 +5786,15 @@
      },
      "likes": {
       "YouTube": 102,
-      "TikTok": 54,
+      "TikTok": 57,
       "Instagram": 337
      }
     },
     "obh": {
      "views": {
       "YouTube": 17060,
-      "TikTok": 58013,
-      "Instagram": 20505
+      "TikTok": 58014,
+      "Instagram": 20506
      },
      "followers": {
       "YouTube": 14,
@@ -5715,7 +5811,7 @@
      "views": {
       "YouTube": 2,
       "TikTok": 13,
-      "Instagram": 123
+      "Instagram": 138
      },
      "followers": {
       "YouTube": 0,
@@ -5725,7 +5821,7 @@
      "likes": {
       "YouTube": 1,
       "TikTok": 1,
-      "Instagram": 1
+      "Instagram": 3
      }
     }
    }
@@ -6710,6 +6806,18 @@
     null,
     null,
     1802
+   ],
+   [
+    37.19,
+    1255,
+    null,
+    null
+   ],
+   [
+    37.21,
+    null,
+    null,
+    1802
    ]
   ],
   "turnsout:ice": [
@@ -7672,6 +7780,18 @@
     null,
     null,
     1983
+   ],
+   [
+    34.41,
+    1357,
+    null,
+    null
+   ],
+   [
+    34.43,
+    null,
+    null,
+    1983
    ]
   ],
   "turnsout:tree": [
@@ -8556,6 +8676,12 @@
     null,
     null,
     311
+   ],
+   [
+    33.27,
+    1223,
+    null,
+    null
    ]
   ],
   "turnsout:molasses": [
@@ -9434,6 +9560,12 @@
     null,
     195,
     228
+   ],
+   [
+    31.27,
+    2,
+    null,
+    null
    ]
   ],
   "turnsout:bulb": [
@@ -10312,6 +10444,12 @@
     null,
     196,
     1064
+   ],
+   [
+    29.27,
+    4,
+    null,
+    null
    ]
   ],
   "turnsout:champagne": [
@@ -11160,6 +11298,12 @@
     null,
     207,
     1565
+   ],
+   [
+    27.27,
+    3,
+    null,
+    null
    ]
   ],
   "turnsout:pipes": [
@@ -11972,6 +12116,12 @@
     null,
     null,
     1567
+   ],
+   [
+    25.77,
+    1205,
+    null,
+    null
    ]
   ],
   "turnsout:honda": [
@@ -12406,6 +12556,12 @@
     null,
     197,
     1750
+   ],
+   [
+    10.26,
+    1261,
+    null,
+    null
    ]
   ],
   "turnsout:knox": [
@@ -12720,6 +12876,12 @@
     null,
     190,
     1736
+   ],
+   [
+    7.51,
+    1168,
+    null,
+    null
    ]
   ],
   "turnsout:eastland": [
@@ -12914,6 +13076,12 @@
     null,
     204,
     1527
+   ],
+   [
+    4.76,
+    0,
+    null,
+    null
    ]
   ],
   "turnsout:knickerbocker": [
@@ -12982,6 +13150,12 @@
     null,
     81,
     169
+   ],
+   [
+    1.76,
+    269,
+    null,
+    null
    ]
   ],
   "obh:old-bergen": [
