@@ -14,8 +14,13 @@
   const LINKS = { turnsout: { YouTube: 'https://www.youtube.com/@turnsoutminute', TikTok: 'https://www.tiktok.com/@turnsoutminute', Instagram: 'https://www.instagram.com/turnsoutminute/' },
     obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@okay.but.how8', Instagram: 'https://www.instagram.com/okaybuthowstudio/' },
     kids: { YouTube: 'https://www.youtube.com/@doihavetoshow', TikTok: 'https://www.tiktok.com/@do.i.have.to35', Instagram: 'https://www.instagram.com/doihavetoshow/' } };
+  // Facebook Pages (made Dec 16): shown as a fourth account on each channel; no numbers are collected from Facebook yet
+  const FB = { turnsout: { handle: 'Turns Out', url: 'https://www.facebook.com/profile.php?id=61597449969803', note: 'Page set up' },
+    obh: { handle: '@okaybuthowstudio', url: 'https://www.facebook.com/okaybuthowstudio', note: 'Page set up' },
+    kids: { handle: '@doihavetoshow', url: 'https://www.facebook.com/doihavetoshow', note: 'Instagram linked' } };
   const TABS = { overview: 'Overview', videos: 'Videos', analytics: 'Analytics', soon: 'Coming soon', notes: 'Notes', links: 'Links' };
   const ICON = {
+    Facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.8h2.6l.4-3.1h-3V8.2c0-.9.3-1.5 1.6-1.5h1.6V3.9A20 20 0 0 0 14.5 3.8c-2.3 0-3.9 1.4-3.9 4v2.3H8v3.1h2.6V21z"/></svg>',
     YouTube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>',
     TikTok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.9 3.8 4.2 4v3.1a7.4 7.4 0 0 1-4.2-1.4v6.4A5.9 5.9 0 1 1 10.7 9v3.2a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg>',
     Instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm4.9-9.1a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1zM21 8.3a5.4 5.4 0 0 0-1.5-3.8A5.4 5.4 0 0 0 15.7 3C14.2 3 9.8 3 8.3 3a5.4 5.4 0 0 0-3.8 1.5A5.4 5.4 0 0 0 3 8.3C3 9.8 3 14.2 3 15.7a5.4 5.4 0 0 0 1.5 3.8A5.4 5.4 0 0 0 8.3 21c1.5.1 5.9.1 7.4 0a5.4 5.4 0 0 0 3.8-1.5 5.4 5.4 0 0 0 1.5-3.8c.1-1.5.1-5.9 0-7.4zm-2.1 9.6a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.2.4s-4.1.1-5.2-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.2s-.1-4.1.4-5.2a3 3 0 0 1 1.7-1.7C8.1 4.5 10.8 4.6 12 4.6s4.1-.1 5.2.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.2s.1 4.1-.4 5.3z"/></svg>',
@@ -381,7 +386,7 @@
       const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? ` · ${smallTxt}` : ''}</span></button>`;
       return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2><p class="angle">${esc(cc.angle || '')}</p></div>
         <div class="kpis">${mini('views', vt != null ? '+' + short(vt) + ' today' : '')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
-        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(byPl[op](pl))}</b>${op}</span></a>`).join('')}</div></section>`;
+        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(byPl[op](pl))}</b>${op}</span></a>`).join('')}<a class="plink fb" href="${esc(FB[c].url)}" target="_blank" rel="noopener"><span class="ico">${ICON.Facebook}</span><span class="pl"><b>Facebook</b><small>${esc(FB[c].handle)}</small></span><span class="fol"><b>New</b>${esc(FB[c].note)}</span></a></div></section>`;
     }).join('');
     $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
     alerts(); hero(); growth(); platformSplit();
@@ -718,7 +723,7 @@
     const btn = (cls, ico, title, sub, url) => `<a class="lbtn ${cls}" href="${esc(url)}" target="_blank" rel="noopener"><span class="ico">${ico}</span><span class="pl"><b>${esc(title)}</b><small>${esc(sub)}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`;
     const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
     const groups = CHS.map((c) => `<section class="card chcard ${CC[c]} lgroup"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2>${c === 'kids' ? '<p class="angle">Made for kids on YouTube</p>' : ''}</div>
-      <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}</div></section>`);
+      <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}<div class="lcol">${btn('fb', ICON.Facebook, 'Facebook', FB[c].handle, FB[c].url)}<p class="lnote">New on Dec 16. Managed by switching into the Page on Facebook; reels will arrive from Instagram once sharing is on.</p></div></div></section>`);
     const other = `<section class="card lgroup"><div class="chtop"><h2 class="chname">Other</h2></div><div class="lgrid">
       <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>', "This tracker's code", 'github.com/kaustin923/turns-out-dashboard', 'https://github.com/kaustin923/turns-out-dashboard')}</div>
       <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg>', "Okay But How's older film page", 'kaustin923.github.io/okay-but-how-dashboard', 'https://kaustin923.github.io/okay-but-how-dashboard/')}</div></div></section>`;
@@ -787,7 +792,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 11;
+  const BUILD = 12;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
