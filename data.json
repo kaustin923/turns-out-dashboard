@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T20:46:37+00:00",
+ "generatedAt": "2026-12-16T21:09:51+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -10,14 +10,14 @@
   }
  },
  "followers": {
-  "YouTube": 10,
+  "YouTube": 12,
   "TikTok": 0,
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-16T20:46:18.058Z",
-  "Instagram": "2026-12-16T20:46:26.474Z",
-  "YouTube Studio": "2026-12-16T20:01:26.863Z"
+  "TikTok": "2026-12-16T21:05:34.668Z",
+  "Instagram": "2026-12-16T21:05:43.082Z",
+  "YouTube Studio": "2026-12-16T21:05:43.320Z"
  },
  "posts": [
   {
@@ -98,8 +98,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg71eEvgh2P/",
    "when": "2026-12-14T11:00:00-05:00",
-   "key": "ice",
-   "views": 1986
+   "key": "ice"
   },
   {
    "id": "2026-12-14-1200-youtube",
@@ -195,9 +194,9 @@
    "when": "2026-12-14T16:00:00-05:00",
    "key": "bulb",
    "ytId": "-EQwZeE9cMo",
-   "stayed": 25,
-   "avgView": 4,
-   "studioViews": 4
+   "stayed": null,
+   "avgView": 30,
+   "studioViews": null
   },
   {
    "id": "2026-12-14-1600-tiktok",
@@ -236,9 +235,9 @@
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
    "ytId": "U25IZ0vgndc",
-   "stayed": 33.3,
-   "avgView": 41,
-   "studioViews": 4
+   "stayed": 60.4,
+   "avgView": 20,
+   "studioViews": 775
   },
   {
    "id": "2026-12-14-1800-tiktok",
@@ -250,11 +249,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T18:00:00-05:00",
-   "key": "champagne",
-   "views": 207,
-   "likes": 9,
-   "comments": 0,
-   "length": "00:39"
+   "key": "champagne"
   },
   {
    "id": "2026-12-14-1800-instagram",
@@ -367,9 +362,9 @@
    "when": "2026-12-15T16:31:00-05:00",
    "key": "eastland",
    "ytId": "04J7qvffhhc",
-   "stayed": null,
-   "avgView": 0,
-   "studioViews": 0
+   "stayed": 67.6,
+   "avgView": 67,
+   "studioViews": 646
   },
   {
    "id": "2026-12-15-1600-tiktok",
@@ -457,7 +452,7 @@
    "when": "2026-12-16T08:01:00-05:00",
    "key": "crib-fire",
    "ytId": "lFiQiwbBCYI",
-   "stayed": 66.3,
+   "stayed": 66.2,
    "avgView": 31,
    "studioViews": 1100
   },
@@ -488,7 +483,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/",
    "when": "2026-12-16T08:06:00-05:00",
    "key": "crib-fire",
-   "views": 1564
+   "views": 1566
   },
   {
    "id": "2026-12-16-1200-youtube",
@@ -547,9 +542,9 @@
    "when": "2026-12-16T12:01:00-05:00",
    "key": "flying-enterprise",
    "ytId": "cb_9h5cl8L0",
-   "stayed": 61.1,
-   "avgView": 38,
-   "studioViews": 904
+   "stayed": 59.9,
+   "avgView": 37,
+   "studioViews": 1300
   },
   {
    "id": "2026-12-16-1600-tiktok",
@@ -578,7 +573,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhBGFghA0pG/",
    "when": "2026-12-16T12:04:00-05:00",
    "key": "flying-enterprise",
-   "views": 1622
+   "views": 1625
   },
   {
    "id": "2026-12-16-1930-youtube",
@@ -863,10 +858,14 @@
    "platform": "YouTube",
    "video": "Equitable Building fire",
    "title": "They Sawed the Bars While the Building Froze ❄️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T16:00:00-05:00",
-   "key": "equitable-short"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/_TxIEN56pIE",
+   "when": "2026-12-16T16:01:00-05:00",
+   "key": "equitable-short",
+   "ytId": "_TxIEN56pIE",
+   "stayed": 14.3,
+   "avgView": 16,
+   "studioViews": 6
   },
   {
    "id": "2026-12-16-1200-tiktok-equitable-short",
@@ -875,10 +874,14 @@
    "platform": "TikTok",
    "video": "Equitable Building fire",
    "title": "They Sawed the Bars While the Building Froze ❄️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T16:00:00-05:00",
-   "key": "equitable-short"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-16T16:02:00-05:00",
+   "key": "equitable-short",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:57"
   },
   {
    "id": "2026-12-16-1200-instagram-equitable-short",
@@ -887,10 +890,11 @@
    "platform": "Instagram",
    "video": "Equitable Building fire",
    "title": "They Sawed the Bars While the Building Froze ❄️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T16:00:00-05:00",
-   "key": "equitable-short"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhBhkaYAVNC/",
+   "when": "2026-12-16T16:05:00-05:00",
+   "key": "equitable-short",
+   "views": 0
   },
   {
    "id": "2026-12-17-0800-tiktok",
