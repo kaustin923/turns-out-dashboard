@@ -4,16 +4,16 @@
 // Charts are plain SVG drawn here; every number and finding is worked out in the page. No AI anywhere.
 (() => {
   const REPO = 'kaustin923/turns-out-dashboard', TARGET = 4, GOOD = 60;
-  const PL = ['YouTube', 'TikTok', 'Instagram'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig' };
+  const PL = ['YouTube', 'TikTok', 'Instagram', 'Facebook'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig', Facebook: 'fb' };   // Facebook Pages joined on Dec 16
   const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'Okay But How', kids: 'Do I Have To?' };
   // every channel is on all three platforms (Do I Have To? joined TikTok and Instagram on Dec 15) and posts four new videos a day (Kyle, Dec 16)
   const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
   const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw' };
-  const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute' },
-    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio' }, kids: { YouTube: '@doihavetoshow', TikTok: '@do.i.have.to35', Instagram: '@doihavetoshow' } };
-  const LINKS = { turnsout: { YouTube: 'https://www.youtube.com/@turnsoutminute', TikTok: 'https://www.tiktok.com/@turnsoutminute', Instagram: 'https://www.instagram.com/turnsoutminute/' },
-    obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@okay.but.how8', Instagram: 'https://www.instagram.com/okaybuthowstudio/' },
-    kids: { YouTube: 'https://www.youtube.com/@doihavetoshow', TikTok: 'https://www.tiktok.com/@do.i.have.to35', Instagram: 'https://www.instagram.com/doihavetoshow/' } };
+  const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute', Facebook: 'Turns Out' },
+    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@doihavetoshow', TikTok: '@do.i.have.to35', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' } };
+  const LINKS = { turnsout: { YouTube: 'https://www.youtube.com/@turnsoutminute', TikTok: 'https://www.tiktok.com/@turnsoutminute', Instagram: 'https://www.instagram.com/turnsoutminute/', Facebook: 'https://www.facebook.com/profile.php?id=61597449969803' },
+    obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@okay.but.how8', Instagram: 'https://www.instagram.com/okaybuthowstudio/', Facebook: 'https://www.facebook.com/okaybuthowstudio' },
+    kids: { YouTube: 'https://www.youtube.com/@doihavetoshow', TikTok: 'https://www.tiktok.com/@do.i.have.to35', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' } };
   // Facebook Pages (made Dec 16): shown as a fourth account on each channel; no numbers are collected from Facebook yet
   const FB = { turnsout: { handle: 'Turns Out', url: 'https://www.facebook.com/profile.php?id=61597449969803', note: 'Page set up' },
     obh: { handle: '@okaybuthowstudio', url: 'https://www.facebook.com/okaybuthowstudio', note: 'Page set up' },
@@ -383,12 +383,10 @@
       // each KPI is a switch for the three platform rows below it (Kyle, 12-16: "why would it not put the likes instead of the followers. we don't need the dropdown"): pick views, likes, followers or videos and the rows show that number per platform
       const op = openKpi[c] || 'followers', vsC = vids(c);
       const byPl = { views: (pl) => vsC.reduce((t, v) => t + ((v[pl] && v[pl].views) || 0), 0), likes: (pl) => vsC.reduce((t, v) => t + likesOf(v, pl), 0), followers: (pl) => f[pl], videos: (pl) => vsC.filter((v) => v[pl]).length };
-      // Facebook's own numbers (followers, reels, reel views) follow the same switch; likes are not read from Facebook, so that one shows a dash
-      const fbP = state.a.facebook && state.a.facebook.pages && state.a.facebook.pages[c], fbBy = fbP ? { views: fbP.views, followers: fbP.followers, videos: fbP.reels, likes: null } : {};
       const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? `<i class="kt"> · ${smallTxt}</i>` : ''}</span></button>`;
       return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2></div>
         <div class="kpis">${mini('views', vt != null ? '+' + short(vt) + ' today' : '')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
-        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(byPl[op](pl))}</b>${op}</span></a>`).join('')}<a class="plink fb" href="${esc(FB[c].url)}" target="_blank" rel="noopener"><span class="ico">${ICON.Facebook}</span><span class="pl"><b>Facebook</b><small>${esc(FB[c].handle)}</small></span><span class="fol"><b>${fbP ? fmt(fbBy[op]) : 'New'}</b>${fbP ? (op === 'videos' ? 'reels' : op) : esc(FB[c].note)}</span></a></div></section>`;
+        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(byPl[op](pl))}</b>${op}</span></a>`).join('')}</div></section>`;
     }).join('');
     $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
     alerts(); hero(); growth(); platformSplit();
@@ -588,7 +586,7 @@
         return tot ? `<div class="splitrow"><div class="head"><span><span class="dot ${CC[c]}"></span>${NAMES[c]}</span><span>${fmt(tot)}</span></div><div class="split">${ps.filter((p) => by[p]).map((p) => `<span class="${PC[p]}" style="width:${100 * by[p] / tot}%"></span>`).join('')}</div><div class="splitlab">${ps.map((p) => `<span><span class="dot ${PC[p]}"></span>${p} ${fmt(by[p])} · ${Math.round(100 * by[p] / tot)}%</span>`).join('')}</div></div>` : ''; }).join('') || '<p class="empty">No views in this range.</p>';
       const shv = org.filter((v) => v.total >= 50).sort((a, b) => b.published.localeCompare(a.published));
       hbars($('#an-share'), shv.slice(0, lim('share', 5)).map((v) => { const top = PL.filter((p) => v[p]).sort((x, y) => (v[y].views || 0) - (v[x].views || 0))[0];
-        return { label: noEmoji(v.title), ch: CC[v.channel], value: 100, valueLabel: `${{ YouTube: 'YT', TikTok: 'TT', Instagram: 'IG' }[top]} ${Math.round(100 * (v[top].views || 0) / v.total)}%`, parts: PL.map((p) => [PC[p], 100 * ((v[p] && v[p].views) || 0) / v.total]), href: vhref(v),
+        return { label: noEmoji(v.title), ch: CC[v.channel], value: 100, valueLabel: `${{ YouTube: 'YT', TikTok: 'TT', Instagram: 'IG', Facebook: 'FB' }[top]} ${Math.round(100 * (v[top].views || 0) / v.total)}%`, parts: PL.map((p) => [PC[p], 100 * ((v[p] && v[p].views) || 0) / v.total]), href: vhref(v),
           tip: `<b>${esc(v.title)}</b>${PL.filter((p) => v[p]).map((p) => trow(PC[p], p, `${Math.round(100 * (v[p].views || 0) / v.total)}% · ${fmt(v[p].views)}`)).join('')}` }; }), { max: 100, valW: 64, aria: 'Platform share of each video', empty: 'No video has 50 views yet.' });
     }
     if (open.has('watch')) {
@@ -725,7 +723,7 @@
     const btn = (cls, ico, title, sub, url) => `<a class="lbtn ${cls}" href="${esc(url)}" target="_blank" rel="noopener"><span class="ico">${ico}</span><span class="pl"><b>${esc(title)}</b><small>${esc(sub)}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`;
     const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
     const groups = CHS.map((c) => `<section class="card chcard ${CC[c]} lgroup"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2>${c === 'kids' ? '<p class="angle">Made for kids on YouTube</p>' : ''}</div>
-      <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}<div class="lcol">${btn('fb', ICON.Facebook, 'Facebook', FB[c].handle, FB[c].url)}<p class="lnote">New on Dec 16. Managed by switching into the Page on Facebook; reels will arrive from Instagram once sharing is on.</p></div></div></section>`);
+      <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : pl === 'Facebook' ? `<p class="lnote">New on Dec 16. Managed by switching into the Page on Facebook; every Instagram reel is posted here too.</p>` : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}</div></section>`);
     const other = `<section class="card lgroup"><div class="chtop"><h2 class="chname">Other</h2></div><div class="lgrid">
       <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>', "This tracker's code", 'github.com/kaustin923/turns-out-dashboard', 'https://github.com/kaustin923/turns-out-dashboard')}</div>
       <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg>', "Okay But How's older film page", 'kaustin923.github.io/okay-but-how-dashboard', 'https://kaustin923.github.io/okay-but-how-dashboard/')}</div></div></section>`;
@@ -794,7 +792,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 16;
+  const BUILD = 17;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
