@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:31:36+00:00",
+ "generatedAt": "2026-12-16T14:46:37+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 4
  },
  "checked": {
-  "TikTok": "2026-12-16T14:31:18.941Z",
-  "Instagram": "2026-12-16T14:31:27.512Z",
+  "TikTok": "2026-12-16T14:46:17.852Z",
+  "Instagram": "2026-12-16T14:46:26.321Z",
   "YouTube Studio": "2026-12-16T14:01:59.153Z"
  },
  "posts": [
@@ -448,7 +448,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
    "when": "2026-12-15T19:39:00-05:00",
    "key": "knickerbocker",
-   "views": 656
+   "views": 711
   },
   {
    "id": "2026-12-16-0800-youtube",
@@ -493,7 +493,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/",
    "when": "2026-12-16T08:06:00-05:00",
    "key": "crib-fire",
-   "views": 504
+   "views": 576
   },
   {
    "id": "2026-12-16-1200-youtube",
@@ -899,6 +899,150 @@
    "url": "",
    "when": "2026-12-17T08:00:00-05:00",
    "key": "buffalo-creek"
+  },
+  {
+   "id": "2026-12-18-0800-youtube",
+   "day": "2026-12-18",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Centralia mine letter 1947",
+   "title": "Three of the Four Who Signed Were Dead",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T08:00:00-05:00",
+   "key": "centralia"
+  },
+  {
+   "id": "2026-12-18-0800-tiktok",
+   "day": "2026-12-18",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Centralia mine letter 1947",
+   "title": "Three of the Four Who Signed Were Dead",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T08:00:00-05:00",
+   "key": "centralia"
+  },
+  {
+   "id": "2026-12-18-0800-instagram",
+   "day": "2026-12-18",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Centralia mine letter 1947",
+   "title": "Three of the Four Who Signed Were Dead",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T08:00:00-05:00",
+   "key": "centralia"
+  },
+  {
+   "id": "2026-12-18-1600-youtube",
+   "day": "2026-12-18",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Armagh train 1889",
+   "title": "One Remark Changed the Driver's Mind 🚂",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T16:00:00-05:00",
+   "key": "armagh"
+  },
+  {
+   "id": "2026-12-18-1600-tiktok",
+   "day": "2026-12-18",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Armagh train 1889",
+   "title": "One Remark Changed the Driver's Mind 🚂",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T16:00:00-05:00",
+   "key": "armagh"
+  },
+  {
+   "id": "2026-12-18-1600-instagram",
+   "day": "2026-12-18",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Armagh train 1889",
+   "title": "One Remark Changed the Driver's Mind 🚂",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T16:00:00-05:00",
+   "key": "armagh"
+  },
+  {
+   "id": "2026-12-18-1200-youtube",
+   "day": "2026-12-18",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "Mont Pelée 1902",
+   "title": "The Paper Said There Was No Danger 🌋",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T12:00:00-05:00",
+   "key": "pelee"
+  },
+  {
+   "id": "2026-12-18-1200-tiktok",
+   "day": "2026-12-18",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "Mont Pelée 1902",
+   "title": "The Paper Said There Was No Danger 🌋",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T12:00:00-05:00",
+   "key": "pelee"
+  },
+  {
+   "id": "2026-12-18-1200-instagram",
+   "day": "2026-12-18",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "Mont Pelée 1902",
+   "title": "The Paper Said There Was No Danger 🌋",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T12:00:00-05:00",
+   "key": "pelee"
+  },
+  {
+   "id": "2026-12-18-1930-youtube",
+   "day": "2026-12-18",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Elm rockslide 1881",
+   "title": "The Hotel Was Emptied. The Village Wasn't ⛰️",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T19:30:00-05:00",
+   "key": "elm"
+  },
+  {
+   "id": "2026-12-18-1930-tiktok",
+   "day": "2026-12-18",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Elm rockslide 1881",
+   "title": "The Hotel Was Emptied. The Village Wasn't ⛰️",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T19:30:00-05:00",
+   "key": "elm"
+  },
+  {
+   "id": "2026-12-18-1930-instagram",
+   "day": "2026-12-18",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Elm rockslide 1881",
+   "title": "The Hotel Was Emptied. The Village Wasn't ⛰️",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-18T19:30:00-05:00",
+   "key": "elm"
   }
  ],
  "retro": [
