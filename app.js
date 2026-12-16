@@ -6,8 +6,8 @@
   const REPO = 'kaustin923/turns-out-dashboard', TARGET = 4, GOOD = 60;
   const PL = ['YouTube', 'TikTok', 'Instagram'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig' };
   const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'Okay But How', kids: 'Do I Have To?' };
-  // every channel is on all three platforms (Do I Have To? joined TikTok and Instagram on Dec 15); the kids channel posts one video a day
-  const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = { kids: 1 }, target = (c) => TGT[c] ?? TARGET;
+  // every channel is on all three platforms (Do I Have To? joined TikTok and Instagram on Dec 15) and posts four new videos a day (Kyle, Dec 16)
+  const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
   const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw' };
   const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute' },
     obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio' }, kids: { YouTube: '@doihavetoshow', TikTok: '@do.i.have.to35', Instagram: '@doihavetoshow' } };
