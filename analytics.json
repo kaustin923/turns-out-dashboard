@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:17:50+00:00",
+ "generatedAt": "2026-12-16T13:40:17+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-16T13:16:40.890Z",
-    "Instagram": "2026-12-16T13:16:49.311Z",
+    "TikTok": "2026-12-16T13:39:06.729Z",
+    "Instagram": "2026-12-16T13:39:15.225Z",
     "YouTube Studio": "2026-12-16T13:06:59.719Z"
    },
    "upcoming": [
@@ -450,25 +450,25 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-16T13:17:15.981Z",
-    "Instagram": "2026-12-16T13:17:24.606Z",
+    "TikTok": "2026-12-16T13:39:42.188Z",
+    "Instagram": "2026-12-16T13:39:51.109Z",
     "YouTube Studio": "2026-12-16T13:11:04.841Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-16T12:15:00-05:00",
+     "when": "2026-12-16T08:45:00-05:00",
      "platform": "YouTube",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned"
     },
     {
-     "when": "2026-12-16T12:15:00-05:00",
+     "when": "2026-12-16T08:45:00-05:00",
      "platform": "TikTok",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned"
     },
     {
-     "when": "2026-12-16T12:15:00-05:00",
+     "when": "2026-12-16T08:45:00-05:00",
      "platform": "Instagram",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned"
@@ -537,7 +537,7 @@
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T12:15:00-05:00",
+     "when": "2026-12-16T08:45:00-05:00",
      "platform": "YouTube",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned",
@@ -545,7 +545,7 @@
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T12:15:00-05:00",
+     "when": "2026-12-16T08:45:00-05:00",
      "platform": "TikTok",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned",
@@ -553,7 +553,7 @@
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T12:15:00-05:00",
+     "when": "2026-12-16T08:45:00-05:00",
      "platform": "Instagram",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
      "status": "Planned",
@@ -625,29 +625,11 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-16T13:17:41.593Z",
-    "Instagram": "2026-12-16T13:17:49.961Z",
+    "TikTok": "2026-12-16T13:40:08.366Z",
+    "Instagram": "2026-12-16T13:40:16.752Z",
     "YouTube Studio": "2026-12-16T12:10:04.153Z"
    },
    "upcoming": [
-    {
-     "when": "2026-12-16T08:30:00-05:00",
-     "platform": "YouTube",
-     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T08:30:00-05:00",
-     "platform": "TikTok",
-     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T08:30:00-05:00",
-     "platform": "Instagram",
-     "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
-     "status": "Planned"
-    },
     {
      "when": "2026-12-16T12:30:00-05:00",
      "platform": "YouTube",
@@ -740,27 +722,27 @@
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T08:30:00-05:00",
+     "when": "2026-12-16T08:31:00-05:00",
      "platform": "YouTube",
      "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://youtube.com/shorts/2vjOpDuaqzY"
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T08:30:00-05:00",
+     "when": "2026-12-16T08:37:00-05:00",
      "platform": "TikTok",
      "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.tiktok.com/@do.i.have.to35"
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T08:30:00-05:00",
+     "when": "2026-12-16T08:38:00-05:00",
      "platform": "Instagram",
      "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/doihavetoshow/reels/"
     },
     {
      "day": "2026-12-16",
@@ -863,34 +845,64 @@
  ],
  "videos": [
   {
+   "channel": "kids",
+   "key": "dih-hands",
+   "title": "Why Do I Have to Wash My Hands? They're Not Even Dirty! 🧼",
+   "published": "2026-12-16T08:31:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/2vjOpDuaqzY",
+    "views": 0,
+    "likes": 0,
+    "stayed": null,
+    "avgView": null,
+    "posted": "2026-12-16T08:31:00-05:00"
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@do.i.have.to35/video/7719895365020912910",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "posted": "2026-12-16T08:37:00-05:00"
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/reel/DhAulbiBs0T/",
+    "views": 0,
+    "likes": 0,
+    "comments": null,
+    "posted": "2026-12-16T08:38:00-05:00"
+   },
+   "length": "00:55",
+   "total": 0
+  },
+  {
    "channel": "turnsout",
    "key": "crib-fire",
    "title": "They Jumped From the Fire Onto the Ice 🔥",
    "published": "2026-12-16T08:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/lFiQiwbBCYI",
-    "views": 76,
-    "likes": 1,
+    "views": 216,
+    "likes": 2,
     "stayed": 62.5,
     "avgView": 23,
     "posted": "2026-12-16T08:01:00-05:00"
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute/video/7719887141269933342",
-    "views": 7,
-    "likes": 0,
+    "views": 65,
+    "likes": 1,
     "comments": 0,
     "posted": "2026-12-16T08:05:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/",
-    "views": 0,
+    "views": 89,
     "likes": 0,
     "comments": null,
     "posted": "2026-12-16T08:06:00-05:00"
    },
    "length": "00:51",
-   "total": 83
+   "total": 370
   },
   {
    "channel": "kids",
@@ -907,7 +919,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719786968648797454",
-    "views": 96,
+    "views": 98,
     "likes": 0,
     "comments": 0,
     "posted": "2026-12-16T01:36:00-05:00"
@@ -920,7 +932,7 @@
     "posted": "2026-12-16T01:38:00-05:00"
    },
    "length": "00:59",
-   "total": 1280
+   "total": 1282
   },
   {
    "channel": "kids",
@@ -937,7 +949,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719747210157575438",
-    "views": 94,
+    "views": 97,
     "likes": 1,
     "comments": 0,
     "posted": "2026-12-15T23:02:00-05:00"
@@ -950,7 +962,7 @@
     "posted": "2026-12-15T23:03:00-05:00"
    },
    "length": "00:52",
-   "total": 1836
+   "total": 1839
   },
   {
    "channel": "turnsout",
@@ -974,13 +986,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
-    "views": 345,
-    "likes": 12,
+    "views": 458,
+    "likes": 19,
     "comments": 0,
     "posted": "2026-12-15T19:39:00-05:00"
    },
    "length": "02:07",
-   "total": 1719
+   "total": 1832
   },
   {
    "channel": "obh",
@@ -997,7 +1009,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719673792347245838",
-    "views": 94,
+    "views": 96,
     "likes": 4,
     "comments": 0,
     "posted": "2026-12-15T18:17:00-05:00"
@@ -1010,7 +1022,7 @@
     "posted": "2026-12-15T18:19:00-05:00"
    },
    "length": "01:10",
-   "total": 1382
+   "total": 1384
   },
   {
    "channel": "kids",
@@ -1027,20 +1039,20 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719705314920090894",
-    "views": 176,
+    "views": 179,
     "likes": 4,
     "comments": 0,
     "posted": "2026-12-15T20:20:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/Dg_Z21PBOuK/",
-    "views": 1554,
+    "views": 1555,
     "likes": 34,
     "comments": 0,
     "posted": "2026-12-15T20:17:00-05:00"
    },
    "length": "00:45",
-   "total": 1732
+   "total": 1736
   },
   {
    "channel": "turnsout",
@@ -1080,27 +1092,27 @@
    "YouTube": {
     "url": "https://youtube.com/shorts/0_NhFN7JaGg",
     "views": 455,
-    "likes": 6,
+    "likes": 7,
     "stayed": 48.8,
     "avgView": 74,
     "posted": "2026-12-15T15:16:00-05:00"
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719633110056520991",
-    "views": 147,
+    "views": 150,
     "likes": 5,
     "comments": 0,
     "posted": "2026-12-15T15:39:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-3kpDSkev/",
-    "views": 176,
+    "views": 179,
     "likes": 2,
     "comments": 0,
     "posted": "2026-12-15T15:18:00-05:00"
    },
    "length": "00:57",
-   "total": 778
+   "total": 784
   },
   {
    "channel": "turnsout",
@@ -1124,13 +1136,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
-    "views": 1770,
+    "views": 1771,
     "likes": 75,
     "comments": 0,
     "posted": "2026-12-15T13:49:00-05:00"
    },
    "length": "02:24",
-   "total": 3175
+   "total": 3176
   },
   {
    "channel": "turnsout",
@@ -1154,13 +1166,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
-    "views": 1771,
+    "views": 1772,
     "likes": 80,
     "comments": 0,
     "posted": "2026-12-15T11:21:00-05:00"
    },
    "length": "02:11",
-   "total": 3268
+   "total": 3269
   },
   {
    "channel": "obh",
@@ -1199,7 +1211,7 @@
    "published": "2026-12-15T09:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
-    "views": 1600,
+    "views": 1605,
     "likes": 48,
     "stayed": 56,
     "avgView": 46,
@@ -1214,13 +1226,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 308,
+    "views": 311,
     "likes": 5,
     "comments": 0,
     "posted": "2026-12-15T09:09:00-05:00"
    },
    "length": "01:08",
-   "total": 25908
+   "total": 25916
   },
   {
    "channel": "turnsout",
@@ -1261,14 +1273,14 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719299765229456654",
-    "views": 223,
+    "views": 224,
     "likes": 9,
     "comments": 0,
     "posted": "2026-12-14T18:25:00-05:00"
    },
    "Instagram": null,
    "length": "01:15",
-   "total": 1562
+   "total": 1563
   },
   {
    "channel": "turnsout",
@@ -1445,7 +1457,7 @@
    "published": "2026-12-14T09:00:14-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/YiRkohyxjvc",
-    "views": 1279,
+    "views": 1283,
     "likes": 14,
     "stayed": 59.7,
     "avgView": 48,
@@ -1466,7 +1478,7 @@
     "posted": "2026-12-14T09:08:13-05:00"
    },
    "length": "00:50",
-   "total": 3564
+   "total": 3568
   },
   {
    "channel": "turnsout",
@@ -1715,7 +1727,7 @@
    "published": "2026-12-13T10:00:22-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/SpewT3wXXVY",
-    "views": 1417,
+    "views": 1419,
     "likes": 49,
     "stayed": 52.2,
     "avgView": 35,
@@ -1737,7 +1749,7 @@
    },
    "length": null,
    "note": "TikTok views bought: a $24 Promote on 12-13 (31k paid views, 3 followers)",
-   "total": 34780
+   "total": 34782
   },
   {
    "channel": "obh",
@@ -8124,6 +8136,60 @@
      "Instagram": 65
     }
    }
+  },
+  {
+   "t": "2026-12-16T13:40+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 8994,
+     "TikTok": 1230,
+     "Instagram": 14154
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 124,
+     "TikTok": 63,
+     "Instagram": 360
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 17339,
+     "TikTok": 59091,
+     "Instagram": 20643
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 371,
+     "TikTok": 96,
+     "Instagram": 374
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 374,
+     "Instagram": 4481
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 5,
+     "Instagram": 65
+    }
+   }
   }
  ],
  "daily": [
@@ -8336,13 +8402,13 @@
      }
     }
    },
-   "lastT": "2026-12-16T13:17+00:00",
+   "lastT": "2026-12-16T13:40+00:00",
    "last": {
     "turnsout": {
      "views": {
-      "YouTube": 8854,
-      "TikTok": 1172,
-      "Instagram": 13950
+      "YouTube": 8994,
+      "TikTok": 1230,
+      "Instagram": 14154
      },
      "followers": {
       "YouTube": 8,
@@ -8350,16 +8416,16 @@
       "Instagram": 3
      },
      "likes": {
-      "YouTube": 123,
-      "TikTok": 62,
-      "Instagram": 353
+      "YouTube": 124,
+      "TikTok": 63,
+      "Instagram": 360
      }
     },
     "obh": {
      "views": {
-      "YouTube": 17328,
-      "TikTok": 59085,
-      "Instagram": 20637
+      "YouTube": 17339,
+      "TikTok": 59091,
+      "Instagram": 20643
      },
      "followers": {
       "YouTube": 14,
@@ -8367,7 +8433,7 @@
       "Instagram": 4
      },
      "likes": {
-      "YouTube": 370,
+      "YouTube": 371,
       "TikTok": 96,
       "Instagram": 374
      }
@@ -8375,8 +8441,8 @@
     "kids": {
      "views": {
       "YouTube": 2,
-      "TikTok": 366,
-      "Instagram": 4480
+      "TikTok": 374,
+      "Instagram": 4481
      },
      "followers": {
       "YouTube": 0,
@@ -9899,6 +9965,18 @@
     1255,
     null,
     null
+   ],
+   [
+    48.57,
+    1255,
+    null,
+    null
+   ],
+   [
+    48.59,
+    null,
+    null,
+    1802
    ]
   ],
   "turnsout:ice": [
@@ -11395,6 +11473,18 @@
     1363,
     null,
     null
+   ],
+   [
+    45.79,
+    1363,
+    null,
+    null
+   ],
+   [
+    45.8,
+    null,
+    null,
+    1984
    ]
   ],
   "turnsout:tree": [
@@ -12729,6 +12819,18 @@
     null,
     null,
     311
+   ],
+   [
+    44.65,
+    1225,
+    null,
+    null
+   ],
+   [
+    44.67,
+    null,
+    null,
+    311
    ]
   ],
   "turnsout:molasses": [
@@ -14054,6 +14156,18 @@
    ],
    [
     42.26,
+    null,
+    null,
+    229
+   ],
+   [
+    42.65,
+    2,
+    null,
+    null
+   ],
+   [
+    42.67,
     null,
     null,
     229
@@ -15385,6 +15499,18 @@
     null,
     198,
     1065
+   ],
+   [
+    40.65,
+    4,
+    null,
+    null
+   ],
+   [
+    40.67,
+    null,
+    198,
+    1065
    ]
   ],
   "turnsout:champagne": [
@@ -16683,6 +16809,18 @@
     null,
     207,
     1567
+   ],
+   [
+    38.65,
+    4,
+    null,
+    null
+   ],
+   [
+    38.67,
+    null,
+    207,
+    1567
    ]
   ],
   "turnsout:pipes": [
@@ -17945,6 +18083,18 @@
     null,
     null,
     1568
+   ],
+   [
+    37.15,
+    1205,
+    null,
+    null
+   ],
+   [
+    37.17,
+    null,
+    null,
+    1568
    ]
   ],
   "turnsout:honda": [
@@ -18835,6 +18985,18 @@
     null,
     197,
     1771
+   ],
+   [
+    21.64,
+    1297,
+    null,
+    null
+   ],
+   [
+    21.65,
+    null,
+    197,
+    1772
    ]
   ],
   "turnsout:knox": [
@@ -19605,6 +19767,18 @@
     null,
     190,
     1769
+   ],
+   [
+    18.89,
+    1217,
+    null,
+    null
+   ],
+   [
+    18.9,
+    null,
+    190,
+    1771
    ]
   ],
   "turnsout:eastland": [
@@ -20255,6 +20429,18 @@
     null,
     204,
     1538
+   ],
+   [
+    16.14,
+    0,
+    null,
+    null
+   ],
+   [
+    16.15,
+    null,
+    204,
+    1538
    ]
   ],
   "turnsout:knickerbocker": [
@@ -20779,6 +20965,18 @@
     null,
     169,
     323
+   ],
+   [
+    13.14,
+    1205,
+    null,
+    null
+   ],
+   [
+    13.15,
+    null,
+    169,
+    458
    ]
   ],
   "turnsout:crib-fire": [
@@ -20793,6 +20991,18 @@
     null,
     0,
     0
+   ],
+   [
+    0.64,
+    215,
+    null,
+    null
+   ],
+   [
+    0.65,
+    null,
+    65,
+    89
    ]
   ],
   "obh:old-bergen": [
@@ -21194,6 +21404,12 @@
    ],
    [
     67.26,
+    1338,
+    159,
+    1539
+   ],
+   [
+    67.67,
     1338,
     159,
     1539
@@ -21601,6 +21817,12 @@
     1268,
     474,
     1598
+   ],
+   [
+    69.17,
+    1268,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -21996,6 +22218,12 @@
    ],
    [
     62.76,
+    1238,
+    29,
+    1420
+   ],
+   [
+    63.17,
     1238,
     29,
     1420
@@ -22403,6 +22631,12 @@
     35,
     674,
     1972
+   ],
+   [
+    64.66,
+    35,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -22798,6 +23032,12 @@
    ],
    [
     41.01,
+    416,
+    0,
+    null
+   ],
+   [
+    41.42,
     416,
     0,
     null
@@ -23205,6 +23445,12 @@
     1228,
     1192,
     2266
+   ],
+   [
+    66.16,
+    1228,
+    1192,
+    2266
    ]
   ],
   "obh:old-owl": [
@@ -23600,6 +23846,12 @@
    ],
    [
     58.26,
+    1474,
+    9,
+    1613
+   ],
+   [
+    58.67,
     1474,
     9,
     1613
@@ -24007,6 +24259,12 @@
     1279,
     13,
     2272
+   ],
+   [
+    47.67,
+    1283,
+    13,
+    2272
    ]
   ],
   "obh:old-snow": [
@@ -24405,6 +24663,12 @@
     1419,
     2,
     4077
+   ],
+   [
+    60.17,
+    1419,
+    2,
+    4078
    ]
   ],
   "obh:old-tree": [
@@ -24809,6 +25073,12 @@
     1417,
     31700,
     1663
+   ],
+   [
+    70.67,
+    1419,
+    31700,
+    1663
    ]
   ],
   "obh:plow": [
@@ -25206,6 +25476,12 @@
     38.01,
     1339,
     223,
+    null
+   ],
+   [
+    38.42,
+    1339,
+    224,
     null
    ]
   ],
@@ -25623,6 +25899,12 @@
     1600,
     24000,
     308
+   ],
+   [
+    23.65,
+    1605,
+    24000,
+    311
    ]
   ],
   "obh:news-worldcup": [
@@ -26039,6 +26321,12 @@
     338,
     151,
     6
+   ],
+   [
+    23.4,
+    338,
+    151,
+    6
    ]
   ],
   "obh:news-memory": [
@@ -26347,6 +26635,12 @@
     455,
     147,
     175
+   ],
+   [
+    17.4,
+    455,
+    150,
+    179
    ]
   ],
   "kids:bedtime": [
@@ -26625,6 +26919,12 @@
     2,
     176,
     1554
+   ],
+   [
+    15.9,
+    2,
+    179,
+    1555
    ]
   ],
   "obh:pudding": [
@@ -26879,6 +27179,12 @@
     1124,
     94,
     164
+   ],
+   [
+    14.4,
+    1124,
+    96,
+    164
    ]
   ],
   "kids:dih-helmet": [
@@ -27091,6 +27397,12 @@
     0,
     94,
     1742
+   ],
+   [
+    11.9,
+    0,
+    97,
+    1742
    ]
   ],
   "kids:dih-teeth": [
@@ -27255,6 +27567,20 @@
     0,
     96,
     1184
+   ],
+   [
+    9.15,
+    0,
+    98,
+    1184
+   ]
+  ],
+  "kids:dih-hands": [
+   [
+    0.15,
+    0,
+    0,
+    0
    ]
   ]
  }
