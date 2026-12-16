@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:47:30+00:00",
+ "generatedAt": "2026-12-16T13:15:45+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,30 +17,12 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-16T12:46:17.757Z",
-    "Instagram": "2026-12-16T12:46:26.491Z",
-    "YouTube Studio": "2026-12-16T12:01:25.858Z"
+    "TikTok": "2026-12-16T13:06:51.093Z",
+    "Instagram": "2026-12-16T13:06:59.522Z",
+    "YouTube Studio": "2026-12-16T13:06:59.719Z"
    },
    "upcoming": [
     {
-     "when": "2026-12-16T08:00:00-05:00",
-     "platform": "YouTube",
-     "title": "They Jumped From the Fire Onto the Ice 🔥",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T08:00:00-05:00",
-     "platform": "TikTok",
-     "title": "They Jumped From the Fire Onto the Ice 🔥",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-16T08:00:00-05:00",
-     "platform": "Instagram",
-     "title": "They Jumped From the Fire Onto the Ice 🔥",
-     "status": "Planned"
-    },
-    {
      "when": "2026-12-16T12:00:00-05:00",
      "platform": "YouTube",
      "title": "She Sank 48 Minutes After He Jumped 🚢",
@@ -95,7 +77,7 @@
      "status": "Planned"
     },
     {
-     "when": "2026-12-16T21:30:00-05:00",
+     "when": "2026-12-16T22:00:00-05:00",
      "platform": "TikTok",
      "title": "If You Fall Through Ice: 1, 10, 1 🧊",
      "status": "Planned"
@@ -121,20 +103,20 @@
     {
      "when": "2026-12-17T12:00:00-05:00",
      "platform": "YouTube",
-     "title": "To be made",
-     "status": "To be made"
+     "title": "Two Minutes After the Bridge Fell 🌉",
+     "status": "Planned"
     },
     {
      "when": "2026-12-17T12:00:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made"
+     "title": "Two Minutes After the Bridge Fell 🌉",
+     "status": "Planned"
     },
     {
      "when": "2026-12-17T12:00:00-05:00",
      "platform": "Instagram",
-     "title": "To be made",
-     "status": "To be made"
+     "title": "Two Minutes After the Bridge Fell 🌉",
+     "status": "Planned"
     },
     {
      "when": "2026-12-17T16:00:00-05:00",
@@ -157,40 +139,58 @@
     {
      "when": "2026-12-17T19:30:00-05:00",
      "platform": "YouTube",
-     "title": "To be made",
-     "status": "To be made"
+     "title": "They Met at Three. It Fell at Six. 🏬",
+     "status": "Planned"
     },
     {
      "when": "2026-12-17T19:30:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made"
+     "title": "They Met at Three. It Fell at Six. 🏬",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T19:30:00-05:00",
+     "platform": "Instagram",
+     "title": "They Met at Three. It Fell at Six. 🏬",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T22:00:00-05:00",
+     "platform": "TikTok",
+     "title": "They Tried 3 Times to Burn This Tree 🎄",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-18T22:00:00-05:00",
+     "platform": "TikTok",
+     "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
+     "status": "Planned"
     }
    ],
    "schedule": [
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T08:00:00-05:00",
+     "when": "2026-12-16T08:01:00-05:00",
      "platform": "YouTube",
      "title": "They Jumped From the Fire Onto the Ice 🔥",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://youtube.com/shorts/lFiQiwbBCYI"
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T08:00:00-05:00",
+     "when": "2026-12-16T08:05:00-05:00",
      "platform": "TikTok",
      "title": "They Jumped From the Fire Onto the Ice 🔥",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.tiktok.com/@turnsoutminute"
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T08:00:00-05:00",
+     "when": "2026-12-16T08:06:00-05:00",
      "platform": "Instagram",
      "title": "They Jumped From the Fire Onto the Ice 🔥",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/"
     },
     {
      "day": "2026-12-16",
@@ -266,7 +266,7 @@
     },
     {
      "day": "2026-12-16",
-     "when": "2026-12-16T21:30:00-05:00",
+     "when": "2026-12-16T22:00:00-05:00",
      "platform": "TikTok",
      "title": "If You Fall Through Ice: 1, 10, 1 🧊",
      "status": "Planned",
@@ -300,24 +300,24 @@
      "day": "2026-12-17",
      "when": "2026-12-17T12:00:00-05:00",
      "platform": "YouTube",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "Two Minutes After the Bridge Fell 🌉",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-17",
      "when": "2026-12-17T12:00:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "Two Minutes After the Bridge Fell 🌉",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-17",
      "when": "2026-12-17T12:00:00-05:00",
      "platform": "Instagram",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "Two Minutes After the Bridge Fell 🌉",
+     "status": "Planned",
      "url": null
     },
     {
@@ -348,29 +348,29 @@
      "day": "2026-12-17",
      "when": "2026-12-17T19:30:00-05:00",
      "platform": "YouTube",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "They Met at Three. It Fell at Six. 🏬",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-17",
      "when": "2026-12-17T19:30:00-05:00",
      "platform": "TikTok",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "They Met at Three. It Fell at Six. 🏬",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-17",
      "when": "2026-12-17T19:30:00-05:00",
      "platform": "Instagram",
-     "title": "To be made",
-     "status": "To be made",
+     "title": "They Met at Three. It Fell at Six. 🏬",
+     "status": "Planned",
      "url": null
     },
     {
      "day": "2026-12-17",
-     "when": "2026-12-17T21:30:00-05:00",
+     "when": "2026-12-17T22:00:00-05:00",
      "platform": "TikTok",
      "title": "They Tried 3 Times to Burn This Tree 🎄",
      "status": "Planned",
@@ -378,7 +378,7 @@
     },
     {
      "day": "2026-12-18",
-     "when": "2026-12-18T21:30:00-05:00",
+     "when": "2026-12-18T22:00:00-05:00",
      "platform": "TikTok",
      "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
      "status": "Planned",
@@ -450,9 +450,9 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-16T12:46:52.604Z",
-    "Instagram": "2026-12-16T12:47:01.672Z",
-    "YouTube Studio": "2026-12-16T12:05:11.472Z"
+    "TikTok": "2026-12-16T13:10:55.948Z",
+    "Instagram": "2026-12-16T13:11:04.566Z",
+    "YouTube Studio": "2026-12-16T13:11:04.841Z"
    },
    "upcoming": [
     {
@@ -471,6 +471,24 @@
      "when": "2026-12-16T12:15:00-05:00",
      "platform": "Instagram",
      "title": "Would You Pay $799 for This Blood Test? 🩸",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Why Playoff Teams Can Lose Players Mid-Run 🏈",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Why Playoff Teams Can Lose Players Mid-Run 🏈",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Why Playoff Teams Can Lose Players Mid-Run 🏈",
      "status": "Planned"
     },
     {
@@ -543,6 +561,30 @@
     },
     {
      "day": "2026-12-16",
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Why Playoff Teams Can Lose Players Mid-Run 🏈",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Why Playoff Teams Can Lose Players Mid-Run 🏈",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
+     "when": "2026-12-16T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Why Playoff Teams Can Lose Players Mid-Run 🏈",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-16",
      "when": "2026-12-16T18:15:00-05:00",
      "platform": "YouTube",
      "title": "A Court Benched Him. His School Might Not 🏈",
@@ -583,8 +625,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-16T12:47:21.189Z",
-    "Instagram": "2026-12-16T12:47:29.796Z",
+    "TikTok": "2026-12-16T13:15:36.243Z",
+    "Instagram": "2026-12-16T13:15:44.678Z",
     "YouTube Studio": "2026-12-16T12:10:04.153Z"
    },
    "upcoming": [
@@ -821,6 +863,36 @@
  ],
  "videos": [
   {
+   "channel": "turnsout",
+   "key": "crib-fire",
+   "title": "They Jumped From the Fire Onto the Ice 🔥",
+   "published": "2026-12-16T08:01:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/lFiQiwbBCYI",
+    "views": 76,
+    "likes": 1,
+    "stayed": 62.5,
+    "avgView": 23,
+    "posted": "2026-12-16T08:01:00-05:00"
+   },
+   "TikTok": {
+    "url": "https://www.tiktok.com/@turnsoutminute/video/7719887141269933342",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "posted": "2026-12-16T08:05:00-05:00"
+   },
+   "Instagram": {
+    "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/",
+    "views": 0,
+    "likes": 0,
+    "comments": null,
+    "posted": "2026-12-16T08:06:00-05:00"
+   },
+   "length": "00:51",
+   "total": 76
+  },
+  {
    "channel": "kids",
    "key": "dih-teeth",
    "title": "Why Do I Have to Brush My Teeth? I Brushed Them Yesterday! 🦷",
@@ -835,20 +907,20 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719786968648797454",
-    "views": 89,
+    "views": 96,
     "likes": 0,
     "comments": 0,
     "posted": "2026-12-16T01:36:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/Dg_-c-ahkBA/",
-    "views": 1181,
-    "likes": 6,
+    "views": 1184,
+    "likes": 7,
     "comments": 1,
     "posted": "2026-12-16T01:38:00-05:00"
    },
    "length": "00:59",
-   "total": 1270
+   "total": 1280
   },
   {
    "channel": "kids",
@@ -865,20 +937,20 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719747210157575438",
-    "views": 89,
-    "likes": 0,
+    "views": 94,
+    "likes": 1,
     "comments": 0,
     "posted": "2026-12-15T23:02:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/Dg_syZrB7iY/",
-    "views": 1740,
+    "views": 1742,
     "likes": 24,
     "comments": 0,
     "posted": "2026-12-15T23:03:00-05:00"
    },
    "length": "00:52",
-   "total": 1829
+   "total": 1836
   },
   {
    "channel": "turnsout",
@@ -902,13 +974,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
-    "views": 297,
-    "likes": 8,
+    "views": 323,
+    "likes": 9,
     "comments": 0,
     "posted": "2026-12-15T19:39:00-05:00"
    },
    "length": "02:07",
-   "total": 1671
+   "total": 1697
   },
   {
    "channel": "obh",
@@ -955,7 +1027,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719705314920090894",
-    "views": 164,
+    "views": 176,
     "likes": 4,
     "comments": 0,
     "posted": "2026-12-15T20:20:00-05:00"
@@ -968,7 +1040,7 @@
     "posted": "2026-12-15T20:17:00-05:00"
    },
    "length": "00:45",
-   "total": 1720
+   "total": 1732
   },
   {
    "channel": "turnsout",
@@ -992,13 +1064,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
-    "views": 1536,
+    "views": 1538,
     "likes": 40,
     "comments": 0,
     "posted": "2026-12-15T16:34:00-05:00"
    },
    "length": "02:04",
-   "total": 1740
+   "total": 1742
   },
   {
    "channel": "obh",
@@ -1007,9 +1079,9 @@
    "published": "2026-12-15T15:16:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/0_NhFN7JaGg",
-    "views": 452,
+    "views": 455,
     "likes": 6,
-    "stayed": 48.9,
+    "stayed": 48.8,
     "avgView": 74,
     "posted": "2026-12-15T15:16:00-05:00"
    },
@@ -1022,13 +1094,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-3kpDSkev/",
-    "views": 171,
+    "views": 175,
     "likes": 2,
     "comments": 0,
     "posted": "2026-12-15T15:18:00-05:00"
    },
    "length": "00:57",
-   "total": 770
+   "total": 777
   },
   {
    "channel": "turnsout",
@@ -1052,13 +1124,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
-    "views": 1768,
+    "views": 1769,
     "likes": 75,
     "comments": 0,
     "posted": "2026-12-15T13:49:00-05:00"
    },
    "length": "02:24",
-   "total": 3173
+   "total": 3174
   },
   {
    "channel": "turnsout",
@@ -1097,15 +1169,15 @@
    "published": "2026-12-15T09:16:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/ZcF-T-JHDAY",
-    "views": 334,
+    "views": 338,
     "likes": 5,
-    "stayed": 47.7,
+    "stayed": 48.3,
     "avgView": 33,
     "posted": "2026-12-15T09:16:00-05:00"
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719534511247215886",
-    "views": 149,
+    "views": 151,
     "likes": 3,
     "comments": 0,
     "posted": "2026-12-15T09:17:00-05:00"
@@ -1118,7 +1190,7 @@
     "posted": "2026-12-15T09:19:00-05:00"
    },
    "length": "00:56",
-   "total": 489
+   "total": 495
   },
   {
    "channel": "obh",
@@ -1189,14 +1261,14 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719299765229456654",
-    "views": 221,
+    "views": 223,
     "likes": 9,
     "comments": 0,
     "posted": "2026-12-14T18:25:00-05:00"
    },
    "Instagram": null,
    "length": "01:15",
-   "total": 1560
+   "total": 1562
   },
   {
    "channel": "turnsout",
@@ -1265,9 +1337,9 @@
    "published": "2026-12-14T15:15:00-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/Ucp5NvOK-QY",
-    "views": 413,
+    "views": 416,
     "likes": 2,
-    "stayed": 54.9,
+    "stayed": 55,
     "avgView": 21,
     "posted": "2026-12-14T15:16:32-05:00"
    },
@@ -1286,7 +1358,7 @@
     "posted": "2026-12-14T15:15:59-05:00"
    },
    "length": null,
-   "total": 413
+   "total": 416
   },
   {
    "channel": "turnsout",
@@ -1302,10 +1374,10 @@
     "posted": "2026-12-14T14:00:00-05:00"
    },
    "TikTok": {
-    "url": "https://www.tiktok.com/@turnsoutminute/video/7719214644174343455",
-    "views": 195,
-    "likes": 10,
-    "comments": 0,
+    "url": "https://www.tiktok.com/@turnsoutminute",
+    "views": null,
+    "likes": null,
+    "comments": null,
     "posted": "2026-12-14T14:00:00-05:00"
    },
    "Instagram": {
@@ -1315,8 +1387,8 @@
     "comments": 0,
     "posted": "2026-12-14T16:39:00-05:00"
    },
-   "length": "02:05",
-   "total": 426
+   "length": null,
+   "total": 231
   },
   {
    "channel": "turnsout",
@@ -1325,7 +1397,7 @@
    "published": "2026-12-14T12:00:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/OCiB8cJmLyw",
-    "views": 1223,
+    "views": 1225,
     "likes": 15,
     "stayed": 56.1,
     "avgView": 25,
@@ -1340,7 +1412,7 @@
     "posted": "2026-12-14T12:33:00-05:00"
    },
    "length": null,
-   "total": 1534
+   "total": 1536
   },
   {
    "channel": "turnsout",
@@ -1555,7 +1627,7 @@
     "url": "https://www.youtube.com/shorts/HA3n32I-5eo",
     "views": 1228,
     "likes": 31,
-    "stayed": 55.4,
+    "stayed": 55.5,
     "avgView": 36,
     "posted": "2026-12-13T14:30:30-05:00"
    },
@@ -7944,6 +8016,60 @@
      "Instagram": 64
     }
    }
+  },
+  {
+   "t": "2026-12-16T13:15+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 8854,
+     "TikTok": 1165,
+     "Instagram": 13927
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 123,
+     "TikTok": 62,
+     "Instagram": 350
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 17328,
+     "TikTok": 59085,
+     "Instagram": 20635
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 370,
+     "TikTok": 96,
+     "Instagram": 374
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 366,
+     "Instagram": 4480
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 5,
+     "Instagram": 65
+    }
+   }
   }
  ],
  "daily": [
@@ -8156,13 +8282,13 @@
      }
     }
    },
-   "lastT": "2026-12-16T12:47+00:00",
+   "lastT": "2026-12-16T13:15+00:00",
    "last": {
     "turnsout": {
      "views": {
-      "YouTube": 8776,
-      "TikTok": 1360,
-      "Instagram": 13898
+      "YouTube": 8854,
+      "TikTok": 1165,
+      "Instagram": 13927
      },
      "followers": {
       "YouTube": 8,
@@ -8170,16 +8296,16 @@
       "Instagram": 3
      },
      "likes": {
-      "YouTube": 122,
-      "TikTok": 72,
-      "Instagram": 349
+      "YouTube": 123,
+      "TikTok": 62,
+      "Instagram": 350
      }
     },
     "obh": {
      "views": {
-      "YouTube": 17318,
-      "TikTok": 59081,
-      "Instagram": 20631
+      "YouTube": 17328,
+      "TikTok": 59085,
+      "Instagram": 20635
      },
      "followers": {
       "YouTube": 14,
@@ -8195,8 +8321,8 @@
     "kids": {
      "views": {
       "YouTube": 2,
-      "TikTok": 342,
-      "Instagram": 4475
+      "TikTok": 366,
+      "Instagram": 4480
      },
      "followers": {
       "YouTube": 0,
@@ -8205,8 +8331,8 @@
      },
      "likes": {
       "YouTube": 1,
-      "TikTok": 4,
-      "Instagram": 64
+      "TikTok": 5,
+      "Instagram": 65
      }
     }
    }
@@ -9701,6 +9827,18 @@
     null,
     null,
     1802
+   ],
+   [
+    48.09,
+    1255,
+    null,
+    null
+   ],
+   [
+    48.18,
+    null,
+    null,
+    1802
    ]
   ],
   "turnsout:ice": [
@@ -11179,6 +11317,18 @@
     null,
     null,
     1984
+   ],
+   [
+    45.31,
+    1363,
+    null,
+    null
+   ],
+   [
+    45.4,
+    null,
+    null,
+    1984
    ]
   ],
   "turnsout:tree": [
@@ -12501,6 +12651,18 @@
     null,
     null,
     311
+   ],
+   [
+    44.17,
+    1225,
+    null,
+    null
+   ],
+   [
+    44.26,
+    null,
+    null,
+    311
    ]
   ],
   "turnsout:molasses": [
@@ -13816,6 +13978,18 @@
     41.79,
     null,
     195,
+    229
+   ],
+   [
+    42.17,
+    2,
+    null,
+    null
+   ],
+   [
+    42.26,
+    null,
+    null,
     229
    ]
   ],
@@ -15133,6 +15307,18 @@
     null,
     198,
     1065
+   ],
+   [
+    40.17,
+    4,
+    null,
+    null
+   ],
+   [
+    40.26,
+    null,
+    198,
+    1065
    ]
   ],
   "turnsout:champagne": [
@@ -16419,6 +16605,18 @@
     null,
     207,
     1567
+   ],
+   [
+    38.17,
+    3,
+    null,
+    null
+   ],
+   [
+    38.26,
+    null,
+    207,
+    1567
    ]
   ],
   "turnsout:pipes": [
@@ -17669,6 +17867,18 @@
     null,
     null,
     1568
+   ],
+   [
+    36.67,
+    1205,
+    null,
+    null
+   ],
+   [
+    36.76,
+    null,
+    null,
+    1568
    ]
   ],
   "turnsout:honda": [
@@ -18547,6 +18757,18 @@
     null,
     197,
     1771
+   ],
+   [
+    21.16,
+    1297,
+    null,
+    null
+   ],
+   [
+    21.25,
+    null,
+    197,
+    1771
    ]
   ],
   "turnsout:knox": [
@@ -19305,6 +19527,18 @@
     null,
     190,
     1768
+   ],
+   [
+    18.41,
+    1217,
+    null,
+    null
+   ],
+   [
+    18.5,
+    null,
+    190,
+    1769
    ]
   ],
   "turnsout:eastland": [
@@ -19943,6 +20177,18 @@
     null,
     204,
     1536
+   ],
+   [
+    15.66,
+    0,
+    null,
+    null
+   ],
+   [
+    15.75,
+    null,
+    204,
+    1538
    ]
   ],
   "turnsout:knickerbocker": [
@@ -20455,6 +20701,32 @@
     null,
     169,
     297
+   ],
+   [
+    12.66,
+    1205,
+    null,
+    null
+   ],
+   [
+    12.75,
+    null,
+    169,
+    323
+   ]
+  ],
+  "turnsout:crib-fire": [
+   [
+    0.16,
+    15,
+    null,
+    null
+   ],
+   [
+    0.25,
+    null,
+    0,
+    0
    ]
   ],
   "obh:old-bergen": [
@@ -20850,6 +21122,12 @@
    ],
    [
     66.79,
+    1338,
+    159,
+    1539
+   ],
+   [
+    67.26,
     1338,
     159,
     1539
@@ -21251,6 +21529,12 @@
     1268,
     474,
     1598
+   ],
+   [
+    68.76,
+    1268,
+    474,
+    1598
    ]
   ],
   "obh:old-lantern": [
@@ -21640,6 +21924,12 @@
    ],
    [
     62.29,
+    1238,
+    29,
+    1420
+   ],
+   [
+    62.76,
     1238,
     29,
     1420
@@ -22041,6 +22331,12 @@
     35,
     674,
     1972
+   ],
+   [
+    64.25,
+    35,
+    674,
+    1972
    ]
   ],
   "obh:old-netflix-game-night": [
@@ -22431,6 +22727,12 @@
    [
     40.54,
     413,
+    0,
+    null
+   ],
+   [
+    41.01,
+    416,
     0,
     null
    ]
@@ -22831,6 +23133,12 @@
     1228,
     1192,
     2266
+   ],
+   [
+    65.75,
+    1228,
+    1192,
+    2266
    ]
   ],
   "obh:old-owl": [
@@ -23220,6 +23528,12 @@
    ],
    [
     57.79,
+    1474,
+    9,
+    1613
+   ],
+   [
+    58.26,
     1474,
     9,
     1613
@@ -23621,6 +23935,12 @@
     1279,
     13,
     2272
+   ],
+   [
+    47.26,
+    1279,
+    13,
+    2272
    ]
   ],
   "obh:old-snow": [
@@ -24010,6 +24330,12 @@
    ],
    [
     59.29,
+    1419,
+    2,
+    4077
+   ],
+   [
+    59.76,
     1419,
     2,
     4077
@@ -24411,6 +24737,12 @@
     1417,
     31700,
     1663
+   ],
+   [
+    70.26,
+    1417,
+    31700,
+    1663
    ]
   ],
   "obh:plow": [
@@ -24802,6 +25134,12 @@
     37.54,
     1339,
     221,
+    null
+   ],
+   [
+    38.01,
+    1339,
+    223,
     null
    ]
   ],
@@ -25210,6 +25548,12 @@
    ],
    [
     22.78,
+    1600,
+    24000,
+    308
+   ],
+   [
+    23.25,
     1600,
     24000,
     308
@@ -25623,6 +25967,12 @@
     334,
     149,
     6
+   ],
+   [
+    23.0,
+    338,
+    151,
+    6
    ]
   ],
   "obh:news-memory": [
@@ -25925,6 +26275,12 @@
     452,
     147,
     171
+   ],
+   [
+    17.0,
+    455,
+    147,
+    175
    ]
   ],
   "kids:bedtime": [
@@ -26197,6 +26553,12 @@
     2,
     164,
     1554
+   ],
+   [
+    15.5,
+    2,
+    176,
+    1554
    ]
   ],
   "obh:pudding": [
@@ -26445,6 +26807,12 @@
     1124,
     94,
     164
+   ],
+   [
+    14.0,
+    1124,
+    94,
+    164
    ]
   ],
   "kids:dih-helmet": [
@@ -26651,6 +27019,12 @@
     0,
     89,
     1740
+   ],
+   [
+    11.5,
+    0,
+    94,
+    1742
    ]
   ],
   "kids:dih-teeth": [
@@ -26809,6 +27183,12 @@
     0,
     89,
     1181
+   ],
+   [
+    8.75,
+    0,
+    96,
+    1184
    ]
   ]
  }

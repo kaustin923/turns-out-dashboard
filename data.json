@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:46:34+00:00",
+ "generatedAt": "2026-12-16T13:10:38+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 3
  },
  "checked": {
-  "TikTok": "2026-12-16T12:46:17.757Z",
-  "Instagram": "2026-12-16T12:46:26.491Z",
-  "YouTube Studio": "2026-12-16T12:01:25.858Z"
+  "TikTok": "2026-12-16T13:06:51.093Z",
+  "Instagram": "2026-12-16T13:06:59.522Z",
+  "YouTube Studio": "2026-12-16T13:06:59.719Z"
  },
  "posts": [
   {
@@ -169,11 +169,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-14T14:00:00-05:00",
-   "key": "molasses",
-   "views": 195,
-   "likes": 10,
-   "comments": 0,
-   "length": "02:05"
+   "key": "molasses"
   },
   {
    "id": "2026-12-14-1400-instagram",
@@ -362,7 +358,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
    "when": "2026-12-15T13:49:00-05:00",
    "key": "knox",
-   "views": 1768
+   "views": 1769
   },
   {
    "id": "2026-12-15-1600-youtube",
@@ -407,7 +403,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
    "when": "2026-12-15T16:34:00-05:00",
    "key": "eastland",
-   "views": 1536
+   "views": 1538
   },
   {
    "id": "2026-12-15-1930-youtube",
@@ -452,7 +448,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
    "when": "2026-12-15T19:39:00-05:00",
    "key": "knickerbocker",
-   "views": 297
+   "views": 323
   },
   {
    "id": "2026-12-16-0800-youtube",
@@ -461,10 +457,14 @@
    "platform": "YouTube",
    "video": "Chicago crib fire",
    "title": "They Jumped From the Fire Onto the Ice 🔥",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T08:00:00-05:00",
-   "key": "crib-fire"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/lFiQiwbBCYI",
+   "when": "2026-12-16T08:01:00-05:00",
+   "key": "crib-fire",
+   "ytId": "lFiQiwbBCYI",
+   "stayed": 62.5,
+   "avgView": 23,
+   "studioViews": 8
   },
   {
    "id": "2026-12-16-0800-tiktok",
@@ -473,10 +473,14 @@
    "platform": "TikTok",
    "video": "Chicago crib fire",
    "title": "They Jumped From the Fire Onto the Ice 🔥",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T08:00:00-05:00",
-   "key": "crib-fire"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-16T08:05:00-05:00",
+   "key": "crib-fire",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:51"
   },
   {
    "id": "2026-12-16-0800-instagram",
@@ -485,10 +489,11 @@
    "platform": "Instagram",
    "video": "Chicago crib fire",
    "title": "They Jumped From the Fire Onto the Ice 🔥",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T08:00:00-05:00",
-   "key": "crib-fire"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhAq7P0g2GZ/",
+   "when": "2026-12-16T08:06:00-05:00",
+   "key": "crib-fire",
+   "views": 0
   },
   {
    "id": "2026-12-16-1200-youtube",
@@ -636,36 +641,36 @@
    "day": "2026-12-17",
    "slot": "12:00",
    "platform": "YouTube",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Sunshine Skyway 1980",
+   "title": "Two Minutes After the Bridge Fell 🌉",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-17T12:00:00-05:00",
-   "key": "new"
+   "key": "skyway"
   },
   {
    "id": "2026-12-17-1200-tiktok",
    "day": "2026-12-17",
    "slot": "12:00",
    "platform": "TikTok",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Sunshine Skyway 1980",
+   "title": "Two Minutes After the Bridge Fell 🌉",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-17T12:00:00-05:00",
-   "key": "new"
+   "key": "skyway"
   },
   {
    "id": "2026-12-17-1200-instagram",
    "day": "2026-12-17",
    "slot": "12:00",
    "platform": "Instagram",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Sunshine Skyway 1980",
+   "title": "Two Minutes After the Bridge Fell 🌉",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-17T12:00:00-05:00",
-   "key": "new"
+   "key": "skyway"
   },
   {
    "id": "2026-12-17-1600-youtube",
@@ -708,36 +713,36 @@
    "day": "2026-12-17",
    "slot": "19:30",
    "platform": "YouTube",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Sampoong store 1995",
+   "title": "They Met at Three. It Fell at Six. 🏬",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-17T19:30:00-05:00",
-   "key": "new"
+   "key": "sampoong"
   },
   {
    "id": "2026-12-17-1930-tiktok",
    "day": "2026-12-17",
    "slot": "19:30",
    "platform": "TikTok",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Sampoong store 1995",
+   "title": "They Met at Three. It Fell at Six. 🏬",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-17T19:30:00-05:00",
-   "key": "new"
+   "key": "sampoong"
   },
   {
    "id": "2026-12-17-1930-instagram",
    "day": "2026-12-17",
    "slot": "19:30",
    "platform": "Instagram",
-   "video": "To be made",
-   "title": "",
-   "status": "To be made",
+   "video": "Sampoong store 1995",
+   "title": "They Met at Three. It Fell at Six. 🏬",
+   "status": "Planned",
    "url": "",
    "when": "2026-12-17T19:30:00-05:00",
-   "key": "new"
+   "key": "sampoong"
   },
   {
    "id": "2026-12-24-1200-youtube",
@@ -814,37 +819,37 @@
   {
    "id": "2026-12-15-1400-tiktok",
    "day": "2026-12-16",
-   "slot": "21:30",
+   "slot": "22:00",
    "platform": "TikTok",
    "video": "Fall through ice",
    "title": "If You Fall Through Ice: 1, 10, 1 🧊",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-16T21:30:00-05:00",
+   "when": "2026-12-16T22:00:00-05:00",
    "key": "ice"
   },
   {
    "id": "2026-12-15-repost-tree-tiktok",
    "day": "2026-12-17",
-   "slot": "21:30",
+   "slot": "22:00",
    "platform": "TikTok",
    "video": "Dry tree vs watered tree",
    "title": "They Tried 3 Times to Burn This Tree 🎄",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-17T21:30:00-05:00",
+   "when": "2026-12-17T22:00:00-05:00",
    "key": "tree"
   },
   {
    "id": "2026-12-15-repost-pipes-tiktok",
    "day": "2026-12-18",
-   "slot": "21:30",
+   "slot": "22:00",
    "platform": "TikTok",
    "video": "Frozen pipes",
    "title": "Turns Out the Ice Isn't What Bursts the Pipe 🧊",
    "status": "Planned",
    "url": "",
-   "when": "2026-12-18T21:30:00-05:00",
+   "when": "2026-12-18T22:00:00-05:00",
    "key": "pipes"
   },
   {
