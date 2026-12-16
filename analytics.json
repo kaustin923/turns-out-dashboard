@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:10:43+00:00",
+ "generatedAt": "2026-12-16T03:17:33+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-16T03:01:18.436Z",
-    "Instagram": "2026-12-16T03:01:27.068Z",
+    "TikTok": "2026-12-16T03:16:18.334Z",
+    "Instagram": "2026-12-16T03:16:26.896Z",
     "YouTube Studio": "2026-12-16T03:01:27.256Z"
    },
    "upcoming": [
@@ -538,8 +538,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-16T03:05:11.162Z",
-    "Instagram": "2026-12-16T03:05:19.681Z",
+    "TikTok": "2026-12-16T03:16:56.394Z",
+    "Instagram": "2026-12-16T03:17:04.927Z",
     "YouTube Studio": "2026-12-16T03:05:19.932Z"
    },
    "upcoming": [
@@ -701,8 +701,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-16T03:09:54.742Z",
-    "Instagram": "2026-12-16T03:10:03.109Z",
+    "TikTok": "2026-12-16T03:17:24.224Z",
+    "Instagram": "2026-12-16T03:17:32.623Z",
     "YouTube Studio": "2026-12-16T03:10:03.278Z"
    },
    "upcoming": [
@@ -806,6 +806,24 @@
      "when": "2026-12-16T19:45:00-05:00",
      "platform": "Instagram",
      "title": "I'm Stuffed! So Where Does the Pie Go? 🥧",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T16:45:00-05:00",
+     "platform": "YouTube",
+     "title": "My Book Makes Me Carsick. Why? 🚗",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T16:45:00-05:00",
+     "platform": "TikTok",
+     "title": "My Book Makes Me Carsick. Why? 🚗",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-17T16:45:00-05:00",
+     "platform": "Instagram",
+     "title": "My Book Makes Me Carsick. Why? 🚗",
      "status": "Planned"
     }
    ],
@@ -977,6 +995,30 @@
      "title": "I'm Stuffed! So Where Does the Pie Go? 🥧",
      "status": "Planned",
      "url": null
+    },
+    {
+     "day": "2026-12-17",
+     "when": "2026-12-17T16:45:00-05:00",
+     "platform": "YouTube",
+     "title": "My Book Makes Me Carsick. Why? 🚗",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-17",
+     "when": "2026-12-17T16:45:00-05:00",
+     "platform": "TikTok",
+     "title": "My Book Makes Me Carsick. Why? 🚗",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-17",
+     "when": "2026-12-17T16:45:00-05:00",
+     "platform": "Instagram",
+     "title": "My Book Makes Me Carsick. Why? 🚗",
+     "status": "Planned",
+     "url": null
     }
    ]
   }
@@ -1008,14 +1050,14 @@
    "YouTube": {
     "url": "https://youtube.com/shorts/hox8wdjwKP8",
     "views": 539,
-    "likes": 14,
+    "likes": 16,
     "stayed": 61.4,
     "avgView": 52,
     "posted": "2026-12-15T19:31:00-05:00"
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute/video/7719694396140064031",
-    "views": 131,
+    "views": 144,
     "likes": 12,
     "comments": 0,
     "posted": "2026-12-15T19:37:00-05:00"
@@ -1028,7 +1070,7 @@
     "posted": "2026-12-15T19:39:00-05:00"
    },
    "length": "02:07",
-   "total": 851
+   "total": 864
   },
   {
    "channel": "obh",
@@ -1075,20 +1117,20 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@do.i.have.to35/video/7719705314920090894",
-    "views": 53,
+    "views": 61,
     "likes": 2,
     "comments": 0,
     "posted": "2026-12-15T20:20:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/Dg_Z21PBOuK/",
-    "views": 321,
+    "views": 352,
     "likes": 10,
     "comments": 0,
     "posted": "2026-12-15T20:17:00-05:00"
    },
    "length": "00:45",
-   "total": 376
+   "total": 415
   },
   {
    "channel": "turnsout",
@@ -1112,13 +1154,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
-    "views": 1529,
+    "views": 1530,
     "likes": 40,
     "comments": 0,
     "posted": "2026-12-15T16:34:00-05:00"
    },
    "length": "02:04",
-   "total": 1733
+   "total": 1734
   },
   {
    "channel": "obh",
@@ -1225,7 +1267,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719534511247215886",
-    "views": 137,
+    "views": 139,
     "likes": 3,
     "comments": 0,
     "posted": "2026-12-15T09:17:00-05:00"
@@ -1238,7 +1280,7 @@
     "posted": "2026-12-15T09:19:00-05:00"
    },
    "length": "00:56",
-   "total": 432
+   "total": 434
   },
   {
    "channel": "obh",
@@ -1247,7 +1289,7 @@
    "published": "2026-12-15T09:01:00-05:00",
    "YouTube": {
     "url": "https://youtube.com/shorts/7re8ariksUA",
-    "views": 1508,
+    "views": 1512,
     "likes": 48,
     "stayed": 56,
     "avgView": 46,
@@ -1262,13 +1304,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 209,
+    "views": 210,
     "likes": 4,
     "comments": 0,
     "posted": "2026-12-15T09:09:00-05:00"
    },
    "length": "01:08",
-   "total": 24717
+   "total": 24722
   },
   {
    "channel": "turnsout",
@@ -1493,7 +1535,7 @@
    "published": "2026-12-14T09:00:14-05:00",
    "YouTube": {
     "url": "https://www.youtube.com/shorts/YiRkohyxjvc",
-    "views": 1266,
+    "views": 1272,
     "likes": 14,
     "stayed": 59.7,
     "avgView": 48,
@@ -1514,7 +1556,7 @@
     "posted": "2026-12-14T09:08:13-05:00"
    },
    "length": "00:50",
-   "total": 3549
+   "total": 3555
   },
   {
    "channel": "turnsout",
@@ -5958,6 +6000,60 @@
      "Instagram": 10
     }
    }
+  },
+  {
+   "t": "2026-12-16T03:17+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 8049,
+     "TikTok": 1333,
+     "Instagram": 13725
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 112,
+     "TikTok": 66,
+     "Instagram": 337
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 17087,
+     "TikTok": 58024,
+     "Instagram": 20510
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 369,
+     "TikTok": 91,
+     "Instagram": 372
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 61,
+     "Instagram": 352
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 2,
+     "Instagram": 10
+    }
+   }
   }
  ],
  "daily": [
@@ -6059,13 +6155,13 @@
      }
     }
    },
-   "lastT": "2026-12-16T03:10+00:00",
+   "lastT": "2026-12-16T03:17+00:00",
    "last": {
     "turnsout": {
      "views": {
       "YouTube": 8049,
-      "TikTok": 1320,
-      "Instagram": 13724
+      "TikTok": 1333,
+      "Instagram": 13725
      },
      "followers": {
       "YouTube": 8,
@@ -6073,16 +6169,16 @@
       "Instagram": 3
      },
      "likes": {
-      "YouTube": 110,
+      "YouTube": 112,
       "TikTok": 66,
       "Instagram": 337
      }
     },
     "obh": {
      "views": {
-      "YouTube": 17077,
-      "TikTok": 58022,
-      "Instagram": 20509
+      "YouTube": 17087,
+      "TikTok": 58024,
+      "Instagram": 20510
      },
      "followers": {
       "YouTube": 14,
@@ -6098,8 +6194,8 @@
     "kids": {
      "views": {
       "YouTube": 2,
-      "TikTok": 53,
-      "Instagram": 321
+      "TikTok": 61,
+      "Instagram": 352
      },
      "followers": {
       "YouTube": 0,
@@ -7142,6 +7238,18 @@
     null,
     null,
     1802
+   ],
+   [
+    38.19,
+    1255,
+    null,
+    null
+   ],
+   [
+    38.21,
+    null,
+    null,
+    1802
    ]
   ],
   "turnsout:ice": [
@@ -8152,6 +8260,18 @@
     null,
     null,
     1983
+   ],
+   [
+    35.41,
+    1357,
+    null,
+    null
+   ],
+   [
+    35.43,
+    null,
+    null,
+    1983
    ]
   ],
   "turnsout:tree": [
@@ -9078,6 +9198,12 @@
     null,
     null,
     311
+   ],
+   [
+    34.27,
+    1223,
+    null,
+    null
    ]
   ],
   "turnsout:molasses": [
@@ -9998,6 +10124,12 @@
     null,
     195,
     228
+   ],
+   [
+    32.27,
+    2,
+    null,
+    null
    ]
   ],
   "turnsout:bulb": [
@@ -10918,6 +11050,12 @@
     null,
     196,
     1064
+   ],
+   [
+    30.27,
+    4,
+    null,
+    null
    ]
   ],
   "turnsout:champagne": [
@@ -11808,6 +11946,12 @@
     null,
     207,
     1565
+   ],
+   [
+    28.27,
+    3,
+    null,
+    null
    ]
   ],
   "turnsout:pipes": [
@@ -12662,6 +12806,12 @@
     null,
     null,
     1567
+   ],
+   [
+    26.77,
+    1205,
+    null,
+    null
    ]
   ],
   "turnsout:honda": [
@@ -13138,6 +13288,12 @@
     null,
     197,
     1751
+   ],
+   [
+    11.26,
+    1261,
+    null,
+    null
    ]
   ],
   "turnsout:knox": [
@@ -13494,6 +13650,12 @@
     null,
     190,
     1743
+   ],
+   [
+    8.51,
+    1168,
+    null,
+    null
    ]
   ],
   "turnsout:eastland": [
@@ -13730,6 +13892,12 @@
     null,
     204,
     1529
+   ],
+   [
+    5.76,
+    0,
+    null,
+    null
    ]
   ],
   "turnsout:knickerbocker": [
@@ -13840,6 +14008,12 @@
     null,
     131,
     181
+   ],
+   [
+    2.76,
+    452,
+    null,
+    null
    ]
   ],
   "obh:old-bergen": [
