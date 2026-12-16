@@ -365,6 +365,7 @@
       ].filter(Boolean), pt },
     };
   }
+  const openKpi = {};   // channel -> the KPI whose breakdown is open in its card
   function renderOverview() {
     const k = kpis(state.ch);
     const meter = (p) => `<div class="meter" aria-hidden="true">${Array.from({ length: p.target }, (_, i) => `<i class="${i < p.posted ? 'on' : i < p.posted + p.planned ? 'plan' : ''}"></i>`).join('')}</div>`;
@@ -374,9 +375,11 @@
     // channel cards: the same four KPIs, compact, each a link
     $('#ov-channels').innerHTML = scopeChs().map((c) => {
       const x = kpis(c), cc = chan(c), links = cc.links || LINKS[c], f = followersNow(c), vt = sinceMidnight('views', [c]);
-      const mini = (id, smallTxt) => `<a class="kpi" href="${esc(x[id].href)}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? ` · ${smallTxt}` : ''}</span></a>`;
+      // each KPI opens its breakdown inside the card (Kyle, 12-16: "if I click on the KPIs it should give me the breakdown by platform... below"); the rows in it link on to Analytics
+      const op = openKpi[c], mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-expanded="${op === id}"><b>${short(x[id].value)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? ` · ${smallTxt}` : ''}</span></button>`;
+      const brk = op && x[op] ? `<div class="kbreak"><div class="kbhead"><b>${x[op].label}</b><a href="${esc(x[op].href)}">Open in Analytics ${CHEV}</a></div><div class="ksubs">${x[op].subs.map((s) => sub(...s)).join('')}</div></div>` : '';
       return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2><p class="angle">${esc(cc.angle || '')}</p></div>
-        <div class="kpis">${mini('views', vt != null ? '+' + short(vt) + ' today' : '')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
+        <div class="kpis">${mini('views', vt != null ? '+' + short(vt) + ' today' : '')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>${brk}
         <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe(links[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${fmt(f[pl])}</b>followers</span></a>`).join('')}</div></section>`;
     }).join('');
     $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
@@ -783,7 +786,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 9;
+  const BUILD = 10;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
@@ -801,6 +804,7 @@
     } else { fb.hidden = false; fb.textContent = 'Could not reach GitHub. Check the connection and press Refresh again.'; if (!state.a) $$('[data-panel]:not([hidden]) .chart, #ov-tiles').forEach((e) => { e.innerHTML = '<p class="empty">No data yet.</p>'; }); }
     btn.disabled = false; lab.textContent = 'Refresh';
   }
+  $('#ov-channels').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button.kpi'); if (!b) return; const c = b.dataset.ch, k = b.dataset.k; openKpi[c] = openKpi[c] === k ? null : k; renderOverview(); const again = $(`#ov-channels button.kpi[data-ch="${c}"][data-k="${k}"]`); if (again) again.focus(); });
   $('#refresh').addEventListener('click', () => refresh(true));
   const p0 = parseHash(); if (p0) take(p0);
   apply(); refresh(false);
