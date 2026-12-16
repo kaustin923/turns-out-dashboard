@@ -127,18 +127,18 @@ main { display: flex; flex-direction: column; gap: 20px; padding-block: 20px 56p
 .kpi b { display: block; font: 600 22px/1.15 var(--display); letter-spacing: -.01em; overflow-wrap: anywhere; }
 .kpi span { font-size: 11.5px; color: var(--muted); font-weight: 600; }
 @media (max-width: 480px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.plinks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-@media (max-width: 1100px) { .plinks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.plinks { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px; }   /* as many accounts across as fit at a readable width: four in a full-width card, one in a narrow one */
+.grid-2 > .chcard:only-child { grid-column: 1 / -1; }   /* one channel picked: its card takes the whole row */
 @media (max-width: 560px) { .plinks { grid-template-columns: 1fr; } }
 .plink { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; background: var(--panel); min-width: 0; }
 .plink:hover { border-color: var(--fg-2); }
 .plink .ico { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; flex: none; color: #fff; }
 .plink .ico svg { width: 17px; height: 17px; fill: currentColor; }
 .plink.yt .ico { background: var(--yt); } .plink.tt .ico { background: var(--tt); } .plink.ig .ico { background: var(--ig); } .plink.fb .ico { background: var(--fb); }
-.plink .pl { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
-.plink .pl b { font-size: 14px; }
+.plink .pl { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; line-height: 1.25; }
+.plink .pl b { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .plink .pl small { color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.plink .fol { margin-left: auto; text-align: right; font-size: 12px; color: var(--muted); line-height: 1.2; white-space: nowrap; }
+.plink .fol { margin-left: auto; flex: none; text-align: right; font-size: 12px; color: var(--muted); line-height: 1.2; white-space: nowrap; }
 .plink .fol b { display: block; color: var(--fg); font-size: 15px; font-variant-numeric: tabular-nums; }
 .soonbox { background: var(--panel-2); border-radius: 12px; padding: 14px; font-size: 14px; color: var(--fg-2); }
 .soonbox ul { margin: 8px 0 0; padding-left: 18px; }
