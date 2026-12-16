@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:10:42+00:00",
+ "generatedAt": "2026-12-16T10:17:29+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -17,8 +17,8 @@
     "Instagram": 3
    },
    "checked": {
-    "TikTok": "2026-12-16T10:01:17.437Z",
-    "Instagram": "2026-12-16T10:01:25.844Z",
+    "TikTok": "2026-12-16T10:16:17.789Z",
+    "Instagram": "2026-12-16T10:16:26.367Z",
     "YouTube Studio": "2026-12-16T10:01:26.085Z"
    },
    "upcoming": [
@@ -450,8 +450,8 @@
     "Instagram": 4
    },
    "checked": {
-    "TikTok": "2026-12-16T10:04:57.844Z",
-    "Instagram": "2026-12-16T10:05:07.918Z",
+    "TikTok": "2026-12-16T10:16:52.726Z",
+    "Instagram": "2026-12-16T10:17:01.396Z",
     "YouTube Studio": "2026-12-16T10:05:08.083Z"
    },
    "upcoming": [
@@ -541,8 +541,8 @@
     "Instagram": 0
    },
    "checked": {
-    "TikTok": "2026-12-16T10:09:38.194Z",
-    "Instagram": "2026-12-16T10:09:46.541Z",
+    "TikTok": "2026-12-16T10:17:20.304Z",
+    "Instagram": "2026-12-16T10:17:28.787Z",
     "YouTube Studio": "2026-12-16T10:09:46.682Z"
    },
    "upcoming": [
@@ -860,13 +860,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
-    "views": 239,
-    "likes": 2,
+    "views": 240,
+    "likes": 3,
     "comments": 0,
     "posted": "2026-12-15T19:39:00-05:00"
    },
    "length": "02:07",
-   "total": 1608
+   "total": 1609
   },
   {
    "channel": "obh",
@@ -950,13 +950,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg_AMOfSHyu/",
-    "views": 1534,
+    "views": 1535,
     "likes": 40,
     "comments": 0,
     "posted": "2026-12-15T16:34:00-05:00"
    },
    "length": "02:04",
-   "total": 1738
+   "total": 1739
   },
   {
    "channel": "obh",
@@ -974,7 +974,7 @@
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7719633110056520991",
     "views": 144,
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "posted": "2026-12-15T15:39:00-05:00"
    },
@@ -1040,13 +1040,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
-    "views": 1768,
+    "views": 1769,
     "likes": 80,
     "comments": 0,
     "posted": "2026-12-15T11:21:00-05:00"
    },
    "length": "02:11",
-   "total": 3260
+   "total": 3261
   },
   {
    "channel": "obh",
@@ -1100,13 +1100,13 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/Dg-NPcYS0MO/",
-    "views": 264,
+    "views": 267,
     "likes": 5,
     "comments": 0,
     "posted": "2026-12-15T09:09:00-05:00"
    },
    "length": "01:08",
-   "total": 24835
+   "total": 24838
   },
   {
    "channel": "turnsout",
@@ -7308,6 +7308,60 @@
      "Instagram": 64
     }
    }
+  },
+  {
+   "t": "2026-12-16T10:17+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 8759,
+     "TikTok": 1359,
+     "Instagram": 13832
+    },
+    "followers": {
+     "YouTube": 8,
+     "TikTok": 0,
+     "Instagram": 3
+    },
+    "likes": {
+     "YouTube": 122,
+     "TikTok": 72,
+     "Instagram": 344
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 17257,
+     "TikTok": 58074,
+     "Instagram": 20581
+    },
+    "followers": {
+     "YouTube": 14,
+     "TikTok": 13,
+     "Instagram": 4
+    },
+    "likes": {
+     "YouTube": 370,
+     "TikTok": 94,
+     "Instagram": 373
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 2,
+     "TikTok": 235,
+     "Instagram": 4464
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 0,
+     "Instagram": 0
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 4,
+     "Instagram": 64
+    }
+   }
   }
  ],
  "daily": [
@@ -7520,13 +7574,13 @@
      }
     }
    },
-   "lastT": "2026-12-16T10:10+00:00",
+   "lastT": "2026-12-16T10:17+00:00",
    "last": {
     "turnsout": {
      "views": {
       "YouTube": 8759,
       "TikTok": 1359,
-      "Instagram": 13829
+      "Instagram": 13832
      },
      "followers": {
       "YouTube": 8,
@@ -7536,14 +7590,14 @@
      "likes": {
       "YouTube": 122,
       "TikTok": 72,
-      "Instagram": 343
+      "Instagram": 344
      }
     },
     "obh": {
      "views": {
       "YouTube": 17257,
       "TikTok": 58074,
-      "Instagram": 20578
+      "Instagram": 20581
      },
      "followers": {
       "YouTube": 14,
@@ -7552,7 +7606,7 @@
      },
      "likes": {
       "YouTube": 370,
-      "TikTok": 93,
+      "TikTok": 94,
       "Instagram": 373
      }
     },
@@ -8933,6 +8987,18 @@
     null,
     null,
     1802
+   ],
+   [
+    45.19,
+    1255,
+    null,
+    null
+   ],
+   [
+    45.21,
+    null,
+    null,
+    1802
    ]
   ],
   "turnsout:ice": [
@@ -10279,6 +10345,18 @@
     null,
     null,
     1984
+   ],
+   [
+    42.41,
+    1362,
+    null,
+    null
+   ],
+   [
+    42.42,
+    null,
+    null,
+    1984
    ]
   ],
   "turnsout:tree": [
@@ -11487,6 +11565,12 @@
     null,
     null,
     311
+   ],
+   [
+    41.27,
+    1223,
+    null,
+    null
    ]
   ],
   "turnsout:molasses": [
@@ -12689,6 +12773,12 @@
     null,
     195,
     229
+   ],
+   [
+    39.27,
+    2,
+    null,
+    null
    ]
   ],
   "turnsout:bulb": [
@@ -13891,6 +13981,12 @@
     null,
     198,
     1065
+   ],
+   [
+    37.27,
+    4,
+    null,
+    null
    ]
   ],
   "turnsout:champagne": [
@@ -15063,6 +15159,12 @@
     null,
     207,
     1567
+   ],
+   [
+    35.27,
+    3,
+    null,
+    null
    ]
   ],
   "turnsout:pipes": [
@@ -16199,6 +16301,12 @@
     null,
     null,
     1567
+   ],
+   [
+    33.77,
+    1205,
+    null,
+    null
    ]
   ],
   "turnsout:honda": [
@@ -16963,6 +17071,12 @@
     null,
     197,
     1768
+   ],
+   [
+    18.26,
+    1295,
+    null,
+    null
    ]
   ],
   "turnsout:knox": [
@@ -17607,6 +17721,12 @@
     null,
     190,
     1763
+   ],
+   [
+    15.51,
+    1211,
+    null,
+    null
    ]
   ],
   "turnsout:eastland": [
@@ -18131,6 +18251,12 @@
     null,
     204,
     1534
+   ],
+   [
+    12.76,
+    0,
+    null,
+    null
    ]
   ],
   "turnsout:knickerbocker": [
@@ -18529,6 +18655,12 @@
     null,
     168,
     239
+   ],
+   [
+    9.76,
+    1202,
+    null,
+    null
    ]
   ],
   "obh:old-bergen": [
