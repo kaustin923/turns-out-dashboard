@@ -132,8 +132,8 @@
       const st = s.rows.map(effStatus);
       if (st.every((x) => x === 'To be made' || x === 'Missed')) { if (st.includes('To be made')) open++; } else if (!st.every((x) => x === 'Missed')) planned++;
     }
-    // a day with more slots than the channel's usual target (the kids channel's two on some days) counts them all
-    return { posted, planned, open, target: cs.reduce((s, c) => s + Math.max(target(c), slotsOf(sched(c).filter((r) => r.day === t)).length), 0) };
+    // the target counts new videos only: a slot with no YouTube row is a repost or a late cross-post (a TikTok second chance, last night's video reaching the other platforms), not one of the day's four
+    return { posted, planned, open, target: cs.reduce((s, c) => s + Math.max(target(c), slotsOf(sched(c).filter((r) => r.day === t)).filter((sl) => sl.rows.some((r) => r.platform === 'YouTube')).length), 0) };
   }
 
   // ---------- tooltip ----------
