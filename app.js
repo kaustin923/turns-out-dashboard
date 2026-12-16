@@ -786,7 +786,9 @@
     const [a, d, f1, f2, f3] = await Promise.all([file('main', 'analytics.json'), file('main', 'data.json'), file('live-data', 'youtube.json'), file('live-data', 'youtube-obh.json'), file('live-data', 'youtube-kids.json')]);
     if (a) {
       state.a = prepare(a, [f1, f2, f3]); if (d) state.d = d;
-      $('#freshness').textContent = `Numbers from the Mac ${ago(state.a.generatedAt)} · YouTube feed ${ago(state.a.feedCheckedAt)} · refreshes itself every 5 minutes`;
+      // the Mac reads the YouTube feeds itself on every run; GitHub's own feed read is mentioned only when it is newer (GitHub runs its timer only a few times a day)
+      const feedNewer = state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt);
+      $('#freshness').textContent = `Numbers from the Mac ${ago(state.a.generatedAt)}${feedNewer ? ` · YouTube feed ${ago(state.a.feedCheckedAt)}` : ''} · refreshes itself every 5 minutes`;
       fb.hidden = !manual; fb.textContent = manual ? `Updated ${new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}` : '';
       draw();
     } else { fb.hidden = false; fb.textContent = 'Could not reach GitHub. Check the connection and press Refresh again.'; if (!state.a) $$('[data-panel]:not([hidden]) .chart, #ov-tiles').forEach((e) => { e.innerHTML = '<p class="empty">No data yet.</p>'; }); }
