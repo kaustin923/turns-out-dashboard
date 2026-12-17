@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:31:38+00:00",
+ "generatedAt": "2026-12-17T11:46:46+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-17T11:31:18.199Z",
-  "Instagram": "2026-12-17T11:31:26.826Z",
+  "TikTok": "2026-12-17T11:46:18.106Z",
+  "Instagram": "2026-12-17T11:46:26.998Z",
   "YouTube Studio": "2026-12-17T11:01:27.271Z"
  },
  "posts": [
@@ -1055,6 +1055,114 @@
    "url": "",
    "when": "2026-12-18T19:30:00-05:00",
    "key": "elm"
+  },
+  {
+   "id": "2026-12-19-0800-youtube",
+   "day": "2026-12-19",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Mann Gulch",
+   "title": "He Lit the Grass Himself. Nobody Followed.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T08:00:00-05:00",
+   "key": "mann-gulch"
+  },
+  {
+   "id": "2026-12-19-0800-tiktok",
+   "day": "2026-12-19",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Mann Gulch",
+   "title": "He Lit the Grass Himself. Nobody Followed.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T08:00:00-05:00",
+   "key": "mann-gulch"
+  },
+  {
+   "id": "2026-12-19-0800-instagram",
+   "day": "2026-12-19",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Mann Gulch",
+   "title": "He Lit the Grass Himself. Nobody Followed.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T08:00:00-05:00",
+   "key": "mann-gulch"
+  },
+  {
+   "id": "2026-12-19-1600-youtube",
+   "day": "2026-12-19",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Wellington avalanche",
+   "title": "They Signed a Petition. The Slide Came That Night 🏔️",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T16:00:00-05:00",
+   "key": "wellington"
+  },
+  {
+   "id": "2026-12-19-1600-tiktok",
+   "day": "2026-12-19",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Wellington avalanche",
+   "title": "They Signed a Petition. The Slide Came That Night 🏔️",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T16:00:00-05:00",
+   "key": "wellington"
+  },
+  {
+   "id": "2026-12-19-1600-instagram",
+   "day": "2026-12-19",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Wellington avalanche",
+   "title": "They Signed a Petition. The Slide Came That Night 🏔️",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T16:00:00-05:00",
+   "key": "wellington"
+  },
+  {
+   "id": "2026-12-19-1200-youtube",
+   "day": "2026-12-19",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "St. Francis Dam",
+   "title": "He Looked at the Leak for Two Hours 🌊",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T12:00:00-05:00",
+   "key": "st-francis"
+  },
+  {
+   "id": "2026-12-19-1200-tiktok",
+   "day": "2026-12-19",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "St. Francis Dam",
+   "title": "He Looked at the Leak for Two Hours 🌊",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T12:00:00-05:00",
+   "key": "st-francis"
+  },
+  {
+   "id": "2026-12-19-1200-instagram",
+   "day": "2026-12-19",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "St. Francis Dam",
+   "title": "He Looked at the Leak for Two Hours 🌊",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T12:00:00-05:00",
+   "key": "st-francis"
   }
  ],
  "retro": [
