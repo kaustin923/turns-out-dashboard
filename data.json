@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:16:38+00:00",
+ "generatedAt": "2026-12-17T00:53:01+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-17T00:16:18.015Z",
-  "Instagram": "2026-12-17T00:16:26.414Z",
+  "TikTok": "2026-12-17T00:52:36.785Z",
+  "Instagram": "2026-12-17T00:52:45.305Z",
   "YouTube Studio": "2026-12-17T00:01:26.623Z"
  },
  "posts": [
@@ -138,8 +138,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg7__YOAsYT/",
    "when": "2026-12-14T12:33:00-05:00",
-   "key": "tree",
-   "views": 312
+   "key": "tree"
   },
   {
    "id": "2026-12-14-1400-youtube",
@@ -180,7 +179,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
    "key": "molasses",
-   "views": 231
+   "views": 232
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -582,10 +581,14 @@
    "platform": "YouTube",
    "video": "Larchmont",
    "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T19:30:00-05:00",
-   "key": "larchmont"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/22H6JCDUJ4s",
+   "when": "2026-12-16T19:31:00-05:00",
+   "key": "larchmont",
+   "ytId": "22H6JCDUJ4s",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-16-1930-tiktok",
@@ -594,7 +597,7 @@
    "platform": "TikTok",
    "video": "Larchmont",
    "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
-   "status": "Planned",
+   "status": "Posting",
    "url": "",
    "when": "2026-12-16T19:30:00-05:00",
    "key": "larchmont"
@@ -606,10 +609,11 @@
    "platform": "Instagram",
    "video": "Larchmont",
    "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T19:30:00-05:00",
-   "key": "larchmont"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhB7cS9AdPh/",
+   "when": "2026-12-16T19:51:00-05:00",
+   "key": "larchmont",
+   "views": 0
   },
   {
    "id": "2026-12-17-0800-youtube",
