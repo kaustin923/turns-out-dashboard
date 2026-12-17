@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:46:39+00:00",
+ "generatedAt": "2026-12-17T17:10:38+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-17T16:46:17.831Z",
-  "Instagram": "2026-12-17T16:46:26.267Z",
-  "YouTube Studio": "2026-12-17T16:01:26.368Z"
+  "TikTok": "2026-12-17T17:05:28.287Z",
+  "Instagram": "2026-12-17T17:05:36.743Z",
+  "YouTube Studio": "2026-12-17T17:05:36.989Z"
  },
  "posts": [
   {
@@ -218,8 +218,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8ccVjAP1B/",
    "when": "2026-12-14T16:41:00-05:00",
-   "key": "bulb",
-   "views": 1068
+   "key": "bulb"
   },
   {
    "id": "2026-12-14-1800-youtube",
@@ -411,11 +410,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-15T19:37:00-05:00",
-   "key": "knickerbocker",
-   "views": 171,
-   "likes": 18,
-   "comments": 0,
-   "length": "02:07"
+   "key": "knickerbocker"
   },
   {
    "id": "2026-12-15-1930-instagram",
@@ -620,7 +615,7 @@
    "ytId": "5ag-TRI5zBE",
    "stayed": 60.8,
    "avgView": 41,
-   "studioViews": 1300
+   "studioViews": 1200
   },
   {
    "id": "2026-12-17-0800-instagram",
@@ -633,7 +628,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDPUl4AB_k/",
    "when": "2026-12-17T08:04:00-05:00",
    "key": "buffalo-creek",
-   "views": 288
+   "views": 295
   },
   {
    "id": "2026-12-17-1200-youtube",
@@ -642,10 +637,14 @@
    "platform": "YouTube",
    "video": "Sunshine Skyway 1980",
    "title": "Two Minutes After the Bridge Fell 🌉",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T12:00:00-05:00",
-   "key": "skyway"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/-RXuVZz_AjQ",
+   "when": "2026-12-17T12:01:00-05:00",
+   "key": "skyway",
+   "ytId": "-RXuVZz_AjQ",
+   "stayed": 33.3,
+   "avgView": 21,
+   "studioViews": 11
   },
   {
    "id": "2026-12-17-1200-tiktok",
@@ -654,10 +653,14 @@
    "platform": "TikTok",
    "video": "Sunshine Skyway 1980",
    "title": "Two Minutes After the Bridge Fell 🌉",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T12:00:00-05:00",
-   "key": "skyway"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-17T12:02:00-05:00",
+   "key": "skyway",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:44"
   },
   {
    "id": "2026-12-17-1200-instagram",
@@ -666,10 +669,11 @@
    "platform": "Instagram",
    "video": "Sunshine Skyway 1980",
    "title": "Two Minutes After the Bridge Fell 🌉",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T12:00:00-05:00",
-   "key": "skyway"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhDq4y-g5qo/",
+   "when": "2026-12-17T12:05:00-05:00",
+   "key": "skyway",
+   "views": 0
   },
   {
    "id": "2026-12-17-1600-youtube",
