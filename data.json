@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T02:46:38+00:00",
+ "generatedAt": "2026-12-17T03:06:44+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -10,14 +10,14 @@
   }
  },
  "followers": {
-  "YouTube": 15,
+  "YouTube": 16,
   "TikTok": 0,
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-17T02:46:18.306Z",
-  "Instagram": "2026-12-17T02:46:26.776Z",
-  "YouTube Studio": "2026-12-17T02:01:27.362Z"
+  "TikTok": "2026-12-17T03:02:11.522Z",
+  "Instagram": "2026-12-17T03:02:20.094Z",
+  "YouTube Studio": "2026-12-17T03:02:20.324Z"
  },
  "posts": [
   {
@@ -32,7 +32,7 @@
    "when": "2026-12-14T08:05:00-05:00",
    "key": "grease",
    "ytId": "zfmKB54ni_Y",
-   "stayed": 54,
+   "stayed": 54.1,
    "avgView": 36,
    "studioViews": 1200
   },
@@ -234,7 +234,7 @@
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
    "ytId": "U25IZ0vgndc",
-   "stayed": 62,
+   "stayed": 62.1,
    "avgView": 22,
    "studioViews": 1200
   },
@@ -330,11 +330,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-15T13:47:00-05:00",
-   "key": "knox",
-   "views": 190,
-   "likes": 9,
-   "comments": 0,
-   "length": "02:24"
+   "key": "knox"
   },
   {
    "id": "2026-12-15-1200-instagram",
@@ -451,9 +447,9 @@
    "when": "2026-12-16T08:01:00-05:00",
    "key": "crib-fire",
    "ytId": "lFiQiwbBCYI",
-   "stayed": 66.6,
+   "stayed": 66.5,
    "avgView": 31,
-   "studioViews": 1100
+   "studioViews": 1200
   },
   {
    "id": "2026-12-16-0800-tiktok",
@@ -582,9 +578,9 @@
    "when": "2026-12-16T19:31:00-05:00",
    "key": "larchmont",
    "ytId": "22H6JCDUJ4s",
-   "stayed": 51.6,
-   "avgView": 65,
-   "studioViews": 463
+   "stayed": 56.1,
+   "avgView": 63,
+   "studioViews": 785
   },
   {
    "id": "2026-12-16-1930-tiktok",
@@ -613,7 +609,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhB7cS9AdPh/",
    "when": "2026-12-16T19:51:00-05:00",
    "key": "larchmont",
-   "views": 320
+   "views": 351
   },
   {
    "id": "2026-12-17-0800-youtube",
@@ -826,9 +822,9 @@
    "platform": "TikTok",
    "video": "Fall through ice",
    "title": "If You Fall Through Ice: 1, 10, 1 🧊",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-16T22:00:00-05:00",
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-16T22:01:00-05:00",
    "key": "ice"
   },
   {
@@ -867,7 +863,7 @@
    "when": "2026-12-16T16:01:00-05:00",
    "key": "equitable-short",
    "ytId": "_TxIEN56pIE",
-   "stayed": 64,
+   "stayed": 64.1,
    "avgView": 34,
    "studioViews": 1400
   },
