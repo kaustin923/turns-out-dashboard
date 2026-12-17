@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:53:01+00:00",
+ "generatedAt": "2026-12-17T01:14:37+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -10,14 +10,14 @@
   }
  },
  "followers": {
-  "YouTube": 13,
+  "YouTube": 14,
   "TikTok": 0,
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-17T00:52:36.785Z",
-  "Instagram": "2026-12-17T00:52:45.305Z",
-  "YouTube Studio": "2026-12-17T00:01:26.623Z"
+  "TikTok": "2026-12-17T01:10:05.171Z",
+  "Instagram": "2026-12-17T01:10:13.689Z",
+  "YouTube Studio": "2026-12-17T01:10:13.916Z"
  },
  "posts": [
   {
@@ -193,7 +193,7 @@
    "when": "2026-12-14T16:00:00-05:00",
    "key": "bulb",
    "ytId": "-EQwZeE9cMo",
-   "stayed": 54.4,
+   "stayed": 54,
    "avgView": 30,
    "studioViews": 1000
   },
@@ -234,7 +234,7 @@
    "when": "2026-12-14T18:00:00-05:00",
    "key": "champagne",
    "ytId": "U25IZ0vgndc",
-   "stayed": 62.5,
+   "stayed": 62.1,
    "avgView": 22,
    "studioViews": 1200
   },
@@ -316,7 +316,7 @@
    "when": "2026-12-15T13:46:00-05:00",
    "key": "knox",
    "ytId": "Jzg5lEoxhic",
-   "stayed": 67.1,
+   "stayed": 67,
    "avgView": 100,
    "studioViews": 1200
   },
@@ -361,7 +361,7 @@
    "when": "2026-12-15T16:31:00-05:00",
    "key": "eastland",
    "ytId": "04J7qvffhhc",
-   "stayed": 70.2,
+   "stayed": 69.8,
    "avgView": 85,
    "studioViews": 1300
   },
@@ -510,11 +510,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-15T11:23:00-05:00",
-   "key": "honda",
-   "views": 198,
-   "likes": 11,
-   "comments": 0,
-   "length": "02:11"
+   "key": "honda"
   },
   {
    "id": "2026-12-16-1200-instagram",
@@ -541,7 +537,7 @@
    "when": "2026-12-16T12:01:00-05:00",
    "key": "flying-enterprise",
    "ytId": "cb_9h5cl8L0",
-   "stayed": 60,
+   "stayed": 60.1,
    "avgView": 38,
    "studioViews": 1300
   },
@@ -586,9 +582,9 @@
    "when": "2026-12-16T19:31:00-05:00",
    "key": "larchmont",
    "ytId": "22H6JCDUJ4s",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 43.7,
+   "avgView": 53,
+   "studioViews": 251
   },
   {
    "id": "2026-12-16-1930-tiktok",
@@ -597,10 +593,14 @@
    "platform": "TikTok",
    "video": "Larchmont",
    "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
-   "status": "Posting",
-   "url": "",
-   "when": "2026-12-16T19:30:00-05:00",
-   "key": "larchmont"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-16T20:03:00-05:00",
+   "key": "larchmont",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:48"
   },
   {
    "id": "2026-12-16-1930-instagram",
@@ -613,7 +613,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhB7cS9AdPh/",
    "when": "2026-12-16T19:51:00-05:00",
    "key": "larchmont",
-   "views": 0
+   "views": 1
   },
   {
    "id": "2026-12-17-0800-youtube",
@@ -869,7 +869,7 @@
    "ytId": "_TxIEN56pIE",
    "stayed": 63.9,
    "avgView": 34,
-   "studioViews": 1400
+   "studioViews": 1300
   },
   {
    "id": "2026-12-16-1200-tiktok-equitable-short",
