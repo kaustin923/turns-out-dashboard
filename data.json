@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:46:38+00:00",
+ "generatedAt": "2026-12-17T13:10:31+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-17T12:46:18.031Z",
-  "Instagram": "2026-12-17T12:46:26.537Z",
-  "YouTube Studio": "2026-12-17T12:01:26.038Z"
+  "TikTok": "2026-12-17T13:05:34.804Z",
+  "Instagram": "2026-12-17T13:05:43.362Z",
+  "YouTube Studio": "2026-12-17T13:05:43.674Z"
  },
  "posts": [
   {
@@ -178,8 +178,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8cLrtA97a/",
    "when": "2026-12-14T16:39:00-05:00",
-   "key": "molasses",
-   "views": 234
+   "key": "molasses"
   },
   {
    "id": "2026-12-14-1600-youtube",
@@ -371,11 +370,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-15T16:32:00-05:00",
-   "key": "eastland",
-   "views": 204,
-   "likes": 9,
-   "comments": 0,
-   "length": "02:04"
+   "key": "eastland"
   },
   {
    "id": "2026-12-15-1600-instagram",
@@ -564,7 +559,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhBGFghA0pG/",
    "when": "2026-12-16T12:04:00-05:00",
    "key": "flying-enterprise",
-   "views": 1652
+   "views": 1655
   },
   {
    "id": "2026-12-16-1930-youtube",
@@ -618,10 +613,14 @@
    "platform": "YouTube",
    "video": "Buffalo Creek",
    "title": "That Rain Falls Every Two Years 🌊",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T08:00:00-05:00",
-   "key": "buffalo-creek"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/5ag-TRI5zBE",
+   "when": "2026-12-17T08:01:00-05:00",
+   "key": "buffalo-creek",
+   "ytId": "5ag-TRI5zBE",
+   "stayed": 45.4,
+   "avgView": 27,
+   "studioViews": 14
   },
   {
    "id": "2026-12-17-0800-instagram",
@@ -630,10 +629,11 @@
    "platform": "Instagram",
    "video": "Buffalo Creek",
    "title": "That Rain Falls Every Two Years 🌊",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T08:00:00-05:00",
-   "key": "buffalo-creek"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhDPUl4AB_k/",
+   "when": "2026-12-17T08:04:00-05:00",
+   "key": "buffalo-creek",
+   "views": 0
   },
   {
    "id": "2026-12-17-1200-youtube",
@@ -867,7 +867,7 @@
    "when": "2026-12-16T16:01:00-05:00",
    "key": "equitable-short",
    "ytId": "_TxIEN56pIE",
-   "stayed": 64.4,
+   "stayed": 64.5,
    "avgView": 34,
    "studioViews": 1400
   },
@@ -907,9 +907,9 @@
    "platform": "TikTok",
    "video": "Buffalo Creek",
    "title": "That Rain Falls Every Two Years 🌊",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T08:00:00-05:00",
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-17T08:05:00-05:00",
    "key": "buffalo-creek"
   },
   {
