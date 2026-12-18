@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:46:40+00:00",
+ "generatedAt": "2026-12-18T13:16:10+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-18T12:46:18.446Z",
-  "Instagram": "2026-12-18T12:46:27.228Z",
-  "YouTube Studio": "2026-12-18T12:01:26.087Z"
+  "TikTok": "2026-12-18T13:10:08.461Z",
+  "Instagram": "2026-12-18T13:10:16.913Z",
+  "YouTube Studio": "2026-12-18T13:10:17.228Z"
  },
  "posts": [
   {
@@ -502,8 +502,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-cR5GgKTq/",
    "when": "2026-12-15T11:21:00-05:00",
-   "key": "honda",
-   "views": 1781
+   "key": "honda"
   },
   {
    "id": "2026-12-16-1600-youtube",
@@ -531,11 +530,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T12:02:00-05:00",
-   "key": "flying-enterprise",
-   "views": 191,
-   "likes": 18,
-   "comments": 0,
-   "length": "00:54"
+   "key": "flying-enterprise"
   },
   {
    "id": "2026-12-16-1600-instagram",
@@ -618,7 +613,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDPUl4AB_k/",
    "when": "2026-12-17T08:04:00-05:00",
    "key": "buffalo-creek",
-   "views": 435
+   "views": 442
   },
   {
    "id": "2026-12-17-1200-youtube",
@@ -632,7 +627,7 @@
    "when": "2026-12-17T12:01:00-05:00",
    "key": "skyway",
    "ytId": "-RXuVZz_AjQ",
-   "stayed": 59.6,
+   "stayed": 59.7,
    "avgView": 34,
    "studioViews": 1400
   },
@@ -663,7 +658,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDq4y-g5qo/",
    "when": "2026-12-17T12:05:00-05:00",
    "key": "skyway",
-   "views": 231
+   "views": 233
   },
   {
    "id": "2026-12-17-1600-youtube",
@@ -677,7 +672,7 @@
    "when": "2026-12-17T16:01:00-05:00",
    "key": "vajont",
    "ytId": "pV_N_dGh9WM",
-   "stayed": 70.6,
+   "stayed": 71.2,
    "avgView": 47,
    "studioViews": 1700
   },
@@ -935,10 +930,14 @@
    "platform": "YouTube",
    "video": "Centralia mine letter 1947",
    "title": "Three of the Four Who Signed Were Dead",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T08:00:00-05:00",
-   "key": "centralia"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/BT-hf5FZ12Q",
+   "when": "2026-12-18T08:01:00-05:00",
+   "key": "centralia",
+   "ytId": "BT-hf5FZ12Q",
+   "stayed": 62.2,
+   "avgView": 43,
+   "studioViews": 68
   },
   {
    "id": "2026-12-18-0800-tiktok",
@@ -947,10 +946,14 @@
    "platform": "TikTok",
    "video": "Centralia mine letter 1947",
    "title": "Three of the Four Who Signed Were Dead",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T08:00:00-05:00",
-   "key": "centralia"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-18T08:07:00-05:00",
+   "key": "centralia",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:45"
   },
   {
    "id": "2026-12-18-0800-instagram",
@@ -959,10 +962,11 @@
    "platform": "Instagram",
    "video": "Centralia mine letter 1947",
    "title": "Three of the Four Who Signed Were Dead",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T08:00:00-05:00",
-   "key": "centralia"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhF0wQig-Xr/",
+   "when": "2026-12-18T08:09:00-05:00",
+   "key": "centralia",
+   "views": 0
   },
   {
    "id": "2026-12-18-1600-youtube",
