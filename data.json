@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T01:07:27+00:00",
+ "generatedAt": "2026-12-18T01:31:41+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-18T01:01:43.465Z",
-  "Instagram": "2026-12-18T01:01:52.453Z",
+  "TikTok": "2026-12-18T01:31:18.261Z",
+  "Instagram": "2026-12-18T01:31:26.786Z",
   "YouTube Studio": "2026-12-18T01:01:52.795Z"
  },
  "posts": [
@@ -449,7 +449,11 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T08:05:00-05:00",
-   "key": "crib-fire"
+   "key": "crib-fire",
+   "views": 171,
+   "likes": 5,
+   "comments": 0,
+   "length": "00:51"
   },
   {
    "id": "2026-12-16-0800-instagram",
@@ -531,7 +535,11 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T12:02:00-05:00",
-   "key": "flying-enterprise"
+   "key": "flying-enterprise",
+   "views": 191,
+   "likes": 18,
+   "comments": 0,
+   "length": "00:54"
   },
   {
    "id": "2026-12-16-1600-instagram",
@@ -569,14 +577,10 @@
    "platform": "TikTok",
    "video": "Larchmont",
    "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
-   "status": "Public",
+   "status": "Deleted",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T20:03:00-05:00",
-   "key": "larchmont",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:48"
+   "key": "larchmont"
   },
   {
    "id": "2026-12-16-1930-instagram",
@@ -737,7 +741,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-17T19:32:00-05:00",
    "key": "sampoong",
-   "views": 77,
+   "views": 81,
    "likes": 0,
    "comments": 0,
    "length": "00:45"
@@ -919,14 +923,10 @@
    "platform": "TikTok",
    "video": "Buffalo Creek",
    "title": "That Rain Falls Every Two Years 🌊",
-   "status": "Public",
+   "status": "Deleted",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-17T08:05:00-05:00",
-   "key": "buffalo-creek",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:56"
+   "key": "buffalo-creek"
   },
   {
    "id": "2026-12-18-0800-youtube",
@@ -1215,6 +1215,30 @@
    "url": "",
    "when": "2026-12-19T19:30:00-05:00",
    "key": "big-thompson"
+  },
+  {
+   "id": "2026-12-17-repost-buffalo-creek-tiktok",
+   "day": "2026-12-19",
+   "slot": "22:00",
+   "platform": "TikTok",
+   "video": "Buffalo Creek",
+   "title": "That Rain Falls Every Two Years 🌊",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-19T22:00:00-05:00",
+   "key": "buffalo-creek"
+  },
+  {
+   "id": "2026-12-17-repost-larchmont-tiktok",
+   "day": "2026-12-20",
+   "slot": "22:00",
+   "platform": "TikTok",
+   "video": "Larchmont",
+   "title": "The Ship Sank in Half an Hour. The Cold Took All Night 🚢",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T22:00:00-05:00",
+   "key": "larchmont"
   }
  ],
  "retro": [
