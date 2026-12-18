@@ -533,7 +533,7 @@
       for (const v of vs) { if (v.day < start) continue; let k = r === 'today' ? String(new Date(v.published).getHours()) : q.g === 'week' ? wkey(v.day) : v.day; if (r !== 'today' && k < firstKey) k = firstKey; n[k] = (n[k] || 0) + 1; }
       const cell = (x) => `<td class="n">${x ? fmt(x) : '<span class="z">0</span>'}</td>`, tot = (f) => fmt(V.reduce((s, x) => s + (f(x) || 0), 0));
       $('#an-days-title').textContent = r === 'today' ? 'By hour' : q.g === 'week' ? 'By week' : 'By day';
-      $('#an-days').innerHTML = V.length ? `<table class="dt"><thead><tr><th>${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n"><span class="dot ${CC[c]}"></span> ${NAMES[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
+      $('#an-days').innerHTML = V.length ? `<table class="dt"><thead><tr><th>${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n" title="${NAMES[c]}"><span class="dot ${CC[c]}"></span> ${{ turnsout: 'Turns Out', obh: 'OBH', kids: 'Kids' }[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
     }
     // --- videos posted ---
     const inR = vs.filter((v) => v.day >= start), tgt = cs.reduce((s, c) => s + target(c), 0), wk = q.g === 'week';
@@ -768,10 +768,10 @@
   let fopen = innerWidth >= 760; try { const f = localStorage.getItem('deskF'); if (f != null) fopen = f === '1'; } catch (e) { /* no storage */ }
   function filters() {
     const seg = (name, opts, cur, aria) => `<div class="seg" role="group" aria-label="${aria}">${opts.map(([k, l, dot]) => `<button type="button" data-f="${name}" data-v="${k}" aria-pressed="${k === cur}">${dot ? `<span class="dot ${dot}"></span>` : ''}${l}</button>`).join('')}</div>`;
-    const f = FILTERED[state.tab], an = state.tab === 'analytics', wide = innerWidth >= 1340, phone = innerWidth < 640;   // full words only where the whole bar still fits on one line
-    const RS = wide ? RANGES : { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = wide ? GROUPS : { day: 'Day', week: 'Week', video: 'Video' }, CS = phone ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'Kids' } : NAMES;
-    $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', wide ? 'All channels' : 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
-      + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') + seg('p', [['all', wide ? 'All platforms' : 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
+    const f = FILTERED[state.tab], an = state.tab === 'analytics', wide = innerWidth >= 1280 && !an, phone = innerWidth < 640;   // platform names in full only where the whole bar still fits on one line
+    const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1060 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'Kids' } : NAMES;
+    $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
+      + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') + seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
       + (an ? seg('g', Object.entries(GS), state.an.g, 'Group by') : '');
     $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : NAMES[state.ch], ...(f ? [RANGES[state.an.r], state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
     $('#fsum').hidden = fopen; $('#top').classList.toggle('collapsed', !fopen); $('#ftog').setAttribute('aria-expanded', String(fopen)); $('#ftog').hidden = state.tab === 'video';
@@ -803,7 +803,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 20;
+  const BUILD = 21;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }

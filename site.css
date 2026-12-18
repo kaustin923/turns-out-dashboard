@@ -554,3 +554,6 @@ table.dt .z { color: var(--muted); }
 .grid-3 .chcard .kpi { padding: 8px 9px; }
 .grid-3 .chcard .kpi b { font-size: 18px; }
 .grid-3 .chcard .kpi i.kt { display: none; }
+/* v14: at laptop and half-screen widths the tabs and the whole filter bar still sit on one line each */
+@media (max-width: 1180px) { .brand small { display: none; } .tabs a { padding: 7px 11px; } .fbar .seg button { padding: 5px 8px; } .fbody { gap: 6px; } }
+@media (max-width: 1060px) and (min-width: 901px) { .tabs a svg { display: none; } }
