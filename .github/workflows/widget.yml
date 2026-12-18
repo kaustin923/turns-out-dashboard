@@ -1,0 +1,32 @@
+name: Write the widget summary
+# The iPhone widget cannot read analytics.json (about 1 MB), so each time the Mac pushes new numbers this writes the few
+# numbers the widget shows to summary.json on the live-data branch. Nothing is written to main.
+on:
+  push:
+    branches: [main]
+    paths: [analytics.json, tools/widget_summary.py, .github/workflows/widget.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: youtube-numbers   # shared with youtube.yml: both push to live-data, one at a time
+  cancel-in-progress: false
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Work out the summary
+        run: python3 tools/widget_summary.py /tmp/summary.json analytics.json
+      - name: Save to the live-data branch
+        run: |
+          git config user.name "Turns Out dashboard"
+          git config user.email "165967420+kaustin923@users.noreply.github.com"
+          git fetch origin live-data || true
+          if git show-ref --quiet refs/remotes/origin/live-data; then git checkout -B live-data origin/live-data; else git checkout --orphan live-data; git rm -rf . >/dev/null 2>&1 || true; fi
+          cp /tmp/summary.json summary.json
+          git add summary.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Widget summary"
+          git push origin live-data
