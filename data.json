@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:46:43+00:00",
+ "generatedAt": "2026-12-18T17:12:01+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-18T16:46:18.539Z",
-  "Instagram": "2026-12-18T16:46:27.174Z",
-  "YouTube Studio": "2026-12-18T16:01:26.857Z"
+  "TikTok": "2026-12-18T17:05:40.281Z",
+  "Instagram": "2026-12-18T17:05:48.796Z",
+  "YouTube Studio": "2026-12-18T17:05:49.066Z"
  },
  "posts": [
   {
@@ -338,8 +338,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg-tTdqA5VM/",
    "when": "2026-12-15T13:49:00-05:00",
-   "key": "knox",
-   "views": 1796
+   "key": "knox"
   },
   {
    "id": "2026-12-15-1600-youtube",
@@ -613,7 +612,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDPUl4AB_k/",
    "when": "2026-12-17T08:04:00-05:00",
    "key": "buffalo-creek",
-   "views": 444
+   "views": 446
   },
   {
    "id": "2026-12-17-1200-youtube",
@@ -658,7 +657,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDq4y-g5qo/",
    "when": "2026-12-17T12:05:00-05:00",
    "key": "skyway",
-   "views": 274
+   "views": 280
   },
   {
    "id": "2026-12-17-1600-youtube",
@@ -717,7 +716,7 @@
    "when": "2026-12-17T19:31:00-05:00",
    "key": "sampoong",
    "ytId": "wL0WUINALq0",
-   "stayed": 57.8,
+   "stayed": 57.9,
    "avgView": 28,
    "studioViews": 1300
   },
@@ -892,11 +891,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T16:02:00-05:00",
-   "key": "equitable-short",
-   "views": 182,
-   "likes": 9,
-   "comments": 0,
-   "length": "00:57"
+   "key": "equitable-short"
   },
   {
    "id": "2026-12-16-1200-instagram-equitable-short",
@@ -935,7 +930,7 @@
    "when": "2026-12-18T08:01:00-05:00",
    "key": "centralia",
    "ytId": "BT-hf5FZ12Q",
-   "stayed": 61.2,
+   "stayed": 61.3,
    "avgView": 46,
    "studioViews": 1300
   },
@@ -1011,10 +1006,14 @@
    "platform": "YouTube",
    "video": "Mont Pelée 1902",
    "title": "The Paper Said There Was No Danger 🌋",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T12:00:00-05:00",
-   "key": "pelee"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/A3idEtfkopI",
+   "when": "2026-12-18T12:01:00-05:00",
+   "key": "pelee",
+   "ytId": "A3idEtfkopI",
+   "stayed": 53.5,
+   "avgView": 20,
+   "studioViews": 41
   },
   {
    "id": "2026-12-18-1200-tiktok",
@@ -1023,10 +1022,14 @@
    "platform": "TikTok",
    "video": "Mont Pelée 1902",
    "title": "The Paper Said There Was No Danger 🌋",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T12:00:00-05:00",
-   "key": "pelee"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-18T12:02:00-05:00",
+   "key": "pelee",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:49"
   },
   {
    "id": "2026-12-18-1200-instagram",
@@ -1035,10 +1038,11 @@
    "platform": "Instagram",
    "video": "Mont Pelée 1902",
    "title": "The Paper Said There Was No Danger 🌋",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T12:00:00-05:00",
-   "key": "pelee"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
+   "when": "2026-12-18T12:05:00-05:00",
+   "key": "pelee",
+   "views": 0
   },
   {
    "id": "2026-12-18-1930-youtube",
