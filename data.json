@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:16:43+00:00",
+ "generatedAt": "2026-12-18T00:35:46+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-18T00:16:17.862Z",
-  "Instagram": "2026-12-18T00:16:26.450Z",
+  "TikTok": "2026-12-18T00:35:21.847Z",
+  "Instagram": "2026-12-18T00:35:30.312Z",
   "YouTube Studio": "2026-12-18T00:01:27.243Z"
  },
  "posts": [
@@ -298,8 +298,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg8v0kNg0yZ/",
    "when": "2026-12-14T19:31:00-05:00",
-   "key": "pipes",
-   "views": 1573
+   "key": "pipes"
   },
   {
    "id": "2026-12-15-1200-youtube",
@@ -532,11 +531,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-16T12:02:00-05:00",
-   "key": "flying-enterprise",
-   "views": 191,
-   "likes": 18,
-   "comments": 0,
-   "length": "00:54"
+   "key": "flying-enterprise"
   },
   {
    "id": "2026-12-16-1600-instagram",
@@ -722,10 +717,14 @@
    "platform": "YouTube",
    "video": "Sampoong store 1995",
    "title": "They Met at Three. It Fell at Six. 🏬",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T19:30:00-05:00",
-   "key": "sampoong"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/wL0WUINALq0",
+   "when": "2026-12-17T19:31:00-05:00",
+   "key": "sampoong",
+   "ytId": "wL0WUINALq0",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-17-1930-tiktok",
@@ -734,10 +733,14 @@
    "platform": "TikTok",
    "video": "Sampoong store 1995",
    "title": "They Met at Three. It Fell at Six. 🏬",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T19:30:00-05:00",
-   "key": "sampoong"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-17T19:32:00-05:00",
+   "key": "sampoong",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:45"
   },
   {
    "id": "2026-12-17-1930-instagram",
@@ -746,10 +749,11 @@
    "platform": "Instagram",
    "video": "Sampoong store 1995",
    "title": "They Met at Three. It Fell at Six. 🏬",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-17T19:30:00-05:00",
-   "key": "sampoong"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhEeYrDA5IU/",
+   "when": "2026-12-17T19:35:00-05:00",
+   "key": "sampoong",
+   "views": 0
   },
   {
    "id": "2026-12-24-1200-youtube",
