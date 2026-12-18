@@ -557,3 +557,12 @@ table.dt .z { color: var(--muted); }
 /* v14: at laptop and half-screen widths the tabs and the whole filter bar still sit on one line each */
 @media (max-width: 1180px) { .brand small { display: none; } .tabs a { padding: 7px 11px; } .fbar .seg button { padding: 5px 8px; } .fbody { gap: 6px; } }
 @media (max-width: 1060px) and (min-width: 901px) { .tabs a svg { display: none; } }
+/* v15 (Kyle, 12-18: "text cuts off"): the four accounts as plain icon-and-number links, short numbers, never clipped */
+.pchips { gap: 4px; }
+.pchip { border: 0; background: none; padding: 5px 4px; gap: 5px; border-radius: 8px; justify-content: flex-start; }
+.pchip:hover { background: var(--panel-2); }
+.pchip .ico { width: 20px; height: 20px; border-radius: 6px; }
+.pchip .ico svg { width: 12px; height: 12px; }
+.pchip b { font-size: 13.5px; overflow: visible; text-overflow: clip; }
+.kpi b, .kpi span { overflow: visible; }
+@media (max-width: 1040px) and (min-width: 921px) { .grid-3 > .chcard { padding: 14px 12px; } .grid-3 .chcard .kpi { padding: 7px 6px; } .grid-3 .chcard .kpi b { font-size: 16px; } .grid-3 .chcard .kpi span { font-size: 11px; } .pchip { gap: 4px; padding: 5px 2px; } .pchip .ico { width: 18px; height: 18px; } .pchip b { font-size: 12.5px; } }

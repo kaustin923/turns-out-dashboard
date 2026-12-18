@@ -411,12 +411,12 @@
     $('#ov-channels').innerHTML = scopeChs().map((c) => {
       const x = kpis(c), cc = chan(c), links = cc.links || LINKS[c], op = openKpi[c] || 'followers', inR = vids(c).filter((v) => v.day >= rangeStart(r));
       const G = { views: gained('views', r, [c], plOf(c)), likes: gained('likes', r, [c], plOf(c)), followers: gained('followers', 'all', [c], plOf(c)) };
-      const byPl = (pl) => op === 'videos' ? fmt(inR.filter((v) => v[pl]).length) : op === 'followers' ? fmt(G.followers.by[pl]) : signed(G[op].by[pl]);
+      const byPl = (pl, full) => op === 'videos' ? fmt(inR.filter((v) => v[pl]).length) : op === 'followers' ? fmt(G.followers.by[pl]) : (full ? signed : sshort)(G[op].by[pl]);   // short on the card (25k), in full in the tooltip
       const big = (id) => id === 'views' || id === 'likes' ? sshort(x[id].value) : short(x[id].value);
       const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${big(id)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? `<i class="kt"> · ${smallTxt}</i>` : ''}</span></button>`;
       return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2></div>
         <div class="kpis">${mini('views')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
-        <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div></section>`;
+        <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${byPl(pl, true)} ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div></section>`;
     }).join('');
     $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
     topVideos(); growth(); platformSplit(); alerts();
@@ -803,7 +803,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 21;
+  const BUILD = 22;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
