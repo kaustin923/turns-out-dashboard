@@ -331,7 +331,8 @@
   function periods(metric, r = state.an.r, g = state.an.g, cs = scopeChs(), pls = plsFor()) {
     if (r === 'today') return hourGains(metric, cs, pls);
     const start = rangeStart(r), m = new Map(); let firstT = null, first = null;
-    const put = (key, c, by) => { const e = m.get(key) || { key, by: {}, ch: {}, total: 0 }; let t = 0; for (const p of pls) { const x = metric === 'followers' ? by[p] || 0 : Math.max(0, by[p] || 0);   // followers can go down; a view or like count that dips is a platform recount e.by[p] = (e.by[p] || 0) + x; t += x; } e.ch[c] = (e.ch[c] || 0) + t; e.total += t; m.set(key, e); };
+    // followers can go down; a view or like count that dips is a platform recount and counts as no gain
+    const put = (key, c, by) => { const e = m.get(key) || { key, by: {}, ch: {}, total: 0 }; let t = 0; for (const p of pls) { const x = metric === 'followers' ? by[p] || 0 : Math.max(0, by[p] || 0); e.by[p] = (e.by[p] || 0) + x; t += x; } e.ch[c] = (e.ch[c] || 0) + t; e.total += t; m.set(key, e); };
     for (const c of cs) {
       const rows = dayGains(metric, [c], pls); firstT = firstT || rows.firstT;
       const reach = rows.firstDay >= start; if (reach) first = g === 'week' ? wkey(rows.firstDay) : rows.firstDay;   // the range reaches back to the first reading: what was counted before it joins the first bar
