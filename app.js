@@ -331,7 +331,7 @@
   function periods(metric, r = state.an.r, g = state.an.g, cs = scopeChs(), pls = plsFor()) {
     if (r === 'today') return hourGains(metric, cs, pls);
     const start = rangeStart(r), m = new Map(); let firstT = null, first = null;
-    const put = (key, c, by) => { const e = m.get(key) || { key, by: {}, ch: {}, total: 0 }; let t = 0; for (const p of pls) { const x = Math.max(0, by[p] || 0); e.by[p] = (e.by[p] || 0) + x; t += x; } e.ch[c] = (e.ch[c] || 0) + t; e.total += t; m.set(key, e); };
+    const put = (key, c, by) => { const e = m.get(key) || { key, by: {}, ch: {}, total: 0 }; let t = 0; for (const p of pls) { const x = metric === 'followers' ? by[p] || 0 : Math.max(0, by[p] || 0);   // followers can go down; a view or like count that dips is a platform recount e.by[p] = (e.by[p] || 0) + x; t += x; } e.ch[c] = (e.ch[c] || 0) + t; e.total += t; m.set(key, e); };
     for (const c of cs) {
       const rows = dayGains(metric, [c], pls); firstT = firstT || rows.firstT;
       const reach = rows.firstDay >= start; if (reach) first = g === 'week' ? wkey(rows.firstDay) : rows.firstDay;   // the range reaches back to the first reading: what was counted before it joins the first bar
@@ -415,7 +415,7 @@
       const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${big(id)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? `<i class="kt"> · ${smallTxt}</i>` : ''}</span></button>`;
       return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2></div>
         <div class="kpis">${mini('views')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
-        <div class="plinks">${plOf(c).map((pl) => `<a class="plink ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener"><span class="ico">${ICON[pl]}</span><span class="pl"><b>${pl}</b><small>${esc(HANDLE[c][pl])}</small></span><span class="fol"><b>${byPl(pl)}</b>${op}</span></a>`).join('')}</div></section>`;
+        <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div></section>`;
     }).join('');
     $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
     topVideos(); growth(); platformSplit(); alerts();
@@ -524,6 +524,15 @@
       vbars($('#an-views'), vr.map((x) => ({ ...x, tip: ptip(x, parts) })), { parts, aria: 'Views gained per period', empty: 'No readings for this range yet.' });
       head('likes', `Likes ${per}`, signed(lr.reduce((s, x) => s + x.total, 0)), 'likes');
       vbars($('#an-likes'), lr.map((x) => ({ ...x, tip: ptip(x, parts) })), { parts, aria: 'Likes gained per period', empty: 'No likes readings for this range yet.' });
+    }
+    // --- the same numbers as a table: one row per hour, day or week, newest first ---
+    $('#an-card-days').hidden = q.g === 'video';
+    if (q.g !== 'video') {
+      const V = periods('views', r, q.g, cs, pls), key = (rows) => Object.fromEntries(rows.map((x) => [x.key, x])), L = key(periods('likes', r, q.g, cs, pls)), Fo = key(periods('followers', r, q.g, cs, pls)), n = {}, firstKey = V.length ? V[0].key : '';
+      for (const v of vs) { if (v.day < start) continue; let k = r === 'today' ? String(new Date(v.published).getHours()) : q.g === 'week' ? wkey(v.day) : v.day; if (r !== 'today' && k < firstKey) k = firstKey; n[k] = (n[k] || 0) + 1; }
+      const cell = (x) => `<td class="n">${x ? fmt(x) : '<span class="z">0</span>'}</td>`, tot = (f) => fmt(V.reduce((s, x) => s + (f(x) || 0), 0));
+      $('#an-days-title').textContent = r === 'today' ? 'By hour' : q.g === 'week' ? 'By week' : 'By day';
+      $('#an-days').innerHTML = V.length ? `<table class="dt"><thead><tr><th>${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n"><span class="dot ${CC[c]}"></span> ${NAMES[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
     }
     // --- videos posted ---
     const inR = vs.filter((v) => v.day >= start), tgt = cs.reduce((s, c) => s + target(c), 0), wk = q.g === 'week';
@@ -793,7 +802,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 18;
+  const BUILD = 19;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }

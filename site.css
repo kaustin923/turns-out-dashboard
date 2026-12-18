@@ -538,3 +538,19 @@ table.dt tfoot td { font-weight: 700; border-bottom: 0; border-top: 2px solid va
 @media (max-width: 1100px) { .ftog > span { display: none; } .ftog { padding: 6px 8px; } }
 .btn.primary .label { font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) { #ov-top .pcol { display: none; } #ov-top table.dt td.t { max-width: 0; min-width: 0; width: 70%; } }
+/* v13: the four accounts of a channel as one row of chips; a table of the numbers per day */
+.pchips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.pchip { display: flex; align-items: center; gap: 7px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; min-width: 0; background: var(--panel); }
+.pchip:hover { border-color: var(--fg-2); }
+.pchip .ico { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; flex: none; color: #fff; }
+.pchip .ico svg { width: 13px; height: 13px; fill: currentColor; }
+.pchip.yt .ico { background: var(--yt); } .pchip.tt .ico { background: var(--tt); } .pchip.ig .ico { background: var(--ig); } .pchip.fb .ico { background: var(--fb); }
+.pchip b { font-size: 14px; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chcard { gap: 10px; }
+.chcard .chname { font-size: 19px; }
+table.dt .z { color: var(--muted); }
+#an-days table.dt td.t, #an-plat table.dt td.t { width: auto; max-width: none; min-width: 90px; font-weight: 600; white-space: nowrap; }
+.grid-3 .chcard .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.grid-3 .chcard .kpi { padding: 8px 9px; }
+.grid-3 .chcard .kpi b { font-size: 18px; }
+.grid-3 .chcard .kpi i.kt { display: none; }
