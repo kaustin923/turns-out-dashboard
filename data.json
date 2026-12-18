@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:07:32+00:00",
+ "generatedAt": "2026-12-18T11:31:42+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 6
  },
  "checked": {
-  "TikTok": "2026-12-18T11:01:36.237Z",
-  "Instagram": "2026-12-18T11:01:45.285Z",
+  "TikTok": "2026-12-18T11:31:19.428Z",
+  "Instagram": "2026-12-18T11:31:28.044Z",
   "YouTube Studio": "2026-12-18T11:01:45.626Z"
  },
  "posts": [
@@ -618,7 +618,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDPUl4AB_k/",
    "when": "2026-12-17T08:04:00-05:00",
    "key": "buffalo-creek",
-   "views": 413
+   "views": 416
   },
   {
    "id": "2026-12-17-1200-youtube",
@@ -663,7 +663,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDq4y-g5qo/",
    "when": "2026-12-17T12:05:00-05:00",
    "key": "skyway",
-   "views": 225
+   "views": 227
   },
   {
    "id": "2026-12-17-1600-youtube",
@@ -1239,6 +1239,150 @@
    "url": "",
    "when": "2026-12-20T22:00:00-05:00",
    "key": "larchmont"
+  },
+  {
+   "id": "2026-12-20-0800-youtube",
+   "day": "2026-12-20",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Lac-Megantic runaway train",
+   "title": "They Put Out the Fire. Then the Train Rolled.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T08:00:00-05:00",
+   "key": "megantic"
+  },
+  {
+   "id": "2026-12-20-0800-tiktok",
+   "day": "2026-12-20",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Lac-Megantic runaway train",
+   "title": "They Put Out the Fire. Then the Train Rolled.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T08:00:00-05:00",
+   "key": "megantic"
+  },
+  {
+   "id": "2026-12-20-0800-instagram",
+   "day": "2026-12-20",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Lac-Megantic runaway train",
+   "title": "They Put Out the Fire. Then the Train Rolled.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T08:00:00-05:00",
+   "key": "megantic"
+  },
+  {
+   "id": "2026-12-20-1200-youtube",
+   "day": "2026-12-20",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "Rana Plaza",
+   "title": "The Bank Closed. The Factories Opened.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T12:00:00-05:00",
+   "key": "rana-plaza"
+  },
+  {
+   "id": "2026-12-20-1200-tiktok",
+   "day": "2026-12-20",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "Rana Plaza",
+   "title": "The Bank Closed. The Factories Opened.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T12:00:00-05:00",
+   "key": "rana-plaza"
+  },
+  {
+   "id": "2026-12-20-1200-instagram",
+   "day": "2026-12-20",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "Rana Plaza",
+   "title": "The Bank Closed. The Factories Opened.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T12:00:00-05:00",
+   "key": "rana-plaza"
+  },
+  {
+   "id": "2026-12-20-1930-youtube",
+   "day": "2026-12-20",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Oppau explosion",
+   "title": "20,000 Safe Blasts. Then They Changed One Thing.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T19:30:00-05:00",
+   "key": "oppau"
+  },
+  {
+   "id": "2026-12-20-1930-tiktok",
+   "day": "2026-12-20",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Oppau explosion",
+   "title": "20,000 Safe Blasts. Then They Changed One Thing.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T19:30:00-05:00",
+   "key": "oppau"
+  },
+  {
+   "id": "2026-12-20-1930-instagram",
+   "day": "2026-12-20",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Oppau explosion",
+   "title": "20,000 Safe Blasts. Then They Changed One Thing.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T19:30:00-05:00",
+   "key": "oppau"
+  },
+  {
+   "id": "2026-12-20-1600-youtube",
+   "day": "2026-12-20",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "United 173",
+   "title": "He Had an Hour of Fuel. He Circled for an Hour.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T16:00:00-05:00",
+   "key": "united173"
+  },
+  {
+   "id": "2026-12-20-1600-tiktok",
+   "day": "2026-12-20",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "United 173",
+   "title": "He Had an Hour of Fuel. He Circled for an Hour.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T16:00:00-05:00",
+   "key": "united173"
+  },
+  {
+   "id": "2026-12-20-1600-instagram",
+   "day": "2026-12-20",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "United 173",
+   "title": "He Had an Hour of Fuel. He Circled for an Hour.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-20T16:00:00-05:00",
+   "key": "united173"
   }
  ],
  "retro": [
