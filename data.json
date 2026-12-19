@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:07:59+00:00",
+ "generatedAt": "2026-12-19T00:40:23+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 7
  },
  "checked": {
-  "TikTok": "2026-12-19T00:01:18.686Z",
-  "Instagram": "2026-12-19T00:01:27.152Z",
+  "TikTok": "2026-12-19T00:39:59.104Z",
+  "Instagram": "2026-12-19T00:40:07.622Z",
   "YouTube Studio": "2026-12-19T00:01:27.406Z"
  },
  "posts": [
@@ -418,8 +418,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dg_VUuVgzNm/",
    "when": "2026-12-15T19:39:00-05:00",
-   "key": "knickerbocker",
-   "views": 1388
+   "key": "knickerbocker"
   },
   {
    "id": "2026-12-16-0800-youtube",
@@ -639,11 +638,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-17T12:02:00-05:00",
-   "key": "skyway",
-   "views": 296,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:44"
+   "key": "skyway"
   },
   {
    "id": "2026-12-17-1200-instagram",
@@ -656,7 +651,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDq4y-g5qo/",
    "when": "2026-12-17T12:05:00-05:00",
    "key": "skyway",
-   "views": 284
+   "views": 285
   },
   {
    "id": "2026-12-17-1600-youtube",
@@ -746,7 +741,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhEeYrDA5IU/",
    "when": "2026-12-17T19:35:00-05:00",
    "key": "sampoong",
-   "views": 72
+   "views": 73
   },
   {
    "id": "2026-12-24-1200-youtube",
@@ -1001,7 +996,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGrK2kgRji/",
    "when": "2026-12-18T16:05:00-05:00",
    "key": "armagh",
-   "views": 25
+   "views": 40
   },
   {
    "id": "2026-12-18-1200-youtube",
@@ -1046,7 +1041,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
    "when": "2026-12-18T12:05:00-05:00",
    "key": "pelee",
-   "views": 316
+   "views": 328
   },
   {
    "id": "2026-12-18-1930-youtube",
@@ -1055,10 +1050,14 @@
    "platform": "YouTube",
    "video": "Elm rockslide 1881",
    "title": "The Hotel Was Emptied. The Village Wasn't ⛰️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T19:30:00-05:00",
-   "key": "elm"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/WEyS0uAFukw",
+   "when": "2026-12-18T19:31:00-05:00",
+   "key": "elm",
+   "ytId": "WEyS0uAFukw",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-18-1930-tiktok",
@@ -1067,10 +1066,14 @@
    "platform": "TikTok",
    "video": "Elm rockslide 1881",
    "title": "The Hotel Was Emptied. The Village Wasn't ⛰️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T19:30:00-05:00",
-   "key": "elm"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-18T19:37:00-05:00",
+   "key": "elm",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:45"
   },
   {
    "id": "2026-12-18-1930-instagram",
@@ -1079,10 +1082,11 @@
    "platform": "Instagram",
    "video": "Elm rockslide 1881",
    "title": "The Hotel Was Emptied. The Village Wasn't ⛰️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-18T19:30:00-05:00",
-   "key": "elm"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhHDt__gVNx/",
+   "when": "2026-12-18T19:39:00-05:00",
+   "key": "elm",
+   "views": 0
   },
   {
    "id": "2026-12-19-0800-youtube",
