@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:09:06+00:00",
+ "generatedAt": "2026-12-19T23:37:54+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 7
  },
  "checked": {
-  "TikTok": "2026-12-19T23:01:19.300Z",
-  "Instagram": "2026-12-19T23:01:27.949Z",
+  "TikTok": "2026-12-19T23:37:21.488Z",
+  "Instagram": "2026-12-19T23:37:31.005Z",
   "YouTube Studio": "2026-12-19T23:01:28.209Z"
  },
  "posts": [
@@ -690,7 +690,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhEGWqiAl-Z/",
    "when": "2026-12-17T16:05:00-05:00",
    "key": "vajont",
-   "views": 2118
+   "views": 2119
   },
   {
    "id": "2026-12-17-1930-youtube",
@@ -731,7 +731,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhEeYrDA5IU/",
    "when": "2026-12-17T19:35:00-05:00",
    "key": "sampoong",
-   "views": 82
+   "views": 83
   },
   {
    "id": "2026-12-24-1200-youtube",
@@ -936,7 +936,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhF0wQig-Xr/",
    "when": "2026-12-18T08:09:00-05:00",
    "key": "centralia",
-   "views": 339
+   "views": 340
   },
   {
    "id": "2026-12-18-1600-youtube",
@@ -981,7 +981,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGrK2kgRji/",
    "when": "2026-12-18T16:05:00-05:00",
    "key": "armagh",
-   "views": 282
+   "views": 284
   },
   {
    "id": "2026-12-18-1200-youtube",
@@ -1026,7 +1026,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
    "when": "2026-12-18T12:05:00-05:00",
    "key": "pelee",
-   "views": 1096
+   "views": 1097
   },
   {
    "id": "2026-12-18-1930-youtube",
@@ -1071,7 +1071,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhHDt__gVNx/",
    "when": "2026-12-18T19:39:00-05:00",
    "key": "elm",
-   "views": 444
+   "views": 452
   },
   {
    "id": "2026-12-19-0800-youtube",
@@ -1116,7 +1116,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhIZiwoALnr/",
    "when": "2026-12-19T08:10:00-05:00",
    "key": "mann-gulch",
-   "views": 407
+   "views": 412
   },
   {
    "id": "2026-12-19-1600-youtube",
@@ -1161,7 +1161,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhJP8nAg1YJ/",
    "when": "2026-12-19T16:04:00-05:00",
    "key": "wellington",
-   "views": 1627
+   "views": 1798
   },
   {
    "id": "2026-12-19-1200-youtube",
@@ -1190,7 +1190,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-19T12:02:00-05:00",
    "key": "st-francis",
-   "views": 89,
+   "views": 90,
    "likes": 0,
    "comments": 0,
    "length": "00:49"
@@ -1206,7 +1206,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhI0e-7gidh/",
    "when": "2026-12-19T12:05:00-05:00",
    "key": "st-francis",
-   "views": 2221
+   "views": 2226
   },
   {
    "id": "2026-12-19-1930-youtube",
@@ -1555,6 +1555,42 @@
    "url": "",
    "when": "2026-12-21T08:00:00-05:00",
    "key": "taum-sauk"
+  },
+  {
+   "id": "2026-12-22-0800-youtube",
+   "day": "2026-12-22",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Southwest 2022 (long)",
+   "title": "The Storm Left in Two Days. The Cancellations Lasted Nine.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-22T08:00:00-05:00",
+   "key": "southwest"
+  },
+  {
+   "id": "2026-12-22-0800-tiktok",
+   "day": "2026-12-22",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Southwest 2022 (long)",
+   "title": "The Storm Left in Two Days. The Cancellations Lasted Nine.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-22T08:00:00-05:00",
+   "key": "southwest"
+  },
+  {
+   "id": "2026-12-22-0800-instagram",
+   "day": "2026-12-22",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Southwest 2022 (long)",
+   "title": "The Storm Left in Two Days. The Cancellations Lasted Nine.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-22T08:00:00-05:00",
+   "key": "southwest"
   }
  ],
  "retro": [
