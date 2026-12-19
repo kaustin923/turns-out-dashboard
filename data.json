@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:47:10+00:00",
+ "generatedAt": "2026-12-19T21:13:01+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 7
  },
  "checked": {
-  "TikTok": "2026-12-19T20:46:42.374Z",
-  "Instagram": "2026-12-19T20:46:50.819Z",
-  "YouTube Studio": "2026-12-19T20:01:27.251Z"
+  "TikTok": "2026-12-19T21:05:17.401Z",
+  "Instagram": "2026-12-19T21:05:25.930Z",
+  "YouTube Studio": "2026-12-19T21:05:26.174Z"
  },
  "posts": [
   {
@@ -622,7 +622,7 @@
    "when": "2026-12-17T12:01:00-05:00",
    "key": "skyway",
    "ytId": "-RXuVZz_AjQ",
-   "stayed": 60,
+   "stayed": 59.9,
    "avgView": 34,
    "studioViews": 1400
   },
@@ -731,7 +731,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhEeYrDA5IU/",
    "when": "2026-12-17T19:35:00-05:00",
    "key": "sampoong",
-   "views": 79
+   "views": 81
   },
   {
    "id": "2026-12-24-1200-youtube",
@@ -883,8 +883,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhBhkaYAVNC/",
    "when": "2026-12-16T16:05:00-05:00",
-   "key": "equitable-short",
-   "views": 166
+   "key": "equitable-short"
   },
   {
    "id": "2026-12-17-0800-tiktok",
@@ -924,11 +923,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-18T08:07:00-05:00",
-   "key": "centralia",
-   "views": 77,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:45"
+   "key": "centralia"
   },
   {
    "id": "2026-12-18-0800-instagram",
@@ -1000,9 +995,9 @@
    "when": "2026-12-18T12:01:00-05:00",
    "key": "pelee",
    "ytId": "A3idEtfkopI",
-   "stayed": 53.6,
+   "stayed": 53.5,
    "avgView": 29,
-   "studioViews": 429
+   "studioViews": 434
   },
   {
    "id": "2026-12-18-1200-tiktok",
@@ -1090,9 +1085,9 @@
    "when": "2026-12-19T08:01:00-05:00",
    "key": "mann-gulch",
    "ytId": "O31A2VvYpiE",
-   "stayed": 47.9,
+   "stayed": 48,
    "avgView": 28,
-   "studioViews": 972
+   "studioViews": 973
   },
   {
    "id": "2026-12-19-0800-tiktok",
@@ -1121,7 +1116,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhIZiwoALnr/",
    "when": "2026-12-19T08:10:00-05:00",
    "key": "mann-gulch",
-   "views": 390
+   "views": 392
   },
   {
    "id": "2026-12-19-1600-youtube",
@@ -1130,10 +1125,14 @@
    "platform": "YouTube",
    "video": "Wellington avalanche",
    "title": "They Signed a Petition. The Slide Came That Night 🏔️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-19T16:00:00-05:00",
-   "key": "wellington"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/fMKCKv8mbOQ",
+   "when": "2026-12-19T16:01:00-05:00",
+   "key": "wellington",
+   "ytId": "fMKCKv8mbOQ",
+   "stayed": 0,
+   "avgView": 0,
+   "studioViews": 4
   },
   {
    "id": "2026-12-19-1600-tiktok",
@@ -1142,10 +1141,14 @@
    "platform": "TikTok",
    "video": "Wellington avalanche",
    "title": "They Signed a Petition. The Slide Came That Night 🏔️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-19T16:00:00-05:00",
-   "key": "wellington"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-19T16:02:00-05:00",
+   "key": "wellington",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:49"
   },
   {
    "id": "2026-12-19-1600-instagram",
@@ -1154,10 +1157,11 @@
    "platform": "Instagram",
    "video": "Wellington avalanche",
    "title": "They Signed a Petition. The Slide Came That Night 🏔️",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-19T16:00:00-05:00",
-   "key": "wellington"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhJP8nAg1YJ/",
+   "when": "2026-12-19T16:04:00-05:00",
+   "key": "wellington",
+   "views": 0
   },
   {
    "id": "2026-12-19-1200-youtube",
@@ -1171,9 +1175,9 @@
    "when": "2026-12-19T12:01:00-05:00",
    "key": "st-francis",
    "ytId": "_sYpwWvC6nU",
-   "stayed": 47.1,
+   "stayed": 49.9,
    "avgView": 29,
-   "studioViews": 699
+   "studioViews": 946
   },
   {
    "id": "2026-12-19-1200-tiktok",
@@ -1202,7 +1206,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhI0e-7gidh/",
    "when": "2026-12-19T12:05:00-05:00",
    "key": "st-francis",
-   "views": 2195
+   "views": 2200
   },
   {
    "id": "2026-12-19-1930-youtube",
