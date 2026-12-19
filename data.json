@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T11:08:39+00:00",
+ "generatedAt": "2026-12-19T11:31:45+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 7
  },
  "checked": {
-  "TikTok": "2026-12-19T11:01:24.391Z",
-  "Instagram": "2026-12-19T11:01:33.150Z",
+  "TikTok": "2026-12-19T11:31:17.892Z",
+  "Instagram": "2026-12-19T11:31:26.332Z",
   "YouTube Studio": "2026-12-19T11:01:33.780Z"
  },
  "posts": [
@@ -951,7 +951,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhF0wQig-Xr/",
    "when": "2026-12-18T08:09:00-05:00",
    "key": "centralia",
-   "views": 312
+   "views": 315
   },
   {
    "id": "2026-12-18-1600-youtube",
@@ -980,7 +980,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-18T16:02:00-05:00",
    "key": "armagh",
-   "views": 95,
+   "views": 96,
    "likes": 0,
    "comments": 0,
    "length": "01:01"
@@ -996,7 +996,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGrK2kgRji/",
    "when": "2026-12-18T16:05:00-05:00",
    "key": "armagh",
-   "views": 225
+   "views": 229
   },
   {
    "id": "2026-12-18-1200-youtube",
@@ -1041,7 +1041,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
    "when": "2026-12-18T12:05:00-05:00",
    "key": "pelee",
-   "views": 638
+   "views": 663
   },
   {
    "id": "2026-12-18-1930-youtube",
@@ -1086,7 +1086,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhHDt__gVNx/",
    "when": "2026-12-18T19:39:00-05:00",
    "key": "elm",
-   "views": 392
+   "views": 393
   },
   {
    "id": "2026-12-19-0800-youtube",
@@ -1399,6 +1399,150 @@
    "url": "",
    "when": "2026-12-20T16:00:00-05:00",
    "key": "united173"
+  },
+  {
+   "id": "2026-12-21-1200-youtube",
+   "day": "2026-12-21",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "Marcinelle",
+   "title": "Two Men, One Mine Cage, No Signal",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T12:00:00-05:00",
+   "key": "marcinelle"
+  },
+  {
+   "id": "2026-12-21-1200-tiktok",
+   "day": "2026-12-21",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "Marcinelle",
+   "title": "Two Men, One Mine Cage, No Signal",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T12:00:00-05:00",
+   "key": "marcinelle"
+  },
+  {
+   "id": "2026-12-21-1200-instagram",
+   "day": "2026-12-21",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "Marcinelle",
+   "title": "Two Men, One Mine Cage, No Signal",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T12:00:00-05:00",
+   "key": "marcinelle"
+  },
+  {
+   "id": "2026-12-21-1600-youtube",
+   "day": "2026-12-21",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Beverly Hills Supper Club",
+   "title": "The Busboy Who Stopped the Show",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T16:00:00-05:00",
+   "key": "beverly-hills"
+  },
+  {
+   "id": "2026-12-21-1600-tiktok",
+   "day": "2026-12-21",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Beverly Hills Supper Club",
+   "title": "The Busboy Who Stopped the Show",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T16:00:00-05:00",
+   "key": "beverly-hills"
+  },
+  {
+   "id": "2026-12-21-1600-instagram",
+   "day": "2026-12-21",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Beverly Hills Supper Club",
+   "title": "The Busboy Who Stopped the Show",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T16:00:00-05:00",
+   "key": "beverly-hills"
+  },
+  {
+   "id": "2026-12-21-1930-youtube",
+   "day": "2026-12-21",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Daniel J. Morrell",
+   "title": "Her Sister Ship Waited. Then Followed Her.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T19:30:00-05:00",
+   "key": "morrell"
+  },
+  {
+   "id": "2026-12-21-1930-tiktok",
+   "day": "2026-12-21",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Daniel J. Morrell",
+   "title": "Her Sister Ship Waited. Then Followed Her.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T19:30:00-05:00",
+   "key": "morrell"
+  },
+  {
+   "id": "2026-12-21-1930-instagram",
+   "day": "2026-12-21",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Daniel J. Morrell",
+   "title": "Her Sister Ship Waited. Then Followed Her.",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T19:30:00-05:00",
+   "key": "morrell"
+  },
+  {
+   "id": "2026-12-21-0800-youtube",
+   "day": "2026-12-21",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Taum Sauk",
+   "title": "The Safety Switch Sat Above the Wall",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T08:00:00-05:00",
+   "key": "taum-sauk"
+  },
+  {
+   "id": "2026-12-21-0800-tiktok",
+   "day": "2026-12-21",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Taum Sauk",
+   "title": "The Safety Switch Sat Above the Wall",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T08:00:00-05:00",
+   "key": "taum-sauk"
+  },
+  {
+   "id": "2026-12-21-0800-instagram",
+   "day": "2026-12-21",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Taum Sauk",
+   "title": "The Safety Switch Sat Above the Wall",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-21T08:00:00-05:00",
+   "key": "taum-sauk"
   }
  ],
  "retro": [
