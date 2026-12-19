@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:47:05+00:00",
+ "generatedAt": "2026-12-19T00:07:59+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -10,14 +10,14 @@
   }
  },
  "followers": {
-  "YouTube": 19,
+  "YouTube": 20,
   "TikTok": 0,
   "Instagram": 7
  },
  "checked": {
-  "TikTok": "2026-12-18T23:46:42.440Z",
-  "Instagram": "2026-12-18T23:46:50.944Z",
-  "YouTube Studio": "2026-12-18T23:01:26.903Z"
+  "TikTok": "2026-12-19T00:01:18.686Z",
+  "Instagram": "2026-12-19T00:01:27.152Z",
+  "YouTube Studio": "2026-12-19T00:01:27.406Z"
  },
  "posts": [
   {
@@ -72,9 +72,9 @@
    "when": "2026-12-14T10:52:00-05:00",
    "key": "ice",
    "ytId": "lqKZxvlUfV8",
-   "stayed": 65.4,
+   "stayed": 54.1,
    "avgView": 31,
-   "studioViews": 1300
+   "studioViews": null
   },
   {
    "id": "2026-12-14-1055-tiktok",
@@ -625,9 +625,9 @@
    "when": "2026-12-17T12:01:00-05:00",
    "key": "skyway",
    "ytId": "-RXuVZz_AjQ",
-   "stayed": 60.4,
+   "stayed": 59.8,
    "avgView": 34,
-   "studioViews": null
+   "studioViews": 1400
   },
   {
    "id": "2026-12-17-1200-tiktok",
@@ -715,9 +715,9 @@
    "when": "2026-12-17T19:31:00-05:00",
    "key": "sampoong",
    "ytId": "wL0WUINALq0",
-   "stayed": 72.2,
+   "stayed": 57.8,
    "avgView": 27,
-   "studioViews": null
+   "studioViews": 1300
   },
   {
    "id": "2026-12-17-1930-tiktok",
@@ -925,7 +925,7 @@
    "when": "2026-12-18T08:01:00-05:00",
    "key": "centralia",
    "ytId": "BT-hf5FZ12Q",
-   "stayed": 61.1,
+   "stayed": 61,
    "avgView": 45,
    "studioViews": 1300
   },
@@ -970,9 +970,9 @@
    "when": "2026-12-18T16:01:00-05:00",
    "key": "armagh",
    "ytId": "ouRJqdqpmZA",
-   "stayed": 59.7,
-   "avgView": 41,
-   "studioViews": 554
+   "stayed": 62,
+   "avgView": 43,
+   "studioViews": 1000
   },
   {
    "id": "2026-12-18-1600-tiktok",
@@ -1001,7 +1001,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGrK2kgRji/",
    "when": "2026-12-18T16:05:00-05:00",
    "key": "armagh",
-   "views": 23
+   "views": 25
   },
   {
    "id": "2026-12-18-1200-youtube",
@@ -1015,9 +1015,9 @@
    "when": "2026-12-18T12:01:00-05:00",
    "key": "pelee",
    "ytId": "A3idEtfkopI",
-   "stayed": 53.4,
+   "stayed": 53.9,
    "avgView": 30,
-   "studioViews": 352
+   "studioViews": 362
   },
   {
    "id": "2026-12-18-1200-tiktok",
@@ -1046,7 +1046,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
    "when": "2026-12-18T12:05:00-05:00",
    "key": "pelee",
-   "views": 312
+   "views": 316
   },
   {
    "id": "2026-12-18-1930-youtube",
