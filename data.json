@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:09:04+00:00",
+ "generatedAt": "2026-12-20T00:35:41+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 7
  },
  "checked": {
-  "TikTok": "2026-12-20T00:01:18.600Z",
-  "Instagram": "2026-12-20T00:01:27.055Z",
+  "TikTok": "2026-12-20T00:35:12.550Z",
+  "Instagram": "2026-12-20T00:35:21.211Z",
   "YouTube Studio": "2026-12-20T00:01:27.469Z"
  },
  "posts": [
@@ -578,8 +578,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhB7cS9AdPh/",
    "when": "2026-12-16T19:51:00-05:00",
-   "key": "larchmont",
-   "views": 1509
+   "key": "larchmont"
   },
   {
    "id": "2026-12-17-0800-youtube",
@@ -1009,11 +1008,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-18T12:02:00-05:00",
-   "key": "pelee",
-   "views": 71,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:49"
+   "key": "pelee"
   },
   {
    "id": "2026-12-18-1200-instagram",
@@ -1026,7 +1021,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
    "when": "2026-12-18T12:05:00-05:00",
    "key": "pelee",
-   "views": 1097
+   "views": 1099
   },
   {
    "id": "2026-12-18-1930-youtube",
@@ -1071,7 +1066,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhHDt__gVNx/",
    "when": "2026-12-18T19:39:00-05:00",
    "key": "elm",
-   "views": 455
+   "views": 461
   },
   {
    "id": "2026-12-19-0800-youtube",
@@ -1116,7 +1111,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhIZiwoALnr/",
    "when": "2026-12-19T08:10:00-05:00",
    "key": "mann-gulch",
-   "views": 412
+   "views": 417
   },
   {
    "id": "2026-12-19-1600-youtube",
@@ -1161,7 +1156,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhJP8nAg1YJ/",
    "when": "2026-12-19T16:04:00-05:00",
    "key": "wellington",
-   "views": 1809
+   "views": 1817
   },
   {
    "id": "2026-12-19-1200-youtube",
@@ -1206,7 +1201,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhI0e-7gidh/",
    "when": "2026-12-19T12:05:00-05:00",
    "key": "st-francis",
-   "views": 2229
+   "views": 2236
   },
   {
    "id": "2026-12-19-1930-youtube",
@@ -1215,10 +1210,14 @@
    "platform": "YouTube",
    "video": "Big Thompson flood",
    "title": "He Was Off Duty. He Drove Toward the Flood.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-19T19:30:00-05:00",
-   "key": "big-thompson"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/6iOpKooe410",
+   "when": "2026-12-19T19:31:00-05:00",
+   "key": "big-thompson",
+   "ytId": "6iOpKooe410",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-19-1930-tiktok",
@@ -1227,10 +1226,14 @@
    "platform": "TikTok",
    "video": "Big Thompson flood",
    "title": "He Was Off Duty. He Drove Toward the Flood.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-19T19:30:00-05:00",
-   "key": "big-thompson"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-19T19:32:00-05:00",
+   "key": "big-thompson",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:47"
   },
   {
    "id": "2026-12-19-1930-instagram",
@@ -1239,10 +1242,11 @@
    "platform": "Instagram",
    "video": "Big Thompson flood",
    "title": "He Was Off Duty. He Drove Toward the Flood.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-19T19:30:00-05:00",
-   "key": "big-thompson"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhJn-YFA1Sp/",
+   "when": "2026-12-19T19:34:00-05:00",
+   "key": "big-thompson",
+   "views": 0
   },
   {
    "id": "2026-12-17-repost-buffalo-creek-tiktok",
