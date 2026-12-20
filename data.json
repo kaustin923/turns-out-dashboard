@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:47:17+00:00",
+ "generatedAt": "2026-12-20T21:14:35+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -10,14 +10,14 @@
   }
  },
  "followers": {
-  "YouTube": 23,
+  "YouTube": 25,
   "TikTok": 0,
   "Instagram": 13
  },
  "checked": {
-  "TikTok": "2026-12-20T20:46:43.582Z",
-  "Instagram": "2026-12-20T20:46:52.047Z",
-  "YouTube Studio": "2026-12-20T20:01:27.842Z"
+  "TikTok": "2026-12-20T21:05:36.488Z",
+  "Instagram": "2026-12-20T21:05:44.968Z",
+  "YouTube Studio": "2026-12-20T21:05:45.354Z"
  },
  "posts": [
   {
@@ -686,8 +686,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhEGWqiAl-Z/",
    "when": "2026-12-17T16:05:00-05:00",
-   "key": "vajont",
-   "views": 2122
+   "key": "vajont"
   },
   {
    "id": "2026-12-17-1930-youtube",
@@ -1080,11 +1079,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-19T08:07:00-05:00",
-   "key": "mann-gulch",
-   "views": 86,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:50"
+   "key": "mann-gulch"
   },
   {
    "id": "2026-12-19-0800-instagram",
@@ -1111,9 +1106,9 @@
    "when": "2026-12-19T16:01:00-05:00",
    "key": "wellington",
    "ytId": "fMKCKv8mbOQ",
-   "stayed": 36.8,
-   "avgView": 25,
-   "studioViews": 162
+   "stayed": 37.5,
+   "avgView": 26,
+   "studioViews": 165
   },
   {
    "id": "2026-12-19-1600-tiktok",
@@ -1201,9 +1196,9 @@
    "when": "2026-12-19T19:31:00-05:00",
    "key": "big-thompson",
    "ytId": "6iOpKooe410",
-   "stayed": 47.5,
+   "stayed": 47.9,
    "avgView": 23,
-   "studioViews": 514
+   "studioViews": 517
   },
   {
    "id": "2026-12-19-1930-tiktok",
@@ -1232,7 +1227,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhJn-YFA1Sp/",
    "when": "2026-12-19T19:34:00-05:00",
    "key": "big-thompson",
-   "views": 1627
+   "views": 1628
   },
   {
    "id": "2026-12-17-repost-buffalo-creek-tiktok",
@@ -1315,9 +1310,9 @@
    "when": "2026-12-20T12:01:00-05:00",
    "key": "rana-plaza",
    "ytId": "NSAovvHK-w8",
-   "stayed": 36.4,
+   "stayed": 35.3,
    "avgView": 30,
-   "studioViews": 36
+   "studioViews": 35
   },
   {
    "id": "2026-12-20-1200-tiktok",
@@ -1391,10 +1386,14 @@
    "platform": "YouTube",
    "video": "United 173",
    "title": "He Had an Hour of Fuel. He Circled for an Hour.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T16:00:00-05:00",
-   "key": "united173"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/9FC9VxzPjSA",
+   "when": "2026-12-20T16:01:00-05:00",
+   "key": "united173",
+   "ytId": "9FC9VxzPjSA",
+   "stayed": 29.6,
+   "avgView": 21,
+   "studioViews": 24
   },
   {
    "id": "2026-12-20-1600-tiktok",
@@ -1403,10 +1402,14 @@
    "platform": "TikTok",
    "video": "United 173",
    "title": "He Had an Hour of Fuel. He Circled for an Hour.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T16:00:00-05:00",
-   "key": "united173"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-20T16:02:00-05:00",
+   "key": "united173",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:52"
   },
   {
    "id": "2026-12-20-1600-instagram",
@@ -1415,10 +1418,11 @@
    "platform": "Instagram",
    "video": "United 173",
    "title": "He Had an Hour of Fuel. He Circled for an Hour.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T16:00:00-05:00",
-   "key": "united173"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
+   "when": "2026-12-20T16:05:00-05:00",
+   "key": "united173",
+   "views": 0
   },
   {
    "id": "2026-12-21-1200-youtube",
