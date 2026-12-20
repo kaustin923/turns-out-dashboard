@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:46:47+00:00",
+ "generatedAt": "2026-12-20T13:18:42+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 10
  },
  "checked": {
-  "TikTok": "2026-12-20T12:46:18.109Z",
-  "Instagram": "2026-12-20T12:46:26.664Z",
-  "YouTube Studio": "2026-12-20T12:01:26.394Z"
+  "TikTok": "2026-12-20T13:10:20.345Z",
+  "Instagram": "2026-12-20T13:10:29.054Z",
+  "YouTube Studio": "2026-12-20T13:10:29.278Z"
  },
  "posts": [
   {
@@ -512,9 +512,9 @@
    "when": "2026-12-16T12:01:00-05:00",
    "key": "flying-enterprise",
    "ytId": "cb_9h5cl8L0",
-   "stayed": 76.6,
+   "stayed": 60.5,
    "avgView": 38,
-   "studioViews": null
+   "studioViews": 1400
   },
   {
    "id": "2026-12-16-1600-tiktok",
@@ -552,9 +552,9 @@
    "when": "2026-12-16T19:31:00-05:00",
    "key": "larchmont",
    "ytId": "22H6JCDUJ4s",
-   "stayed": 60.5,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 60.6,
+   "avgView": 75,
+   "studioViews": 1300
   },
   {
    "id": "2026-12-16-1930-tiktok",
@@ -592,9 +592,9 @@
    "when": "2026-12-17T08:01:00-05:00",
    "key": "buffalo-creek",
    "ytId": "5ag-TRI5zBE",
-   "stayed": 60.6,
+   "stayed": 60.4,
    "avgView": 41,
-   "studioViews": null
+   "studioViews": 1300
   },
   {
    "id": "2026-12-17-0800-instagram",
@@ -606,8 +606,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhDPUl4AB_k/",
    "when": "2026-12-17T08:04:00-05:00",
-   "key": "buffalo-creek",
-   "views": 451
+   "key": "buffalo-creek"
   },
   {
    "id": "2026-12-17-1200-youtube",
@@ -703,7 +702,7 @@
    "when": "2026-12-17T19:31:00-05:00",
    "key": "sampoong",
    "ytId": "wL0WUINALq0",
-   "stayed": 57.5,
+   "stayed": 57.6,
    "avgView": 27,
    "studioViews": 1300
   },
@@ -1031,7 +1030,7 @@
    "when": "2026-12-18T19:31:00-05:00",
    "key": "elm",
    "ytId": "WEyS0uAFukw",
-   "stayed": 63.5,
+   "stayed": 63.6,
    "avgView": 24,
    "studioViews": 1300
   },
@@ -1045,11 +1044,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-18T19:37:00-05:00",
-   "key": "elm",
-   "views": 90,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:45"
+   "key": "elm"
   },
   {
    "id": "2026-12-18-1930-instagram",
@@ -1107,7 +1102,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhIZiwoALnr/",
    "when": "2026-12-19T08:10:00-05:00",
    "key": "mann-gulch",
-   "views": 594
+   "views": 598
   },
   {
    "id": "2026-12-19-1600-youtube",
@@ -1121,9 +1116,9 @@
    "when": "2026-12-19T16:01:00-05:00",
    "key": "wellington",
    "ytId": "fMKCKv8mbOQ",
-   "stayed": 48.2,
+   "stayed": 33.5,
    "avgView": 23,
-   "studioViews": null
+   "studioViews": 133
   },
   {
    "id": "2026-12-19-1600-tiktok",
@@ -1213,7 +1208,7 @@
    "ytId": "6iOpKooe410",
    "stayed": 47.5,
    "avgView": 24,
-   "studioViews": 464
+   "studioViews": 466
   },
   {
    "id": "2026-12-19-1930-tiktok",
@@ -1275,10 +1270,14 @@
    "platform": "YouTube",
    "video": "Lac-Megantic runaway train",
    "title": "They Put Out the Fire. Then the Train Rolled.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T08:00:00-05:00",
-   "key": "megantic"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/flB4S64jaUI",
+   "when": "2026-12-20T08:01:00-05:00",
+   "key": "megantic",
+   "ytId": "flB4S64jaUI",
+   "stayed": 34.8,
+   "avgView": 28,
+   "studioViews": 27
   },
   {
    "id": "2026-12-20-0800-tiktok",
@@ -1287,10 +1286,14 @@
    "platform": "TikTok",
    "video": "Lac-Megantic runaway train",
    "title": "They Put Out the Fire. Then the Train Rolled.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T08:00:00-05:00",
-   "key": "megantic"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-20T08:07:00-05:00",
+   "key": "megantic",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:55"
   },
   {
    "id": "2026-12-20-0800-instagram",
@@ -1299,10 +1302,11 @@
    "platform": "Instagram",
    "video": "Lac-Megantic runaway train",
    "title": "They Put Out the Fire. Then the Train Rolled.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T08:00:00-05:00",
-   "key": "megantic"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhK-V3bA_4-/",
+   "when": "2026-12-20T08:10:00-05:00",
+   "key": "megantic",
+   "views": 0
   },
   {
    "id": "2026-12-20-1200-youtube",
