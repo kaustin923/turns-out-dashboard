@@ -623,3 +623,42 @@ table.dt .z { color: var(--muted); }
 @media (max-width: 920px) { #mn-cards { grid-template-columns: minmax(0, 1fr); } #mn-cards.one .mplats { grid-template-columns: minmax(0, 1fr); } }
 .mh-s { display: none; }
 @media (max-width: 640px) { .mh-l { display: none; } .mh-s { display: inline; } .mcell { min-width: 0; } .mcell small { display: none; } .mcell b { font-size: 16px; } .mtable td.t { min-width: 0; font-size: 13px; } .mtable td, .mtable th { padding-right: 10px; } }
+
+/* Build 26: the Account / Platform switch beside a chart's legend; on Monetization the info panels, ticks and the by-platform cards */
+.legrow { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px 12px; margin-bottom: 10px; }
+.legrow .legend { margin-bottom: 0; padding-top: 3px; }
+.splitseg { flex: none; }
+.seg.mini { padding: 2px; }
+.seg.mini button { padding: 3px 9px; font-size: 12px; }
+.split .to { background: var(--to); } .split .obh { background: var(--obh); } .split .dih { background: var(--dih); }
+.mtool { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; color: var(--fg-2); }
+.mtool[hidden] { display: none; }
+.mtable th a, .mtable td.t a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+.mtable th a:hover, .mtable td.t a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.mtable td.t a .chev { width: 13px; height: 13px; fill: none; stroke: var(--muted); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.ibtn { border: 0; background: none; padding: 2px; margin-left: 4px; border-radius: 50%; cursor: pointer; color: var(--muted); line-height: 0; vertical-align: -4px; }
+.ibtn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.ibtn:hover, .ibtn[aria-expanded="true"] { color: var(--fg); background: var(--panel-2); }
+.mplat-head .ibtn { margin-left: auto; }
+.minfo { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 14px; margin: 10px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; font-size: 13px; }
+.minfo dt { font-weight: 700; color: var(--fg-2); white-space: nowrap; }
+.minfo dt.h { color: var(--fg); display: inline-flex; align-items: center; gap: 6px; }
+.minfo dd { margin: 0; color: var(--fg); }
+.mplat > .minfo { margin: 0; }
+.mtick { width: 16px; height: 16px; flex: none; vertical-align: -3px; margin-right: 6px; }
+.mtick circle { fill: var(--good); } .mtick path { fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.mtodo { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--axis); box-sizing: border-box; vertical-align: -2px; margin: 0 7px 0 1px; }
+.mcell b .mtick, .mprog-head b .mtick { width: 18px; height: 18px; }
+.mprog-head b { display: inline-flex; align-items: center; }
+.mrule { font-size: 12.5px; color: var(--fg-2); margin: 10px 0 0; }
+.mrule b { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-right: 6px; }
+.mreq.alt .row { color: var(--fg-2); }
+.mreq.alt .mpace { margin-left: 0; }
+.mor { font-style: normal; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 7px 0 1px; }
+.chname .mplat-head .ico { width: 26px; height: 26px; border-radius: 7px; }
+.chname .mplat-head .ico svg { width: 15px; height: 15px; }
+#mn-cards.pl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#mn-cards.one, #mn-cards.pl.one { grid-template-columns: minmax(0, 1fr); }
+#mn-cards.one .mplats { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px 24px; }
+@media (max-width: 920px) { #mn-cards.pl { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .mtable th .ibtn { margin-left: 0; } .minfo { grid-template-columns: minmax(0, 1fr); gap: 2px; } .minfo dd { margin-bottom: 6px; } .minfo dd.h { display: none; } }

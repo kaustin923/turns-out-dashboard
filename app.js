@@ -446,7 +446,7 @@
 
   // views gained per day (per hour today), stacked by channel, or by platform when one channel is picked
   function growth() {
-    const r = state.an.r, cs = scopeChs(), pls = selPls(), rows = periods('views', r, 'day', cs, pls), byCh = cs.length > 1;
+    const r = state.an.r, cs = scopeChs(), pls = selPls(), rows = periods('views', r, 'day', cs, pls), byCh = eff('growth', cs, pls) === 'ch';
     const parts = byCh ? cs.map((c) => [CC[c], c, NAMES[c]]) : pls.map((p) => [PC[p], p]);
     $('#ov-growth-title').textContent = r === 'today' ? 'Views by hour' : 'Views by day';
     $('#ov-growth-head').innerHTML = `<b>${signed(rows.reduce((s, x) => s + x.total, 0))}</b>views`;
@@ -454,15 +454,18 @@
     vbars($('#ov-growth'), rows.map((x) => { const y = { ...x, by: byCh ? x.ch : x.by }; return { ...y, tip: ptip(y, parts) }; }), { parts, aria: 'Views gained per period', empty: 'No readings for this range yet.' });
   }
 
-  function platformSplit() {
-    const r = state.an.r; legend($('#ov-split-legend'), plsFor().map((p) => [PC[p], p]));
-    $('#ov-split').innerHTML = scopeChs().map((c) => {
-      const pls = plOf(c), G = gained('views', r, [c], pls), by = Object.fromEntries(pls.map((p) => [p, Math.max(0, G.by[p] || 0)])), tot = pls.reduce((s, p) => s + by[p], 0);
-      if (!tot) return `<div class="splitrow"><div class="head"><span><span class="dot ${CC[c]}"></span>${NAMES[c]}</span></div><p class="empty">No views in this range.</p></div>`;
-      return `<div class="splitrow"><div class="head"><span><span class="dot ${CC[c]}"></span>${NAMES[c]}</span><span>${signed(tot)}</span></div>
-        <div class="split">${pls.filter((p) => by[p]).map((p) => `<span class="${PC[p]}" style="width:${100 * by[p] / tot}%" data-tip="${tipId(`<b>${NAMES[c]}</b>${trow(PC[p], p, fmt(by[p]) + ` (${Math.round(100 * by[p] / tot)}%)`)}`)}"></span>`).join('')}</div>
-        <div class="splitlab">${pls.map((p) => `<a href="${esc(link('analytics', { p, f: 'platforms' }, c))}"><span class="dot ${PC[p]}"></span>${p} ${fmt(by[p])} · ${Math.round(100 * by[p] / tot)}%</a>`).join('')}</div></div>`;
-    }).join('');
+  function platformSplit() {   // one row an account with its platforms as the segments, or one row a platform with the accounts
+    const r = state.an.r, cs = scopeChs(), byCh = cs.length < 2 || state.sp.split !== 'pl';
+    $('#ov-split-title').textContent = byCh ? 'Views by account' : 'Views by platform';
+    legend($('#ov-split-legend'), byCh ? plsFor().map((p) => [PC[p], p]) : cs.map((c) => [CC[c], NAMES[c]]));
+    const row = (dot, name, items) => { const tot = items.reduce((s, x) => s + x.v, 0);
+      if (!tot) return `<div class="splitrow"><div class="head"><span><span class="dot ${dot}"></span>${name}</span></div><p class="empty">No views in this range.</p></div>`;
+      return `<div class="splitrow"><div class="head"><span><span class="dot ${dot}"></span>${name}</span><span>${signed(tot)}</span></div>
+        <div class="split">${items.filter((x) => x.v).map((x) => `<span class="${x.cls}" style="width:${100 * x.v / tot}%" data-tip="${tipId(`<b>${name}</b>${trow(x.cls, x.name, fmt(x.v) + ` (${Math.round(100 * x.v / tot)}%)`)}`)}"></span>`).join('')}</div>
+        <div class="splitlab">${items.map((x) => `<a href="${esc(x.href)}"><span class="dot ${x.cls}"></span>${x.name} ${fmt(x.v)} · ${Math.round(100 * x.v / tot)}%</a>`).join('')}</div></div>`; };
+    $('#ov-split').innerHTML = byCh
+      ? cs.map((c) => { const pls = plOf(c), G = gained('views', r, [c], pls); return row(CC[c], NAMES[c], pls.map((p) => ({ cls: PC[p], name: p, v: Math.max(0, G.by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) }))); }).join('')
+      : plsFor().map((p) => row(PC[p], p, cs.filter((c) => plOf(c).includes(p)).map((c) => ({ cls: CC[c], name: NAMES[c], v: Math.max(0, gained('views', r, [c], [p]).by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) })))).join('');
   }
 
   // ---------- Videos ----------
@@ -500,7 +503,9 @@
   function renderAnalytics() {
     const q = state.an, r = q.r, all = r === 'all', cs = scopeChs(), pls = selPls(), parts = pls.map((p) => [PC[p], p]), start = rangeStart(r);
     const vs = vids().filter((v) => pls.some((p) => v[p])), org = vs.filter((v) => !v.paid), per = r === 'today' ? 'by hour' : q.g === 'week' ? 'by week' : 'by day';
-    $$('#tab-analytics .plat-legend').forEach((e) => legend(e, pls.map((p) => [PC[p], p])));
+    const cparts0 = cs.map((c) => [CC[c], c, NAMES[c]]), vch = q.g !== 'video' && eff('views', cs, pls) === 'ch', lch = q.g !== 'video' && eff('likes', cs, pls) === 'ch', fch = eff('followers', cs, pls) === 'ch';
+    legend($('#an-card-views .legend'), (vch ? cparts0 : parts).map(([cls, k, name]) => [cls, name || k])); legend($('#an-card-likes .legend'), (lch ? cparts0 : parts).map(([cls, k, name]) => [cls, name || k]));
+    if (q.g === 'video') $$('#an-card-views .splitseg, #an-card-likes .splitseg').forEach((e) => { e.hidden = true; });   // by video the bars are always split by platform
     const head = (id, title, n, unit) => { $(`#an-${id}-title`).textContent = title; $(`#an-${id}-head`).innerHTML = `<b>${n}</b>${unit}`; };
     // --- views and likes ---
     if (q.g === 'video') {
@@ -514,9 +519,9 @@
     } else {
       const vr = periods('views', r, q.g, cs, pls), lr = periods('likes', r, q.g, cs, pls);
       head('views', `Views ${per}`, signed(vr.reduce((s, x) => s + x.total, 0)), 'views');
-      vbars($('#an-views'), vr.map((x) => ({ ...x, tip: ptip(x, parts) })), { parts, aria: 'Views gained per period', empty: 'No readings for this range yet.' });
+      vbars($('#an-views'), vr.map((x) => { const y = vch ? { ...x, by: x.ch } : x; return { ...y, tip: ptip(y, vch ? cparts0 : parts) }; }), { parts: vch ? cparts0 : parts, aria: 'Views gained per period', empty: 'No readings for this range yet.' });
       head('likes', `Likes ${per}`, signed(lr.reduce((s, x) => s + x.total, 0)), 'likes');
-      vbars($('#an-likes'), lr.map((x) => ({ ...x, tip: ptip(x, parts) })), { parts, aria: 'Likes gained per period', empty: 'No likes readings for this range yet.' });
+      vbars($('#an-likes'), lr.map((x) => { const y = lch ? { ...x, by: x.ch } : x; return { ...y, tip: ptip(y, lch ? cparts0 : parts) }; }), { parts: lch ? cparts0 : parts, aria: 'Likes gained per period', empty: 'No likes readings for this range yet.' });
     }
     // --- the same numbers as a table: one row per hour, day or week, newest first ---
     $('#an-card-days').hidden = q.g === 'video';
@@ -543,12 +548,14 @@
     }
     // --- followers: the day's last reading for older days, every reading for the days the Mac still holds ---
     const F = gained('followers', r, cs, pls), Fn = all ? F : gained('followers', 'all', cs, pls), h0 = (state.a.history || []).length ? dkey(state.a.history[0].t) : '9999-99-99';
-    const fpts = (p) => [
-      ...(state.a.daily || []).filter((e) => e.day >= start && e.day < h0).map((e) => { let s = null; for (const c of cs) { const x = (((e.last || {})[c] || {}).followers || {})[p]; if (x != null) s = (s || 0) + x; } return s == null ? null : [+new Date(e.lastT), s]; }).filter(Boolean),
-      ...series('followers', cs, [p]).filter((x) => dkey(x.t) >= start && x.by[p] != null).map((x) => [x.t, x.by[p]])];
+    const fpts = (cs2, ps) => {   // the followers of these accounts on these platforms, added up, at every reading
+      const add = (get) => { let s = null; for (const p of ps) { const x = get(p); if (x != null) s = (s || 0) + x; } return s; };
+      return [...(state.a.daily || []).filter((e) => e.day >= start && e.day < h0).map((e) => { const s = add((p) => { let t = null; for (const c of cs2) { const x = (((e.last || {})[c] || {}).followers || {})[p]; if (x != null) t = (t || 0) + x; } return t; }); return s == null ? null : [+new Date(e.lastT), s]; }).filter(Boolean),
+        ...series('followers', cs2, ps).filter((x) => dkey(x.t) >= start).map((x) => { const s = add((p) => x.by[p]); return s == null ? null : [x.t, s]; }).filter(Boolean)];
+    };
     $('#an-followers-head').innerHTML = `<b>${fmt(Fn.total)}</b>${all ? 'followers' : signed(F.total) + ' ' + rangeWord(r)}`;
-    lineChart($('#an-followers'), pls.map((p) => ({ name: p, cls: PC[p], pts: fpts(p) })).filter((s) => s.pts.length), { endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Followers over time', empty: 'No follower readings for this range yet.' });
-    legend($('#an-followers-legend'), pls.map((p) => [PC[p], p, true]));
+    lineChart($('#an-followers'), (fch ? cs.map((c) => ({ name: NAMES[c], cls: CC[c], pts: fpts([c], pls) })) : pls.map((p) => ({ name: p, cls: PC[p], pts: fpts(cs, [p]) }))).filter((s) => s.pts.length), { endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Followers over time', empty: 'No follower readings for this range yet.' });
+    legend($('#an-followers-legend'), fch ? cs.map((c) => [CC[c], NAMES[c], true]) : pls.map((p) => [PC[p], p, true]));
     // --- every video, the platforms, then the sections ---
     state.tvs = vs; videoTable();
     const prow = (name, dot, c2, foot) => { const V = gained('views', r, c2, pls), L = gained('likes', r, c2, pls), Fo = gained('followers', 'all', c2, pls), Fg = gained('followers', r, c2, pls), n = vs.filter((v) => c2.includes(v.channel) && v.day >= start).length;
@@ -673,21 +680,23 @@
   // ---------- Monetization ----------
   // What each platform asks before it pays, and how far each account is. The thresholds were read on MONEY_READ (the Social repo's
   // notes/monetization-2026-12-21.md has the sources); "official: false" marks a figure only third-party pages gave. A requirement is
-  // followers now (f), views gained in the last N days (v) or videos posted in the last N days (n). The counts are public views:
-  // the platforms count only "qualified" views, so every views bar is an upper bound.
+  // followers now (f), views gained in the last N days (v), videos posted in the last N days (n) or a number the public counts
+  // cannot show (x); "or: true" makes it an alternative to the one before it. The counts are public views: the platforms count
+  // only "qualified" views, so every views bar is an upper bound.
   const MONEY_READ = '2026-12-21';
   const MONEY = {
     YouTube: [
-      { name: 'Partner Program', pays: 'Share of Shorts ad revenue', src: 'https://support.google.com/youtube/answer/72851', main: true,
-        reqs: [{ k: 'f', label: 'Subscribers', sl: 'subscribers', need: 1000 }, { k: 'v', days: 90, label: 'Shorts views, last 90 days', sl: 'Shorts views', need: 10e6 }],
-        also: 'Applying from Feb 1, 2027 needs 20M Shorts views. No strikes, 2-step verification, AdSense. Review takes about a month.' },
-      { name: 'Fan funding tier', pays: 'Memberships, Super Thanks, Shopping. No ad revenue', src: 'https://support.google.com/youtube/answer/13429240',
-        reqs: [{ k: 'f', label: 'Subscribers', sl: 'subscribers', need: 500 }, { k: 'v', days: 90, label: 'Shorts views, last 90 days', sl: 'Shorts views', need: 3e6 }, { k: 'n', days: 90, label: 'Public uploads, last 90 days', sl: 'uploads', need: 3 }] },
+      { name: 'Partner Program', pays: 'Share of Shorts ad revenue', src: 'https://support.google.com/youtube/answer/72851', main: true, rule: 'subscribers, plus one of the two view rules',
+        reqs: [{ k: 'f', label: 'Subscribers', sl: 'subscribers', need: 1000 }, { k: 'v', days: 90, label: 'Shorts views, last 90 days', sl: 'Shorts views', need: 10e6 }, { k: 'x', or: true, label: 'Watch hours on long videos, last 12 months', need: 4000, why: 'Shorts do not count toward these' }],
+        then: 'apply in YouTube Studio. The review takes about a month.', also: 'Applying from Feb 1, 2027 needs 20M Shorts views. No strikes, 2-step verification, AdSense.' },
+      { name: 'Fan funding tier', pays: 'Memberships, Super Thanks, Shopping. No ad revenue', src: 'https://support.google.com/youtube/answer/13429240', rule: 'subscribers and uploads, plus one of the two view rules',
+        reqs: [{ k: 'f', label: 'Subscribers', sl: 'subscribers', need: 500 }, { k: 'n', days: 90, label: 'Public uploads, last 90 days', sl: 'uploads', need: 3 }, { k: 'v', days: 90, label: 'Shorts views, last 90 days', sl: 'Shorts views', need: 3e6 }, { k: 'x', or: true, label: 'Watch hours on long videos, last 12 months', need: 3000, why: 'Shorts do not count toward these' }],
+        then: 'apply in YouTube Studio.' },
     ],
     TikTok: [
       { name: 'Creator Rewards', pays: 'Per qualified view, only on videos over 1 minute', src: 'https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program', main: true,
         reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 10000 }, { k: 'v', days: 30, label: 'Views, last 30 days', sl: 'views', need: 100000 }, { k: 'n', days: 30, minS: 61, label: 'Videos over 1 minute, last 30 days', sl: 'videos over 1 minute', need: 1 }],
-        also: 'Age 18+, personal account. Apply in the app.' },
+        then: 'apply in the TikTok app. Only videos posted after joining earn.', also: 'Age 18+, personal account.' },
       { name: 'LIVE subscription and gifts', pays: 'Live streams only', src: 'https://newsroom.tiktok.com/new-ways-for-creators-to-build-their-community-and-be-rewarded-with-live-subscription', official: false,
         reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 1000 }] },
     ],
@@ -704,9 +713,29 @@
       { name: 'Creator Fast Track', pays: '$1,000 a month for three months', src: 'https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/', reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 100000 }] },
     ],
   };
+  // behind each platform's info button: how it pays, what has to be true, what to do then, and what our bars cannot see
+  const MINFO = {
+    YouTube: [['Pays', 'A share of the ad money from the Shorts feed, pooled and split by views. Also Premium and memberships.'],
+      ['Needs', '1,000 subscribers, plus one of two: 10M Shorts views in 90 days, or 4,000 watch hours on long videos in 12 months. Shorts watch time does not count toward the hours.'],
+      ['Then', 'Apply in YouTube Studio. YouTube reviews the whole channel, in about a month. A rejected channel can apply again after 30 days.'],
+      ['Feb 1, 2027', 'New applicants need 20M Shorts views or 8,000 hours. Members keep Shorts ad pay only while they hold 10M Shorts views per 90 days.'],
+      ['Counts', 'Public Shorts watched in the Shorts feed. Our bar uses all public views, so it reads high.'],
+      ['Watch for', 'Mass-produced or template AI videos are not eligible. Made-for-kids videos can get limited or no ads.']],
+    TikTok: [['Pays', 'Creator Rewards pays per qualified view, only on videos over 1 minute posted after joining. TikTok publishes no rate; third-party pages say $0.40 to $1.00 per 1,000.'],
+      ['Needs', 'All of: 10,000 followers, 100,000 views in the last 30 days, age 18+, a personal account in good standing.'],
+      ['Then', 'Apply in the TikTok app.'],
+      ['Counts', 'Qualified views are For You views that pass a watch-time bar TikTok does not publish. Our bar uses all views.']],
+    Instagram: [['Pays', 'No open ad revenue share on Reels. Gifts: viewers send Stars on a reel. Subscriptions: followers pay monthly. Bonuses: invite only.'],
+      ['Needs', 'Gifts: 500 followers. Subscriptions: 10,000 followers. Both: a professional account and age 18+.'],
+      ['Source', "These figures are from third-party pages; Instagram's help pages did not load on Dec 21."]],
+    Facebook: [['Pays', 'Content Monetization pays per qualified view on reels, photos and text posts.'],
+      ['Needs', "An invitation. No threshold is published. The interest form is in each Page's Professional dashboard, under Monetization."],
+      ['Also open', 'Stars: 500 followers held 30 days in a row (third-party figure). Creator Fast Track: $1,000 a month for three months at 100,000 followers, for creators new to Facebook.']],
+  };
   const sinceKey = (days) => addDays(todayKey(), 1 - days);
   function moneyReq(c, pl, q) {   // one requirement for one account: the value now, the share done, and the pace line under the bar
     let val = null, pace = '';
+    if (q.k === 'x') return { ...q, val: null, done: null, pace: q.why || '' };
     if (q.k === 'n') val = vids(c).filter((v) => v[pl] && !v.paid && v.day >= sinceKey(q.days) && (!q.minS || (v.lengthS || 0) >= q.minS)).length;
     else {
       const metric = q.k === 'f' ? 'followers' : 'views', now = lastOf(metric, c), base = q.k === 'v' ? lastOf(metric, c, sinceKey(q.days)) : null;
@@ -722,32 +751,59 @@
   }
   const big = (n) => n >= 1e6 ? short(n) : fmt(n);   // a threshold: 10M, but 10,000 in full
   const pct = (x) => x == null ? '–' : x >= 1 ? 'Met' : x >= 0.1 ? Math.round(100 * x) + '%' : x >= 0.001 ? (100 * x).toFixed(1) + '%' : x > 0 ? '<0.1%' : '0%';
-  function moneyProg(c, pl, g) {   // a program for one account: every requirement, and the one furthest from done sets the program's share
-    const reqs = g.reqs.map((q) => moneyReq(c, pl, q)), known = reqs.filter((q) => q.done != null), limit = known.slice().sort((a, b) => a.done - b.done)[0] || null;
-    return { ...g, reqs, limit, done: limit ? limit.done : null };
+  function moneyProg(c, pl, g) {   // a program for one account. Alternatives count as their best one; the requirement furthest from done sets the program's share
+    const reqs = g.reqs.map((q) => moneyReq(c, pl, q)), groups = [];
+    for (const q of reqs) { if (q.or && groups.length) groups[groups.length - 1].push(q); else groups.push([q]); }
+    const best = groups.map((gr) => gr.filter((q) => q.done != null).sort((a, b) => b.done - a.done)[0]).filter(Boolean), limit = best.slice().sort((a, b) => a.done - b.done)[0] || null;
+    return { ...g, reqs, limit, done: limit ? limit.done : null, met: !g.invite && !!limit && limit.done >= 1 };
   }
   const meter = (cls, x) => `<div class="meter"><span class="${cls}" style="width:${Math.max(0, Math.min(100, 100 * (x || 0)))}%"></span></div>`;
+  const TICK = '<svg class="mtick" viewBox="0 0 24 24" role="img" aria-label="Met"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.3 3.3L17 9"/></svg>', TODO = '<span class="mtodo" aria-hidden="true"></span>';
+  const IBTN = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.2v.6"/></svg>';
+  const openInfo = new Set();   // the info panels left open: "t|YouTube" under the table, "<channel>|<platform>" in a card
   function renderMoney() {
-    const cs = scopeChs(), cells = [];
-    const mainOf = (c, pl) => { const g = MONEY[pl].find((x) => x.main); return moneyProg(c, pl, g); };
-    // the table: one row an account, one column a platform, each cell the platform's first open program
-    const pcols = selPls();
-    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span></th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(link('money', {}, c))}" style="color:inherit;text-decoration:none"><span class="dot ${CC[c]}"></span> ${NAMES[c]}</a></td>${pcols.map((pl) => {
+    const cs = scopeChs(), pcols = selPls(), cells = [], both = cs.length > 1 && pcols.length > 1;
+    const group = both ? (state.sp.money === 'pl' ? 'pl' : 'ch') : pcols.length < 2 && cs.length > 1 ? 'pl' : 'ch';   // one card an account, or one card a platform
+    const ibtn = (key, pl) => `<button type="button" class="ibtn" data-info="${key}" aria-expanded="${openInfo.has(key)}" aria-label="How ${pl} pays" title="How ${pl} pays">${IBTN}</button>`;
+    const info = (key, pl, title) => openInfo.has(key) ? `<dl class="minfo">${title ? `<dt class="h"><span class="dot ${PC[pl]}"></span> ${pl}</dt><dd class="h"></dd>` : ''}${MINFO[pl].map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : '';
+    // the table: one row an account, one column a platform, each cell the platform's first open program. A name narrows the tab to it.
+    const chLink = (c) => link('money', {}, state.ch === c ? 'all' : c), plLink = (pl) => link('money', { p: state.an.p === pl ? 'all' : pl });
+    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th><a href="${esc(plLink(pl))}" title="${state.an.p === pl ? 'Show every platform' : 'Show only ' + pl}"><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span></a>${ibtn('t|' + pl, pl)}</th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(chLink(c))}" title="${state.ch === c ? 'Show every account' : 'Show only ' + NAMES[c]}"><span class="dot ${CC[c]}"></span> ${innerWidth < 640 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'Kids' }[c] : NAMES[c]}${CHEV}</a></td>${pcols.map((pl) => {
       if (!plOf(c).includes(pl)) return '<td>–</td>';
-      const g = mainOf(c, pl); cells.push({ c, pl, g });
-      return `<td><span class="mcell"><b>${pct(g.done)}</b>${meter(PC[pl], g.done)}<small>${g.limit ? `${fmt(g.limit.val)} of ${big(g.limit.need)} ${esc(g.limit.sl)}` : ''}</small></span></td>`;
-    }).join('')}</tr>`).join('')}</tbody></table><p class="malso">Rules read ${esc(tfmt(MONEY_READ + 'T12:00', { month: 'short', day: 'numeric', year: 'numeric' }))}. Platforms count only qualified views, so a views bar is an upper bound.</p>`;
+      const g = moneyProg(c, pl, MONEY[pl].find((x) => x.main)); cells.push({ c, pl, g });
+      return `<td><span class="mcell"><b>${g.met ? TICK + 'Ready' : pct(g.done)}</b>${meter(PC[pl], g.done)}<small>${g.limit ? `${fmt(g.limit.val)} of ${big(g.limit.need)} ${esc(g.limit.sl)}` : ''}</small></span></td>`;
+    }).join('')}</tr>`).join('')}</tbody></table>${pcols.map((pl) => info('t|' + pl, pl, true)).join('')}<p class="malso">Rules read ${esc(tfmt(MONEY_READ + 'T12:00', { month: 'short', day: 'numeric', year: 'numeric' }))}. Platforms count only qualified views, so a views bar is an upper bound.</p>`;
     const best = cells.filter((x) => x.g.done != null).sort((a, b) => b.g.done - a.g.done)[0];
     $('#mn-head').innerHTML = best ? `<b>${pct(best.g.done)}</b>closest: ${NAMES[best.c]} on ${best.pl}` : '';
-    // the cards: every program on every platform for each account
-    const box = $('#mn-cards'); box.classList.toggle('one', cs.length === 1);
-    box.innerHTML = cs.map((c) => `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2>${c === 'kids' ? '<p class="angle">Made for kids on YouTube: limited or no ads</p>' : ''}</div>
-      <div class="mplats">${selPls(c).filter((pl) => plOf(c).includes(pl)).map((pl) => `<div class="mplat"><div class="mplat-head"><span class="ico ${PC[pl]}">${ICON[pl]}</span>${pl}<span class="angle">${esc(HANDLE[c][pl])}</span></div>
-        ${MONEY[pl].map((g0) => { const g = moneyProg(c, pl, g0);
-          return `<div class="mprog"><div class="mprog-head"><a href="${esc(g.src)}" target="_blank" rel="noopener" title="Open the platform's page">${esc(g.name)}${g.invite ? '<span class="tag">Invite only</span>' : ''}${g.official === false ? '<span class="tag" title="The platform&#39;s own page did not load; this figure is from third-party pages">Unofficial figure</span>' : ''}</a><b>${g.invite ? '' : pct(g.done)}</b></div><p class="mpays">${esc(g.pays)}</p>
-            ${g.reqs.map((q) => `<div class="mreq"><div class="row"><span>${esc(q.label)}</span><span>${fmt(q.val)} / ${big(q.need)}</span></div>${meter(PC[pl], q.done)}${q.pace ? `<div class="mpace">${esc(q.pace)}</div>` : ''}</div>`).join('')}
-            ${g.also ? `<p class="malso">${esc(g.also)}</p>` : ''}</div>`; }).join('')}</div>`).join('')}</div></section>`).join('');
+    $('#mn-tool').hidden = !both;
+    // a program: what it pays, what has to be true (each line ticked when it is), and what to do once it all is
+    const progs = (c, pl) => MONEY[pl].map((g0) => { const g = moneyProg(c, pl, g0), n = g.reqs.filter((q) => !q.or).length;
+      return `<div class="mprog${g.met ? ' met' : ''}"><div class="mprog-head"><a href="${esc(g.src)}" target="_blank" rel="noopener" title="Open the platform's page">${esc(g.name)}${g.invite ? '<span class="tag">Invite only</span>' : ''}${g.official === false ? '<span class="tag" title="The platform&#39;s own page did not load; this figure is from third-party pages">Unofficial figure</span>' : ''}</a><b>${g.invite ? '' : g.met ? TICK + 'Ready to apply' : pct(g.done)}</b></div><p class="mpays">${esc(g.pays)}</p>
+        ${g.reqs.length ? `<p class="mrule"><b>Needs</b> ${esc(g.rule || (n > 1 ? `all ${n} of these` : 'this one number'))}</p>` : ''}
+        ${g.reqs.map((q) => q.k === 'x' ? `<div class="mreq alt"><div class="row"><span><i class="mor">or</i>${esc(q.label)}</span><span>– / ${big(q.need)}</span></div><div class="mpace">${esc(q.pace)}</div></div>`
+          : `<div class="mreq"><div class="row"><span>${q.done >= 1 ? TICK : TODO}${esc(q.label)}</span><span>${fmt(q.val)} / ${big(q.need)}</span></div>${meter(PC[pl], q.done)}${q.pace ? `<div class="mpace">${esc(q.pace)}</div>` : ''}</div>`).join('')}
+        ${g.then ? `<p class="mrule"><b>Then</b> ${esc(g.then)}</p>` : ''}${g.also ? `<p class="malso">${esc(g.also)}</p>` : ''}</div>`; }).join('');
+    const kidsNote = (c, pl) => c === 'kids' && pl === 'YouTube' ? '<p class="malso">Made for kids on YouTube: limited or no ads.</p>' : '';
+    const box = $('#mn-cards'); box.classList.toggle('one', group === 'ch' ? cs.length === 1 : pcols.length === 1); box.classList.toggle('pl', group === 'pl');
+    box.innerHTML = group === 'ch'
+      ? cs.map((c) => `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2></div>
+        <div class="mplats">${pcols.filter((pl) => plOf(c).includes(pl)).map((pl) => { const key = c + '|' + pl; return `<div class="mplat"><div class="mplat-head"><span class="ico ${PC[pl]}">${ICON[pl]}</span>${pl}<span class="angle">${esc(HANDLE[c][pl])}</span>${ibtn(key, pl)}</div>${info(key, pl)}${kidsNote(c, pl)}${progs(c, pl)}</div>`; }).join('')}</div></section>`).join('')
+      : pcols.map((pl) => { const key = 'p|' + pl; return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="mplat-head"><span class="ico ${PC[pl]}">${ICON[pl]}</span></span>${pl}${ibtn(key, pl)}</h2></div>${info(key, pl)}
+        <div class="mplats">${cs.filter((c) => plOf(c).includes(pl)).map((c) => `<div class="mplat"><div class="mplat-head"><span class="dot ${CC[c]}"></span>${NAMES[c]}<span class="angle">${esc(HANDLE[c][pl])}</span></div>${kidsNote(c, pl)}${progs(c, pl)}</div>`).join('')}</div></section>`; }).join('');
   }
+  $('#tab-money').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-info]'); if (!b) return; const k = b.dataset.info; if (openInfo.has(k)) openInfo.delete(k); else openInfo.add(k); renderMoney(); const again = $(`#tab-money button[data-info="${k}"]`); if (again) again.focus(); });
+
+  // ---------- the Account / Platform switch on a chart ----------
+  // each chart remembers its own split. The switch shows only while both would draw more than one series; with one account in
+  // scope a chart falls to platforms, and with one platform picked it falls to accounts.
+  const SPLITS = { ch: 'Account', pl: 'Platform' }, SP0 = { growth: 'ch', split: 'ch', views: 'pl', likes: 'pl', followers: 'pl', money: 'ch' };
+  const eff = (id, cs = scopeChs(), pls = selPls()) => { const s = state.sp[id] === 'pl' ? 'pl' : 'ch'; return s === 'ch' && cs.length < 2 && pls.length > 1 ? 'pl' : s === 'pl' && pls.length < 2 && cs.length > 1 ? 'ch' : s; };
+  function splitSegs() {
+    const both = scopeChs().length > 1 && selPls().length > 1;
+    $$('.splitseg').forEach((el) => { const id = el.dataset.chart, cur = eff(id); el.hidden = !both;
+      el.innerHTML = both ? `<div class="seg mini" role="group" aria-label="Split by">${Object.entries(SPLITS).map(([k, l]) => `<button type="button" data-split="${id}" data-v="${k}" aria-pressed="${k === cur}">${l}</button>`).join('')}</div>` : ''; });
+  }
+  document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-split]'); if (!b) return; const id = b.dataset.split; state.sp[id] = b.dataset.v; try { localStorage.setItem('deskSp', JSON.stringify(state.sp)); } catch (e2) { /* no storage */ } draw(); const again = $(`button[data-split="${id}"][data-v="${b.dataset.v}"]`); if (again) again.focus(); });
 
   // ---------- Coming soon ----------
   function renderSoon() {
@@ -793,7 +849,7 @@
   const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
   const load = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } };
   const saveAn = () => { try { localStorage.setItem('deskAn', JSON.stringify(state.an)); localStorage.setItem('deskVq', JSON.stringify(state.vq)); } catch (e) { /* no storage */ } };
-  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0);
+  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0); state.sp = load('deskSp', SP0);
   if (!RANGES[state.an.r]) state.an.r = 'all'; if (!GROUPS[state.an.g]) state.an.g = 'day'; if (state.an.p !== 'all' && !PL.includes(state.an.p)) state.an.p = 'all';
   state.an.o = (Array.isArray(state.an.o) ? state.an.o : []).filter((x) => SECTIONS.includes(x));
   function parseHash() {
@@ -852,7 +908,7 @@
     try { localStorage.setItem('desk', JSON.stringify({ tab: state.tab === 'video' ? 'videos' : state.tab, ch: state.ch })); } catch (e) { /* no storage */ }
     draw();
   }
-  function draw() { if (!state.a) return; tips = []; hideTip(); try { RENDER[state.tab](); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
+  function draw() { if (!state.a) return; tips = []; hideTip(); try { splitSegs(); RENDER[state.tab](); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
   let depth = 0;   // in-page steps taken, so Back can use the browser's history
   addEventListener('hashchange', () => { const p = parseHash(); if (!p) return; depth++; const moved = p.tab !== state.tab || p.tab === 'video' || (p.q && p.q.f); take(p); apply(); if (moved && !state.focus) scrollTo(0, 0); });
   document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-back]'); if (b && depth > 0) { e.preventDefault(); history.back(); } });
@@ -861,7 +917,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 25;
+  const BUILD = 26;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
