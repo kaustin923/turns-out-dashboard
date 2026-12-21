@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:10:13+00:00",
+ "generatedAt": "2026-12-21T00:36:03+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 13
  },
  "checked": {
-  "TikTok": "2026-12-21T00:01:18.395Z",
-  "Instagram": "2026-12-21T00:01:26.916Z",
+  "TikTok": "2026-12-21T00:35:27.521Z",
+  "Instagram": "2026-12-21T00:35:35.917Z",
   "YouTube Studio": "2026-12-21T00:01:27.244Z"
  },
  "posts": [
@@ -726,8 +726,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhEeYrDA5IU/",
    "when": "2026-12-17T19:35:00-05:00",
-   "key": "sampoong",
-   "views": 86
+   "key": "sampoong"
   },
   {
    "id": "2026-12-24-1200-youtube",
@@ -1165,11 +1164,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-19T12:02:00-05:00",
-   "key": "st-francis",
-   "views": 107,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:49"
+   "key": "st-francis"
   },
   {
    "id": "2026-12-19-1200-instagram",
@@ -1350,10 +1345,14 @@
    "platform": "YouTube",
    "video": "Oppau explosion",
    "title": "20,000 Safe Blasts. Then They Changed One Thing.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T19:30:00-05:00",
-   "key": "oppau"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/nf6SemRVtzk",
+   "when": "2026-12-20T19:31:00-05:00",
+   "key": "oppau",
+   "ytId": "nf6SemRVtzk",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-20-1930-tiktok",
@@ -1362,10 +1361,14 @@
    "platform": "TikTok",
    "video": "Oppau explosion",
    "title": "20,000 Safe Blasts. Then They Changed One Thing.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T19:30:00-05:00",
-   "key": "oppau"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-20T19:32:00-05:00",
+   "key": "oppau",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:01"
   },
   {
    "id": "2026-12-20-1930-instagram",
@@ -1374,10 +1377,11 @@
    "platform": "Instagram",
    "video": "Oppau explosion",
    "title": "20,000 Safe Blasts. Then They Changed One Thing.",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-20T19:30:00-05:00",
-   "key": "oppau"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhMMwohAXHe/",
+   "when": "2026-12-20T19:35:00-05:00",
+   "key": "oppau",
+   "views": 0
   },
   {
    "id": "2026-12-20-1600-youtube",
@@ -1422,7 +1426,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
    "when": "2026-12-20T16:05:00-05:00",
    "key": "united173",
-   "views": 303
+   "views": 340
   },
   {
    "id": "2026-12-21-1200-youtube",
