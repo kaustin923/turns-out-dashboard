@@ -708,8 +708,9 @@
     ],
     Facebook: [
       { name: 'Content Monetization', pays: 'Per qualified view on reels, photos and text', src: 'https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization', invite: true, reqs: [],
-        also: 'No published threshold. Interest form: Professional dashboard, Monetization.' },
-      { name: 'Stars', pays: 'Viewers send Stars', src: 'https://creators.facebook.com/tools/stars', main: true, official: false, reqs: [{ k: 'f', label: 'Followers, held 30 days', sl: 'followers', need: 500 }] },
+        also: 'No published threshold. "Notify me" was pressed on all three Pages on Dec 21, 2026: Facebook says when a Page can join.' },
+      { name: 'Stars', pays: 'Viewers send Stars, 1 cent each', src: 'https://creators.facebook.com/tools/stars', main: true, reqs: [{ k: 'f', label: 'Followers, held 30 days in a row', sl: 'followers', need: 500 }], then: 'access follows within about 2 days.', also: "Read on the Page's own dashboard." },
+      { name: 'Subscriptions', pays: 'Monthly fee from followers', src: 'https://creators.facebook.com/tools/subscriptions', reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 5000 }], also: "Age 18+. Read on the Page's own dashboard." },
       { name: 'Creator Fast Track', pays: '$1,000 a month for three months', src: 'https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/', reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 100000 }] },
     ],
   };
@@ -729,8 +730,8 @@
       ['Needs', 'Gifts: 500 followers. Subscriptions: 10,000 followers. Both: a professional account and age 18+.'],
       ['Source', "These figures are from third-party pages; Instagram's help pages did not load on Dec 21."]],
     Facebook: [['Pays', 'Content Monetization pays per qualified view on reels, photos and text posts.'],
-      ['Needs', "An invitation. No threshold is published. The interest form is in each Page's Professional dashboard, under Monetization."],
-      ['Also open', 'Stars: 500 followers held 30 days in a row (third-party figure). Creator Fast Track: $1,000 a month for three months at 100,000 followers, for creators new to Facebook.']],
+      ['Needs', 'An invitation. No threshold is published. "Notify me" was pressed on each Page on Dec 21, 2026, so Facebook says when a Page can join.'],
+      ['Also open', 'Stars: 500 followers held 30 days in a row. Subscriptions: 5,000 followers. Both read on the dashboard of each Page. Creator Fast Track: $1,000 a month for three months at 100,000 followers, for creators new to Facebook.']],
   };
   const sinceKey = (days) => addDays(todayKey(), 1 - days);
   function moneyReq(c, pl, q) {   // one requirement for one account: the value now, the share done, and the pace line under the bar
@@ -917,7 +918,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 26;
+  const BUILD = 27;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
