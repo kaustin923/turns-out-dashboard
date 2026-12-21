@@ -430,23 +430,18 @@
     $('#ov-top').innerHTML = rows.length ? `<table class="dt"><thead><tr><th>Video</th>${pls.length > 1 ? pls.map((q) => `<th class="n pcol"><span class="dot ${PC[q]}"></span> ${ABBR[q]}</th>`).join('') : ''}<th class="n">${r === 'all' ? 'Views' : 'Gained'}</th><th class="n">Likes</th></tr></thead><tbody>${rows.map(({ v, g }) => `<tr><td class="t"><a href="${vhref(v)}" title="${esc(v.title)}"><span class="dot ${CC[v.channel]}"></span> ${esc(noEmoji(v.title))}</a></td>${pls.length > 1 ? pls.map((q) => `<td class="n pcol">${v[q] ? fmt(vGain(v, q, r)) : '–'}</td>`).join('') : ''}<td class="n"><b>${signed(g)}</b></td><td class="n">${fmt(likesOf(v, p === 'all' ? null : p))}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No views in this range yet.</p>';
   }
 
-  // the video that gained the most views since the end of the day before yesterday (yesterday plus today so far), with the next two
-  function spotGain(v) {
-    const s = addDays(todayKey(), -1), k = v.channel + ':' + v.key; let b = null;
-    for (const e of state.a.vdaily || []) { if (e.day >= s) break; if (e.v[k]) b = e.v[k]; }
-    const by = {}; let total = 0;
-    for (const q of PL) { const cur = (v[q] && v[q].views) || 0, g = Math.max(0, cur - ((b && b[PL.indexOf(q)]) || 0)); if (v[q]) { by[q] = g; total += g; } }
-    return { total, by };
-  }
+  // Spotlight: the top video for the filters in force (channel, range, platform). Its count is the first row of "Top videos";
+  // the picture is YouTube's own vertical still of the Short, and each platform chip opens the video there
+  const spotThumb = (v, cls) => { const id = ytId(v); return id ? `<img class="${cls}" src="https://i.ytimg.com/vi/${id}/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'">` : `<span class="${cls} nothumb"></span>`; };
   function spotlight() {
-    const rows = vids().filter((v) => !v.paid).map((v) => ({ v, g: spotGain(v) })).filter((x) => x.g.total > 0).sort((a, b) => b.g.total - a.g.total).slice(0, 3);
-    const likes = (v) => PL.reduce((s, q) => s + ((v[q] && v[q].likes) || 0), 0);
-    const split = (g) => PL.filter((q) => g.by[q]).sort((a, b) => g.by[b] - g.by[a]).map((q) => `<span class="spot-pl"><span class="dot ${PC[q]}"></span>${ABBR[q]} +${fmt(g.by[q])}</span>`).join('');
-    $('#ov-spot-head').textContent = rows.length ? 'since yesterday' : '';
-    if (!rows.length) { $('#ov-spot').innerHTML = '<p class="empty">No views counted since yesterday yet.</p>'; return; }
-    const [top, ...rest] = rows;
-    $('#ov-spot').innerHTML = `<a class="spot-top" href="${vhref(top.v)}"><span class="spot-ch"><span class="dot ${CC[top.v.channel]}"></span>${NAMES[top.v.channel]}</span><b class="spot-title">${esc(noEmoji(top.v.title))}</b><span class="spot-num">+${fmt(top.g.total)}<small> views</small></span><span class="spot-split">${split(top.g)}<span class="spot-pl">${fmt(likes(top.v))} likes</span></span></a>`
-      + (rest.length ? `<ul class="spot-rest">${rest.map(({ v, g }) => `<li><a href="${vhref(v)}"><span class="dot ${CC[v.channel]}"></span>${esc(noEmoji(v.title))}</a><span class="n">+${fmt(g.total)}</span></li>`).join('')}</ul>` : '');
+    const r = state.an.r, p = state.an.p, pls = selPls();
+    const rows = vids().filter((v) => !v.paid && pls.some((q) => v[q])).map((v) => ({ v, g: vGain(v, p, r) })).filter((x) => x.g > 0).sort((a, b) => b.g - a.g).slice(0, 3);
+    $('#ov-spot-head').textContent = rows.length ? rangeWord(r) : '';
+    if (!rows.length) { $('#ov-spot').innerHTML = '<p class="empty">No views in this range yet.</p>'; return; }
+    const [top, ...rest] = rows, v = top.v;
+    const links = PL.filter((q) => v[q] && safe(v[q].url)).map((q) => `<a class="pchip ${PC[q]}${pls.includes(q) ? '' : ' off'}" href="${esc(v[q].url)}" target="_blank" rel="noopener" title="Open on ${q}"><span class="ico">${ICON[q]}</span><b>${signed(vGain(v, q, r), r)}</b></a>`).join('');
+    $('#ov-spot').innerHTML = `<div class="spot-top"><a class="spot-pic" href="${vhref(v)}">${spotThumb(v, 'spot-img')}</a><div class="spot-body"><span class="spot-ch"><span class="dot ${CC[v.channel]}"></span>${NAMES[v.channel]}</span><a class="spot-title" href="${vhref(v)}">${esc(noEmoji(v.title))}</a><span class="spot-num">${signed(top.g, r)}<small> ${r === 'all' ? 'views' : 'views gained'}</small></span><span class="spot-meta">${fmt(likesOf(v, p === 'all' ? null : p))} likes</span><div class="spot-links">${links}</div></div></div>`
+      + (rest.length ? `<ul class="spot-rest">${rest.map(({ v: w, g }) => `<li><a href="${vhref(w)}">${spotThumb(w, 'spot-sm')}<span class="dot ${CC[w.channel]}"></span><span class="spot-rt">${esc(noEmoji(w.title))}</span></a><span class="n">${signed(g, r)}</span></li>`).join('')}</ul>` : '');
   }
 
   // views gained per day (per hour today), stacked by channel, or by platform when one channel is picked
@@ -787,7 +782,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 23;
+  const BUILD = 24;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
