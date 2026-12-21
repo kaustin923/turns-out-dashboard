@@ -566,3 +566,16 @@ table.dt .z { color: var(--muted); }
 .pchip b { font-size: 13.5px; overflow: visible; text-overflow: clip; }
 .kpi b, .kpi span { overflow: visible; }
 @media (max-width: 1040px) and (min-width: 921px) { .grid-3 > .chcard { padding: 14px 12px; } .grid-3 .chcard .kpi { padding: 7px 6px; } .grid-3 .chcard .kpi b { font-size: 16px; } .grid-3 .chcard .kpi span { font-size: 11px; } .pchip { gap: 4px; padding: 5px 2px; } .pchip .ico { width: 18px; height: 18px; } .pchip b { font-size: 12.5px; } }
+
+/* Spotlight: the video that gained the most since yesterday (build 23, in place of "Needs attention") */
+.spot-top { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border-radius: 12px; background: var(--panel-2); color: inherit; text-decoration: none; }
+.spot-ch { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.spot-title { font: 600 18px/1.25 var(--display); }
+.spot-num { font: 700 34px/1 var(--display); font-variant-numeric: tabular-nums; }
+.spot-num small { font: 500 14px var(--body, inherit); color: var(--muted); margin-left: 4px; }
+.spot-split { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.spot-pl { display: inline-flex; align-items: center; gap: 5px; }
+.spot-rest { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.spot-rest li { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.spot-rest a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.spot-rest .n { font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
