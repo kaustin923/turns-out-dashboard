@@ -588,3 +588,38 @@ table.dt .z { color: var(--muted); }
 .spot-rt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .spot-rest .n { font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
 @media (max-width: 520px) { .spot-img { width: 92px; } .spot-num { font-size: 28px; } }
+
+/* Monetization (build 25): each platform's entry requirements as meters, per account */
+.mtable td, .mtable th { padding-right: 16px; }
+.mtable td.t { min-width: 150px; }
+.mcell { display: block; min-width: 118px; color: inherit; text-decoration: none; }
+.mcell b { font: 600 20px/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.mcell small { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; white-space: nowrap; }
+.meter { height: 8px; border-radius: 4px; background: var(--panel-2); overflow: hidden; margin-top: 5px; }
+.meter span { display: block; height: 100%; border-radius: 4px; min-width: 3px; }
+.meter .yt { background: var(--yt); } .meter .tt { background: var(--tt); } .meter .ig { background: var(--ig); } .meter .fb { background: var(--fb); }
+.mplat { display: flex; flex-direction: column; gap: 10px; }
+.mplat + .mplat { border-top: 1px solid var(--line); padding-top: 14px; }
+.mplat-head { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; }
+.mplat-head .ico { width: 22px; height: 22px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; color: #fff; flex: none; }
+.mplat-head .ico svg { width: 13px; height: 13px; }
+.mplat-head .ico.yt { background: var(--yt); } .mplat-head .ico.tt { background: var(--tt); } .mplat-head .ico.ig { background: var(--ig); } .mplat-head .ico.fb { background: var(--fb); }
+.mprog { background: var(--panel-2); border-radius: 12px; padding: 12px 14px; }
+.mprog-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.mprog-head a { font-size: 14px; font-weight: 700; color: inherit; text-decoration: none; }
+.mprog-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.mprog-head b { font: 600 18px/1 var(--display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mpays { font-size: 12.5px; color: var(--muted); margin: 2px 0 0; }
+.mreq { margin-top: 10px; }
+.mreq .row { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; }
+.mreq .row span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+.mprog .meter { background: var(--panel); }
+.mpace { font-size: 12px; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; }
+.malso { font-size: 12px; color: var(--muted); margin: 10px 0 0; }
+#mn-cards.one { grid-template-columns: minmax(0, 1fr); }
+#mn-cards.one .mplats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
+#mn-cards.one .mplat + .mplat { border-top: 0; padding-top: 0; }
+.mplats { display: flex; flex-direction: column; gap: 14px; }
+@media (max-width: 920px) { #mn-cards { grid-template-columns: minmax(0, 1fr); } #mn-cards.one .mplats { grid-template-columns: minmax(0, 1fr); } }
+.mh-s { display: none; }
+@media (max-width: 640px) { .mh-l { display: none; } .mh-s { display: inline; } .mcell { min-width: 0; } .mcell small { display: none; } .mcell b { font-size: 16px; } .mtable td.t { min-width: 0; font-size: 13px; } .mtable td, .mtable th { padding-right: 10px; } }

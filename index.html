@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181510'/%3E%3Crect x='12' y='34' width='10' height='18' rx='2' fill='%23FFC93C'/%3E%3Crect x='27' y='22' width='10' height='30' rx='2' fill='%239085E9'/%3E%3Crect x='42' y='12' width='10' height='40' rx='2' fill='%23FFC93C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="site.css?v=17">
+<link rel="stylesheet" href="site.css?v=18">
 </head>
 <body>
 <div class="top" id="top">
@@ -21,6 +21,7 @@
       <a href="#overview" data-tab="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Overview</a>
       <a href="#videos" data-tab="videos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg>Videos</a>
       <a href="#analytics" data-tab="analytics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg>Analytics</a>
+      <a href="#money" data-tab="money"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M16.5 7.5c-.8-1.2-2.4-2-4.5-2-2.6 0-4.4 1.3-4.4 3.2 0 4.3 9.2 2 9.2 6.4 0 2-1.9 3.4-4.8 3.4-2.3 0-4.1-.9-4.9-2.3"/></svg><span class="long">Monetization</span><span class="short">Money</span></a>
       <a href="#soon" data-tab="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="long">Coming soon</span><span class="short">Soon</span></a>
       <a href="#links" data-tab="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Links</a>
     </nav>
@@ -84,6 +85,12 @@
   <!-- One video: its numbers per platform and its first hours -->
   <section class="panel" id="tab-video" data-panel="video" hidden><div id="video-view" class="panel"></div></section>
 
+  <!-- Monetization: what each platform asks before it pays, and how far each account is -->
+  <section class="panel" id="tab-money" data-panel="money" hidden>
+    <section class="card"><div class="card-head"><div><h2>Progress to monetization</h2></div><p class="headnum" id="mn-head"></p></div><div class="scroll" id="mn-matrix"></div></section>
+    <div class="grid-3" id="mn-cards"></div>
+  </section>
+
   <!-- Coming soon -->
   <section class="panel" id="tab-soon" data-panel="soon" hidden>
     <div class="statuskey" id="soon-key"></div>
@@ -100,6 +107,6 @@
 </main>
 <div class="tip" id="tip" role="tooltip"></div>
 <script src="site.js?v=2"></script>
-<script src="app.js?v=24"></script>
+<script src="app.js?v=25"></script>
 </body>
 </html>

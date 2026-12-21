@@ -18,7 +18,7 @@
   const FB = { turnsout: { handle: 'Turns Out', url: 'https://www.facebook.com/profile.php?id=61597449969803', note: 'Page set up' },
     obh: { handle: '@okaybuthowstudio', url: 'https://www.facebook.com/okaybuthowstudio', note: 'Page set up' },
     kids: { handle: '@doihavetoshow', url: 'https://www.facebook.com/doihavetoshow', note: 'Instagram linked' } };
-  const TABS = { overview: 'Overview', videos: 'Videos', analytics: 'Analytics', soon: 'Coming soon', links: 'Links' };
+  const TABS = { overview: 'Overview', videos: 'Videos', analytics: 'Analytics', money: 'Monetization', soon: 'Coming soon', links: 'Links' };
   const ICON = {
     Facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.8h2.6l.4-3.1h-3V8.2c0-.9.3-1.5 1.6-1.5h1.6V3.9A20 20 0 0 0 14.5 3.8c-2.3 0-3.9 1.4-3.9 4v2.3H8v3.1h2.6V21z"/></svg>',
     YouTube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>',
@@ -670,6 +670,85 @@
     lineChart($('#vd-curve'), ser, { x0: 0, x1: Math.max(1, ...ser.flatMap((s) => s.pts.map((p) => p[0]))), endLabels: true, xticks: (a, b) => [0, 1, 2, 3, 6, 12, 24, 36, 48, 72].filter((h) => h <= b && (b < 12 || h >= 6 || h === 0)).map((h) => [h, h + 'h']), xname: (h) => `${h < 1 ? Math.round(h * 60) + ' min' : h.toFixed(1) + ' h'} after posting`, aria: 'Views in the first hours', empty: v.hours > 72 ? 'This video went out before the Mac kept hour-by-hour readings.' : 'Not enough readings yet; they come every 15 minutes.' });
   }
 
+  // ---------- Monetization ----------
+  // What each platform asks before it pays, and how far each account is. The thresholds were read on MONEY_READ (the Social repo's
+  // notes/monetization-2026-12-21.md has the sources); "official: false" marks a figure only third-party pages gave. A requirement is
+  // followers now (f), views gained in the last N days (v) or videos posted in the last N days (n). The counts are public views:
+  // the platforms count only "qualified" views, so every views bar is an upper bound.
+  const MONEY_READ = '2026-12-21';
+  const MONEY = {
+    YouTube: [
+      { name: 'Partner Program', pays: 'Share of Shorts ad revenue', src: 'https://support.google.com/youtube/answer/72851', main: true,
+        reqs: [{ k: 'f', label: 'Subscribers', sl: 'subscribers', need: 1000 }, { k: 'v', days: 90, label: 'Shorts views, last 90 days', sl: 'Shorts views', need: 10e6 }],
+        also: 'Applying from Feb 1, 2027 needs 20M Shorts views. No strikes, 2-step verification, AdSense. Review takes about a month.' },
+      { name: 'Fan funding tier', pays: 'Memberships, Super Thanks, Shopping. No ad revenue', src: 'https://support.google.com/youtube/answer/13429240',
+        reqs: [{ k: 'f', label: 'Subscribers', sl: 'subscribers', need: 500 }, { k: 'v', days: 90, label: 'Shorts views, last 90 days', sl: 'Shorts views', need: 3e6 }, { k: 'n', days: 90, label: 'Public uploads, last 90 days', sl: 'uploads', need: 3 }] },
+    ],
+    TikTok: [
+      { name: 'Creator Rewards', pays: 'Per qualified view, only on videos over 1 minute', src: 'https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program', main: true,
+        reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 10000 }, { k: 'v', days: 30, label: 'Views, last 30 days', sl: 'views', need: 100000 }, { k: 'n', days: 30, minS: 61, label: 'Videos over 1 minute, last 30 days', sl: 'videos over 1 minute', need: 1 }],
+        also: 'Age 18+, personal account. Apply in the app.' },
+      { name: 'LIVE subscription and gifts', pays: 'Live streams only', src: 'https://newsroom.tiktok.com/new-ways-for-creators-to-build-their-community-and-be-rewarded-with-live-subscription', official: false,
+        reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 1000 }] },
+    ],
+    Instagram: [
+      { name: 'Gifts on Reels', pays: 'Viewers send Stars, about 1 cent each', src: 'https://creators.instagram.com/earn-money', main: true, official: false,
+        reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 500 }], also: 'Professional account, age 18+.' },
+      { name: 'Subscriptions', pays: 'Monthly fee from followers', src: 'https://creators.instagram.com/earn-money', official: false, reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 10000 }] },
+      { name: 'Bonuses', pays: 'Pay for reel performance', src: 'https://creators.instagram.com/earn-money', invite: true, reqs: [], also: 'No open ad revenue share on Reels.' },
+    ],
+    Facebook: [
+      { name: 'Content Monetization', pays: 'Per qualified view on reels, photos and text', src: 'https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization', invite: true, reqs: [],
+        also: 'No published threshold. Interest form: Professional dashboard, Monetization.' },
+      { name: 'Stars', pays: 'Viewers send Stars', src: 'https://creators.facebook.com/tools/stars', main: true, official: false, reqs: [{ k: 'f', label: 'Followers, held 30 days', sl: 'followers', need: 500 }] },
+      { name: 'Creator Fast Track', pays: '$1,000 a month for three months', src: 'https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/', reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 100000 }] },
+    ],
+  };
+  const sinceKey = (days) => addDays(todayKey(), 1 - days);
+  function moneyReq(c, pl, q) {   // one requirement for one account: the value now, the share done, and the pace line under the bar
+    let val = null, pace = '';
+    if (q.k === 'n') val = vids(c).filter((v) => v[pl] && !v.paid && v.day >= sinceKey(q.days) && (!q.minS || (v.lengthS || 0) >= q.minS)).length;
+    else {
+      const metric = q.k === 'f' ? 'followers' : 'views', now = lastOf(metric, c), base = q.k === 'v' ? lastOf(metric, c, sinceKey(q.days)) : null;
+      if (now && now[pl] != null) val = now[pl] - ((base && base[pl]) || 0);
+      const week = gained(metric, '7d', [c], [pl]).by[pl], perDay = week == null ? null : week / 7;
+      if (val != null && val < q.need && perDay != null) {
+        if (q.k === 'v') pace = `${short(Math.max(0, perDay))} a day this week · needs ${short(q.need / q.days)} a day`;
+        else if (perDay <= 0) pace = 'No gain this week';
+        else { const d = (q.need - val) / perDay; pace = `+${perDay < 10 ? perDay.toFixed(1) : Math.round(perDay)} a day this week · ${d > 730 ? 'over 2 years at this pace' : 'reaches it ' + tfmt(Date.now() + d * 864e5, { month: 'short', year: 'numeric' })}`; }
+      }
+    }
+    return { ...q, val, done: val == null ? null : Math.min(1, val / q.need), pace };
+  }
+  const big = (n) => n >= 1e6 ? short(n) : fmt(n);   // a threshold: 10M, but 10,000 in full
+  const pct = (x) => x == null ? '–' : x >= 1 ? 'Met' : x >= 0.1 ? Math.round(100 * x) + '%' : x >= 0.001 ? (100 * x).toFixed(1) + '%' : x > 0 ? '<0.1%' : '0%';
+  function moneyProg(c, pl, g) {   // a program for one account: every requirement, and the one furthest from done sets the program's share
+    const reqs = g.reqs.map((q) => moneyReq(c, pl, q)), known = reqs.filter((q) => q.done != null), limit = known.slice().sort((a, b) => a.done - b.done)[0] || null;
+    return { ...g, reqs, limit, done: limit ? limit.done : null };
+  }
+  const meter = (cls, x) => `<div class="meter"><span class="${cls}" style="width:${Math.max(0, Math.min(100, 100 * (x || 0)))}%"></span></div>`;
+  function renderMoney() {
+    const cs = scopeChs(), cells = [];
+    const mainOf = (c, pl) => { const g = MONEY[pl].find((x) => x.main); return moneyProg(c, pl, g); };
+    // the table: one row an account, one column a platform, each cell the platform's first open program
+    const pcols = selPls();
+    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span></th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(link('money', {}, c))}" style="color:inherit;text-decoration:none"><span class="dot ${CC[c]}"></span> ${NAMES[c]}</a></td>${pcols.map((pl) => {
+      if (!plOf(c).includes(pl)) return '<td>–</td>';
+      const g = mainOf(c, pl); cells.push({ c, pl, g });
+      return `<td><span class="mcell"><b>${pct(g.done)}</b>${meter(PC[pl], g.done)}<small>${g.limit ? `${fmt(g.limit.val)} of ${big(g.limit.need)} ${esc(g.limit.sl)}` : ''}</small></span></td>`;
+    }).join('')}</tr>`).join('')}</tbody></table><p class="malso">Rules read ${esc(tfmt(MONEY_READ + 'T12:00', { month: 'short', day: 'numeric', year: 'numeric' }))}. Platforms count only qualified views, so a views bar is an upper bound.</p>`;
+    const best = cells.filter((x) => x.g.done != null).sort((a, b) => b.g.done - a.g.done)[0];
+    $('#mn-head').innerHTML = best ? `<b>${pct(best.g.done)}</b>closest: ${NAMES[best.c]} on ${best.pl}` : '';
+    // the cards: every program on every platform for each account
+    const box = $('#mn-cards'); box.classList.toggle('one', cs.length === 1);
+    box.innerHTML = cs.map((c) => `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2>${c === 'kids' ? '<p class="angle">Made for kids on YouTube: limited or no ads</p>' : ''}</div>
+      <div class="mplats">${selPls(c).filter((pl) => plOf(c).includes(pl)).map((pl) => `<div class="mplat"><div class="mplat-head"><span class="ico ${PC[pl]}">${ICON[pl]}</span>${pl}<span class="angle">${esc(HANDLE[c][pl])}</span></div>
+        ${MONEY[pl].map((g0) => { const g = moneyProg(c, pl, g0);
+          return `<div class="mprog"><div class="mprog-head"><a href="${esc(g.src)}" target="_blank" rel="noopener" title="Open the platform's page">${esc(g.name)}${g.invite ? '<span class="tag">Invite only</span>' : ''}${g.official === false ? '<span class="tag" title="The platform&#39;s own page did not load; this figure is from third-party pages">Unofficial figure</span>' : ''}</a><b>${g.invite ? '' : pct(g.done)}</b></div><p class="mpays">${esc(g.pays)}</p>
+            ${g.reqs.map((q) => `<div class="mreq"><div class="row"><span>${esc(q.label)}</span><span>${fmt(q.val)} / ${big(q.need)}</span></div>${meter(PC[pl], q.done)}${q.pace ? `<div class="mpace">${esc(q.pace)}</div>` : ''}</div>`).join('')}
+            ${g.also ? `<p class="malso">${esc(g.also)}</p>` : ''}</div>`; }).join('')}</div>`).join('')}</div></section>`).join('');
+  }
+
   // ---------- Coming soon ----------
   function renderSoon() {
     $('#soon-key').innerHTML = ['Public', 'Scheduled', 'Planned', 'To be made', 'Overdue', 'Posting', 'Held', 'Missed'].map((s) => `<span>${sChip(s)}${STATUS[s][1]}</span>`).join('');
@@ -710,8 +789,8 @@
   // addresses: #tab[/channel][?options]. #analytics/obh?r=7d&g=day&p=YouTube&o=videos,watch&f=views, #videos/all?sort=likes&p=TikTok,
   // #video/<channel>/<key> for one video. Drill-down links push a new address, so the back button returns; changing a filter
   // replaces it. The analytics and video-list options are also remembered in this browser.
-  const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, soon: renderSoon, links: renderLinks, video: renderVideo };
-  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new' }, FILTERED = { overview: 1, videos: 1, analytics: 1 };   // the tabs the range and platform apply to
+  const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, money: renderMoney, soon: renderSoon, links: renderLinks, video: renderVideo };
+  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
   const load = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } };
   const saveAn = () => { try { localStorage.setItem('deskAn', JSON.stringify(state.an)); localStorage.setItem('deskVq', JSON.stringify(state.vq)); } catch (e) { /* no storage */ } };
   state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0);
@@ -739,7 +818,7 @@
   function canonical() {
     if (state.tab === 'video') return '#video/' + state.vid.split('/').map(encodeURIComponent).join('/');
     const base = '#' + state.tab + (state.ch === 'all' ? '' : '/' + state.ch), x = {};
-    if (FILTERED[state.tab]) { if (state.an.r !== 'all') x.r = state.an.r; if (state.an.p !== 'all') x.p = state.an.p; }
+    if (FILTERED[state.tab] && state.an.r !== 'all') x.r = state.an.r; if (PLAT[state.tab] && state.an.p !== 'all') x.p = state.an.p;
     if (state.tab === 'analytics') { if (state.an.g !== 'day') x.g = state.an.g; if (state.an.o.length) x.o = state.an.o.join(','); }
     if (state.tab === 'videos' && state.vq.sort !== 'new') x.sort = state.vq.sort;
     return base + (Object.keys(x).length ? '?' + qstr(x) : '');
@@ -751,9 +830,9 @@
     const f = FILTERED[state.tab], an = state.tab === 'analytics', wide = innerWidth >= 1280 && !an, phone = innerWidth < 640;   // platform names in full only where the whole bar still fits on one line
     const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1060 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'Kids' } : NAMES;
     $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
-      + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') + seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
+      + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') : '') + (PLAT[state.tab] ? seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
       + (an ? seg('g', Object.entries(GS), state.an.g, 'Group by') : '');
-    $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : NAMES[state.ch], ...(f ? [RANGES[state.an.r], state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
+    $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : NAMES[state.ch], ...(f ? [RANGES[state.an.r]] : []), ...(PLAT[state.tab] ? [state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
     $('#fsum').hidden = fopen; $('#top').classList.toggle('collapsed', !fopen); $('#ftog').setAttribute('aria-expanded', String(fopen)); $('#ftog').hidden = state.tab === 'video';
     document.documentElement.style.setProperty('--top-h', $('#top').offsetHeight + 'px');
   }
@@ -782,7 +861,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 24;
+  const BUILD = 25;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
