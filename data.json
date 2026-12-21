@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:46:49+00:00",
+ "generatedAt": "2026-12-21T13:15:01+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 14
  },
  "checked": {
-  "TikTok": "2026-12-21T12:46:18.634Z",
-  "Instagram": "2026-12-21T12:46:27.198Z",
-  "YouTube Studio": "2026-12-21T12:01:26.911Z"
+  "TikTok": "2026-12-21T13:05:30.934Z",
+  "Instagram": "2026-12-21T13:05:39.516Z",
+  "YouTube Studio": "2026-12-21T13:05:39.809Z"
  },
  "posts": [
   {
@@ -312,9 +312,9 @@
    "when": "2026-12-15T13:46:00-05:00",
    "key": "knox",
    "ytId": "Jzg5lEoxhic",
-   "stayed": 60.9,
+   "stayed": 67.4,
    "avgView": 99,
-   "studioViews": null
+   "studioViews": 1200
   },
   {
    "id": "2026-12-15-1200-tiktok",
@@ -926,8 +926,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhF0wQig-Xr/",
    "when": "2026-12-18T08:09:00-05:00",
-   "key": "centralia",
-   "views": 349
+   "key": "centralia"
   },
   {
    "id": "2026-12-18-1600-youtube",
@@ -1187,7 +1186,7 @@
    "when": "2026-12-19T19:31:00-05:00",
    "key": "big-thompson",
    "ytId": "6iOpKooe410",
-   "stayed": 48.2,
+   "stayed": 48.3,
    "avgView": 23,
    "studioViews": 556
   },
@@ -1201,11 +1200,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-19T19:32:00-05:00",
-   "key": "big-thompson",
-   "views": 111,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:47"
+   "key": "big-thompson"
   },
   {
    "id": "2026-12-19-1930-instagram",
@@ -1256,7 +1251,7 @@
    "when": "2026-12-20T08:01:00-05:00",
    "key": "megantic",
    "ytId": "flB4S64jaUI",
-   "stayed": 62.9,
+   "stayed": 63,
    "avgView": 37,
    "studioViews": 1300
   },
@@ -1332,7 +1327,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhLZ0OvAtYb/",
    "when": "2026-12-20T12:10:00-05:00",
    "key": "rana-plaza",
-   "views": 281
+   "views": 283
   },
   {
    "id": "2026-12-20-1930-youtube",
@@ -1346,9 +1341,9 @@
    "when": "2026-12-20T19:31:00-05:00",
    "key": "oppau",
    "ytId": "nf6SemRVtzk",
-   "stayed": 52.6,
+   "stayed": 52.2,
    "avgView": 27,
-   "studioViews": 143
+   "studioViews": 144
   },
   {
    "id": "2026-12-20-1930-tiktok",
@@ -1422,7 +1417,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
    "when": "2026-12-20T16:05:00-05:00",
    "key": "united173",
-   "views": 901
+   "views": 912
   },
   {
    "id": "2026-12-21-1200-youtube",
@@ -1539,10 +1534,14 @@
    "platform": "YouTube",
    "video": "Taum Sauk",
    "title": "The Safety Switch Sat Above the Wall",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T08:00:00-05:00",
-   "key": "taum-sauk"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/OIV6cuCVYY8",
+   "when": "2026-12-21T08:01:00-05:00",
+   "key": "taum-sauk",
+   "ytId": "OIV6cuCVYY8",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-21-0800-tiktok",
@@ -1551,10 +1550,14 @@
    "platform": "TikTok",
    "video": "Taum Sauk",
    "title": "The Safety Switch Sat Above the Wall",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T08:00:00-05:00",
-   "key": "taum-sauk"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-21T08:02:00-05:00",
+   "key": "taum-sauk",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:00"
   },
   {
    "id": "2026-12-21-0800-instagram",
@@ -1563,10 +1566,11 @@
    "platform": "Instagram",
    "video": "Taum Sauk",
    "title": "The Safety Switch Sat Above the Wall",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T08:00:00-05:00",
-   "key": "taum-sauk"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhNilg2g5k2/",
+   "when": "2026-12-21T08:05:00-05:00",
+   "key": "taum-sauk",
+   "views": 0
   },
   {
    "id": "2026-12-22-0800-youtube",
