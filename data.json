@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:32:36+00:00",
+ "generatedAt": "2026-12-21T14:46:50+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-21T14:31:56.797Z",
-  "Instagram": "2026-12-21T14:32:06.090Z",
+  "TikTok": "2026-12-21T14:46:18.050Z",
+  "Instagram": "2026-12-21T14:46:26.554Z",
   "YouTube Studio": "2026-12-21T14:10:32.295Z"
  },
  "posts": [
@@ -1417,7 +1417,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
    "when": "2026-12-20T16:05:00-05:00",
    "key": "united173",
-   "views": 960
+   "views": 967
   },
   {
    "id": "2026-12-21-1200-youtube",
@@ -1570,7 +1570,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhNilg2g5k2/",
    "when": "2026-12-21T08:05:00-05:00",
    "key": "taum-sauk",
-   "views": 1912
+   "views": 2029
   },
   {
    "id": "2026-12-22-0800-youtube",
@@ -1715,6 +1715,150 @@
    "url": "",
    "when": "2026-12-22T19:30:00-05:00",
    "key": "truce"
+  },
+  {
+   "id": "2026-12-23-1200-youtube",
+   "day": "2026-12-23",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "Comair 3272",
+   "title": "The Controller Asked for 150 Knots. The Wing Had Ice on It",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T12:00:00-05:00",
+   "key": "comair3272"
+  },
+  {
+   "id": "2026-12-23-1200-tiktok",
+   "day": "2026-12-23",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "Comair 3272",
+   "title": "The Controller Asked for 150 Knots. The Wing Had Ice on It",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T12:00:00-05:00",
+   "key": "comair3272"
+  },
+  {
+   "id": "2026-12-23-1200-instagram",
+   "day": "2026-12-23",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "Comair 3272",
+   "title": "The Controller Asked for 150 Knots. The Wing Had Ice on It",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T12:00:00-05:00",
+   "key": "comair3272"
+  },
+  {
+   "id": "2026-12-23-1600-youtube",
+   "day": "2026-12-23",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Iroquois Theatre",
+   "title": "A Fire Captain Warned Them Days Before the Theatre Opened",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T16:00:00-05:00",
+   "key": "iroquois"
+  },
+  {
+   "id": "2026-12-23-1600-tiktok",
+   "day": "2026-12-23",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Iroquois Theatre",
+   "title": "A Fire Captain Warned Them Days Before the Theatre Opened",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T16:00:00-05:00",
+   "key": "iroquois"
+  },
+  {
+   "id": "2026-12-23-1600-instagram",
+   "day": "2026-12-23",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Iroquois Theatre",
+   "title": "A Fire Captain Warned Them Days Before the Theatre Opened",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T16:00:00-05:00",
+   "key": "iroquois"
+  },
+  {
+   "id": "2026-12-23-0800-youtube",
+   "day": "2026-12-23",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Andes",
+   "title": "They Walked West for Ten Days. Chile Was Not Where They Thought",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T08:00:00-05:00",
+   "key": "andes"
+  },
+  {
+   "id": "2026-12-23-0800-tiktok",
+   "day": "2026-12-23",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Andes",
+   "title": "They Walked West for Ten Days. Chile Was Not Where They Thought",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T08:00:00-05:00",
+   "key": "andes"
+  },
+  {
+   "id": "2026-12-23-0800-instagram",
+   "day": "2026-12-23",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Andes",
+   "title": "They Walked West for Ten Days. Chile Was Not Where They Thought",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T08:00:00-05:00",
+   "key": "andes"
+  },
+  {
+   "id": "2026-12-23-1930-youtube",
+   "day": "2026-12-23",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Texas City",
+   "title": "They Followed the Rule for a Ship Fire. The Cargo Was Fertilizer",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T19:30:00-05:00",
+   "key": "texas-city"
+  },
+  {
+   "id": "2026-12-23-1930-tiktok",
+   "day": "2026-12-23",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Texas City",
+   "title": "They Followed the Rule for a Ship Fire. The Cargo Was Fertilizer",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T19:30:00-05:00",
+   "key": "texas-city"
+  },
+  {
+   "id": "2026-12-23-1930-instagram",
+   "day": "2026-12-23",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Texas City",
+   "title": "They Followed the Rule for a Ship Fire. The Cargo Was Fertilizer",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-23T19:30:00-05:00",
+   "key": "texas-city"
   }
  ],
  "retro": [
