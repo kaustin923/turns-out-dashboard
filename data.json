@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T20:47:30+00:00",
+ "generatedAt": "2026-12-21T21:09:13+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-21T20:46:55.363Z",
-  "Instagram": "2026-12-21T20:47:03.964Z",
-  "YouTube Studio": "2026-12-21T20:01:26.752Z"
+  "TikTok": "2026-12-21T21:05:26.429Z",
+  "Instagram": "2026-12-21T21:05:34.827Z",
+  "YouTube Studio": "2026-12-21T21:05:35.047Z"
  },
  "posts": [
   {
@@ -966,8 +966,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGrK2kgRji/",
    "when": "2026-12-18T16:05:00-05:00",
-   "key": "armagh",
-   "views": 291
+   "key": "armagh"
   },
   {
    "id": "2026-12-18-1200-youtube",
@@ -1185,9 +1184,9 @@
    "when": "2026-12-19T19:31:00-05:00",
    "key": "big-thompson",
    "ytId": "6iOpKooe410",
-   "stayed": 48.4,
+   "stayed": 48.5,
    "avgView": 23,
-   "studioViews": 559
+   "studioViews": 560
   },
   {
    "id": "2026-12-19-1930-tiktok",
@@ -1251,7 +1250,7 @@
    "key": "megantic",
    "ytId": "flB4S64jaUI",
    "stayed": 63.1,
-   "avgView": 37,
+   "avgView": 38,
    "studioViews": 1300
   },
   {
@@ -1264,11 +1263,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-20T08:07:00-05:00",
-   "key": "megantic",
-   "views": 92,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:55"
+   "key": "megantic"
   },
   {
    "id": "2026-12-20-0800-instagram",
@@ -1310,7 +1305,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-20T12:07:00-05:00",
    "key": "rana-plaza",
-   "views": 95,
+   "views": 96,
    "likes": 0,
    "comments": 0,
    "length": "00:49"
@@ -1340,9 +1335,9 @@
    "when": "2026-12-20T19:31:00-05:00",
    "key": "oppau",
    "ytId": "nf6SemRVtzk",
-   "stayed": 51.4,
+   "stayed": 50.7,
    "avgView": 28,
-   "studioViews": 151
+   "studioViews": 152
   },
   {
    "id": "2026-12-20-1930-tiktok",
@@ -1416,7 +1411,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
    "when": "2026-12-20T16:05:00-05:00",
    "key": "united173",
-   "views": 1058
+   "views": 1066
   },
   {
    "id": "2026-12-21-1200-youtube",
@@ -1470,10 +1465,14 @@
    "platform": "YouTube",
    "video": "Beverly Hills Supper Club",
    "title": "The Busboy Who Stopped the Show",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T16:00:00-05:00",
-   "key": "beverly-hills"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/6YDuKOpr7Hw",
+   "when": "2026-12-21T16:01:00-05:00",
+   "key": "beverly-hills",
+   "ytId": "6YDuKOpr7Hw",
+   "stayed": 0,
+   "avgView": 0,
+   "studioViews": 5
   },
   {
    "id": "2026-12-21-1600-tiktok",
@@ -1482,10 +1481,14 @@
    "platform": "TikTok",
    "video": "Beverly Hills Supper Club",
    "title": "The Busboy Who Stopped the Show",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T16:00:00-05:00",
-   "key": "beverly-hills"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-21T16:02:00-05:00",
+   "key": "beverly-hills",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:45"
   },
   {
    "id": "2026-12-21-1600-instagram",
@@ -1494,10 +1497,11 @@
    "platform": "Instagram",
    "video": "Beverly Hills Supper Club",
    "title": "The Busboy Who Stopped the Show",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T16:00:00-05:00",
-   "key": "beverly-hills"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhOZildA87r/",
+   "when": "2026-12-21T16:05:00-05:00",
+   "key": "beverly-hills",
+   "views": 0
   },
   {
    "id": "2026-12-21-1930-youtube",
@@ -1547,9 +1551,9 @@
    "when": "2026-12-21T08:01:00-05:00",
    "key": "taum-sauk",
    "ytId": "OIV6cuCVYY8",
-   "stayed": 56.1,
-   "avgView": 39,
-   "studioViews": 195
+   "stayed": 56.3,
+   "avgView": 40,
+   "studioViews": 200
   },
   {
    "id": "2026-12-21-0800-tiktok",
@@ -1578,7 +1582,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhNilg2g5k2/",
    "when": "2026-12-21T08:05:00-05:00",
    "key": "taum-sauk",
-   "views": 2199
+   "views": 2200
   },
   {
    "id": "2026-12-22-0800-youtube",
