@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:46:52+00:00",
+ "generatedAt": "2026-12-21T17:09:33+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-21T16:46:17.921Z",
-  "Instagram": "2026-12-21T16:46:26.481Z",
-  "YouTube Studio": "2026-12-21T16:01:26.754Z"
+  "TikTok": "2026-12-21T17:06:04.462Z",
+  "Instagram": "2026-12-21T17:06:12.959Z",
+  "YouTube Studio": "2026-12-21T17:06:13.318Z"
  },
  "posts": [
   {
@@ -1007,8 +1007,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhGPr3Gg7ZK/",
    "when": "2026-12-18T12:05:00-05:00",
-   "key": "pelee",
-   "views": 1108
+   "key": "pelee"
   },
   {
    "id": "2026-12-18-1930-youtube",
@@ -1063,7 +1062,7 @@
    "when": "2026-12-19T08:01:00-05:00",
    "key": "mann-gulch",
    "ytId": "O31A2VvYpiE",
-   "stayed": 48.2,
+   "stayed": 48.3,
    "avgView": 27,
    "studioViews": 1000
   },
@@ -1186,9 +1185,9 @@
    "when": "2026-12-19T19:31:00-05:00",
    "key": "big-thompson",
    "ytId": "6iOpKooe410",
-   "stayed": 48.5,
+   "stayed": 48.4,
    "avgView": 23,
-   "studioViews": 558
+   "studioViews": 559
   },
   {
    "id": "2026-12-19-1930-tiktok",
@@ -1282,7 +1281,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhK-V3bA_4-/",
    "when": "2026-12-20T08:10:00-05:00",
    "key": "megantic",
-   "views": 1964
+   "views": 1965
   },
   {
    "id": "2026-12-20-1200-youtube",
@@ -1298,7 +1297,7 @@
    "ytId": "NSAovvHK-w8",
    "stayed": 37.2,
    "avgView": 40,
-   "studioViews": 47
+   "studioViews": 48
   },
   {
    "id": "2026-12-20-1200-tiktok",
@@ -1341,9 +1340,9 @@
    "when": "2026-12-20T19:31:00-05:00",
    "key": "oppau",
    "ytId": "nf6SemRVtzk",
-   "stayed": 52.5,
+   "stayed": 52.9,
    "avgView": 28,
-   "studioViews": 146
+   "studioViews": 147
   },
   {
    "id": "2026-12-20-1930-tiktok",
@@ -1417,7 +1416,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
    "when": "2026-12-20T16:05:00-05:00",
    "key": "united173",
-   "views": 1010
+   "views": 1014
   },
   {
    "id": "2026-12-21-1200-youtube",
@@ -1426,10 +1425,14 @@
    "platform": "YouTube",
    "video": "Marcinelle",
    "title": "Two Men, One Mine Cage, No Signal",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T12:00:00-05:00",
-   "key": "marcinelle"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/9bU2DIImF5s",
+   "when": "2026-12-21T12:01:00-05:00",
+   "key": "marcinelle",
+   "ytId": "9bU2DIImF5s",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-21-1200-tiktok",
@@ -1438,10 +1441,14 @@
    "platform": "TikTok",
    "video": "Marcinelle",
    "title": "Two Men, One Mine Cage, No Signal",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T12:00:00-05:00",
-   "key": "marcinelle"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-21T12:02:00-05:00",
+   "key": "marcinelle",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:00"
   },
   {
    "id": "2026-12-21-1200-instagram",
@@ -1450,10 +1457,11 @@
    "platform": "Instagram",
    "video": "Marcinelle",
    "title": "Two Men, One Mine Cage, No Signal",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-21T12:00:00-05:00",
-   "key": "marcinelle"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhN-D-OAp9l/",
+   "when": "2026-12-21T12:05:00-05:00",
+   "key": "marcinelle",
+   "views": 0
   },
   {
    "id": "2026-12-21-1600-youtube",
@@ -1539,9 +1547,9 @@
    "when": "2026-12-21T08:01:00-05:00",
    "key": "taum-sauk",
    "ytId": "OIV6cuCVYY8",
-   "stayed": 55.7,
-   "avgView": 38,
-   "studioViews": 153
+   "stayed": 57.1,
+   "avgView": 39,
+   "studioViews": 189
   },
   {
    "id": "2026-12-21-0800-tiktok",
