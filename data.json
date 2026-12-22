@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:46:53+00:00",
+ "generatedAt": "2026-12-22T17:10:53+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-22T16:46:18.388Z",
-  "Instagram": "2026-12-22T16:46:26.839Z",
-  "YouTube Studio": "2026-12-22T16:01:27.134Z"
+  "TikTok": "2026-12-22T17:07:22.422Z",
+  "Instagram": "2026-12-22T17:07:30.963Z",
+  "YouTube Studio": "2026-12-22T17:07:31.513Z"
  },
  "posts": [
   {
@@ -1167,8 +1167,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhI0e-7gidh/",
    "when": "2026-12-19T12:05:00-05:00",
-   "key": "st-francis",
-   "views": 2308
+   "key": "st-francis"
   },
   {
    "id": "2026-12-19-1930-youtube",
@@ -1247,7 +1246,7 @@
    "when": "2026-12-20T08:01:00-05:00",
    "key": "megantic",
    "ytId": "flB4S64jaUI",
-   "stayed": 63.2,
+   "stayed": 63.3,
    "avgView": 37,
    "studioViews": 1300
   },
@@ -1329,9 +1328,9 @@
    "when": "2026-12-20T19:31:00-05:00",
    "key": "oppau",
    "ytId": "nf6SemRVtzk",
-   "stayed": 48.2,
-   "avgView": 29,
-   "studioViews": 171
+   "stayed": 48,
+   "avgView": 28,
+   "studioViews": 174
   },
   {
    "id": "2026-12-20-1930-tiktok",
@@ -1343,11 +1342,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-20T19:32:00-05:00",
-   "key": "oppau",
-   "views": 109,
-   "likes": 1,
-   "comments": 0,
-   "length": "01:01"
+   "key": "oppau"
   },
   {
    "id": "2026-12-20-1930-instagram",
@@ -1491,7 +1486,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhOZildA87r/",
    "when": "2026-12-21T16:05:00-05:00",
    "key": "beverly-hills",
-   "views": 154
+   "views": 155
   },
   {
    "id": "2026-12-21-1930-youtube",
@@ -1505,9 +1500,9 @@
    "when": "2026-12-21T19:31:00-05:00",
    "key": "morrell",
    "ytId": "21voCZ0sM3s",
-   "stayed": 42.5,
-   "avgView": 25,
-   "studioViews": 420
+   "stayed": 42.6,
+   "avgView": 26,
+   "studioViews": 396
   },
   {
    "id": "2026-12-21-1930-tiktok",
@@ -1550,9 +1545,9 @@
    "when": "2026-12-21T08:01:00-05:00",
    "key": "taum-sauk",
    "ytId": "OIV6cuCVYY8",
-   "stayed": 56.2,
+   "stayed": 55.9,
    "avgView": 39,
-   "studioViews": 237
+   "studioViews": 238
   },
   {
    "id": "2026-12-21-0800-tiktok",
@@ -1595,9 +1590,9 @@
    "when": "2026-12-22T08:01:00-05:00",
    "key": "southwest",
    "ytId": "ctt5jHWRCNw",
-   "stayed": 68.6,
-   "avgView": 92,
-   "studioViews": 204
+   "stayed": 67.8,
+   "avgView": 122,
+   "studioViews": 235
   },
   {
    "id": "2026-12-22-0800-tiktok",
@@ -1626,7 +1621,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhQHb9agMV_/",
    "when": "2026-12-22T08:07:00-05:00",
    "key": "southwest",
-   "views": 197
+   "views": 204
   },
   {
    "id": "2026-12-22-1600-youtube",
@@ -1671,10 +1666,14 @@
    "platform": "YouTube",
    "video": "Earthrise",
    "title": "Not Scheduled: The Photo That Showed Us Earth",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-22T12:00:00-05:00",
-   "key": "earthrise"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/0L1IsLDypFI",
+   "when": "2026-12-22T12:01:00-05:00",
+   "key": "earthrise",
+   "ytId": "0L1IsLDypFI",
+   "stayed": 0,
+   "avgView": 0,
+   "studioViews": 1
   },
   {
    "id": "2026-12-22-1200-tiktok",
@@ -1683,10 +1682,14 @@
    "platform": "TikTok",
    "video": "Earthrise",
    "title": "Not Scheduled: The Photo That Showed Us Earth",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-22T12:00:00-05:00",
-   "key": "earthrise"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-22T12:02:00-05:00",
+   "key": "earthrise",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:07"
   },
   {
    "id": "2026-12-22-1200-instagram",
@@ -1695,10 +1698,11 @@
    "platform": "Instagram",
    "video": "Earthrise",
    "title": "Not Scheduled: The Photo That Showed Us Earth",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-22T12:00:00-05:00",
-   "key": "earthrise"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhQi6ANAK-E/",
+   "when": "2026-12-22T12:06:00-05:00",
+   "key": "earthrise",
+   "views": 0
   },
   {
    "id": "2026-12-22-1930-youtube",
