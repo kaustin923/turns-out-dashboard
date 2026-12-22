@@ -5,15 +5,15 @@
 (() => {
   const REPO = 'kaustin923/turns-out-dashboard', TARGET = 4, GOOD = 60;
   const PL = ['YouTube', 'TikTok', 'Instagram', 'Facebook'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig', Facebook: 'fb' };   // Facebook Pages joined on Dec 16
-  const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'Okay But How', kids: 'Do I Have To?' };
+  const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'Okay But How', kids: "What If I Don't?" };
   // every channel is on all three platforms (Do I Have To? joined TikTok and Instagram on Dec 15) and posts four new videos a day (Kyle, Dec 16)
   const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
   const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw' };
   const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute', Facebook: 'Turns Out' },
-    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@doihavetoshow', TikTok: '@do.i.have.to35', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' } };
+    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@whatifidontshow', TikTok: '@do.i.have.to35', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' } };
   const LINKS = { turnsout: { YouTube: 'https://www.youtube.com/@turnsoutminute', TikTok: 'https://www.tiktok.com/@turnsoutminute', Instagram: 'https://www.instagram.com/turnsoutminute/', Facebook: 'https://www.facebook.com/profile.php?id=61597449969803' },
     obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@okay.but.how8', Instagram: 'https://www.instagram.com/okaybuthowstudio/', Facebook: 'https://www.facebook.com/okaybuthowstudio' },
-    kids: { YouTube: 'https://www.youtube.com/@doihavetoshow', TikTok: 'https://www.tiktok.com/@do.i.have.to35', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' } };
+    kids: { YouTube: 'https://www.youtube.com/@whatifidontshow', TikTok: 'https://www.tiktok.com/@do.i.have.to35', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' } };
   // Facebook Pages (made Dec 16): shown as a fourth account on each channel; no numbers are collected from Facebook yet
   const FB = { turnsout: { handle: 'Turns Out', url: 'https://www.facebook.com/profile.php?id=61597449969803', note: 'Page set up' },
     obh: { handle: '@okaybuthowstudio', url: 'https://www.facebook.com/okaybuthowstudio', note: 'Page set up' },
@@ -784,7 +784,7 @@
         ${g.reqs.map((q) => q.k === 'x' ? `<div class="mreq alt"><div class="row"><span><i class="mor">or</i>${esc(q.label)}</span><span>– / ${big(q.need)}</span></div><div class="mpace">${esc(q.pace)}</div></div>`
           : `<div class="mreq"><div class="row"><span>${q.done >= 1 ? TICK : TODO}${esc(q.label)}</span><span>${fmt(q.val)} / ${big(q.need)}</span></div>${meter(PC[pl], q.done)}${q.pace ? `<div class="mpace">${esc(q.pace)}</div>` : ''}</div>`).join('')}
         ${g.then ? `<p class="mrule"><b>Then</b> ${esc(g.then)}</p>` : ''}${g.also ? `<p class="malso">${esc(g.also)}</p>` : ''}</div>`; }).join('');
-    const kidsNote = (c, pl) => c === 'kids' && pl === 'YouTube' ? '<p class="malso">Made for kids on YouTube: limited or no ads.</p>' : '';
+    const kidsNote = (c, pl) => '';
     const box = $('#mn-cards'); box.classList.toggle('one', group === 'ch' ? cs.length === 1 : pcols.length === 1); box.classList.toggle('pl', group === 'pl');
     box.innerHTML = group === 'ch'
       ? cs.map((c) => `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2></div>
@@ -834,7 +834,7 @@
   function renderLinks() {
     const btn = (cls, ico, title, sub, url) => `<a class="lbtn ${cls}" href="${esc(url)}" target="_blank" rel="noopener"><span class="ico">${ico}</span><span class="pl"><b>${esc(title)}</b><small>${esc(sub)}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`;
     const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
-    const groups = CHS.map((c) => `<section class="card chcard ${CC[c]} lgroup"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2>${c === 'kids' ? '<p class="angle">Made for kids on YouTube</p>' : ''}</div>
+    const groups = CHS.map((c) => `<section class="card chcard ${CC[c]} lgroup"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2></div>
       <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : pl === 'Facebook' ? `<p class="lnote">New on Dec 16. Managed by switching into the Page on Facebook; every Instagram reel is posted here too.</p>` : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}</div></section>`);
     const other = `<section class="card lgroup"><div class="chtop"><h2 class="chname">Other</h2></div><div class="lgrid">
       <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>', "This tracker's code", 'github.com/kaustin923/turns-out-dashboard', 'https://github.com/kaustin923/turns-out-dashboard')}</div>
@@ -918,7 +918,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 27;
+  const BUILD = 28;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
