@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:33:58+00:00",
+ "generatedAt": "2026-12-22T11:48:37+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -18,8 +18,8 @@
     "Facebook": 38
    },
    "checked": {
-    "TikTok": "2026-12-22T11:31:25.431Z",
-    "Instagram": "2026-12-22T11:31:34.137Z",
+    "TikTok": "2026-12-22T11:46:18.192Z",
+    "Instagram": "2026-12-22T11:46:26.642Z",
     "YouTube Studio": "2026-12-22T11:01:28.577Z"
    },
    "upcoming": [
@@ -500,8 +500,8 @@
     "Facebook": 49
    },
    "checked": {
-    "TikTok": "2026-12-22T11:32:23.939Z",
-    "Instagram": "2026-12-22T11:32:32.801Z",
+    "TikTok": "2026-12-22T11:47:12.199Z",
+    "Instagram": "2026-12-22T11:47:20.927Z",
     "YouTube Studio": "2026-12-22T11:04:39.503Z"
    },
    "upcoming": [
@@ -539,6 +539,24 @@
      "when": "2026-12-22T12:15:00-05:00",
      "platform": "Instagram",
      "title": "OpenAI Shut Down a Model. The Alarm Went Off for a Game, Not the Wedding",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-22T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Storm Watch, Part 2: Where the Christmas Snow Lands",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-22T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Storm Watch, Part 2: Where the Christmas Snow Lands",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-22T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Storm Watch, Part 2: Where the Christmas Snow Lands",
      "status": "Planned"
     },
     {
@@ -665,6 +683,30 @@
     },
     {
      "day": "2026-12-22",
+     "when": "2026-12-22T15:15:00-05:00",
+     "platform": "YouTube",
+     "title": "Storm Watch, Part 2: Where the Christmas Snow Lands",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-22",
+     "when": "2026-12-22T15:15:00-05:00",
+     "platform": "TikTok",
+     "title": "Storm Watch, Part 2: Where the Christmas Snow Lands",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-22",
+     "when": "2026-12-22T15:15:00-05:00",
+     "platform": "Instagram",
+     "title": "Storm Watch, Part 2: Where the Christmas Snow Lands",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-22",
      "when": "2026-12-22T18:15:00-05:00",
      "platform": "YouTube",
      "title": "GoMacro Bars Recalled: Check the Back of the Wrapper",
@@ -775,11 +817,11 @@
     "YouTube": 0,
     "TikTok": 2,
     "Instagram": 2,
-    "Facebook": 3
+    "Facebook": 4
    },
    "checked": {
-    "TikTok": "2026-12-22T11:32:59.008Z",
-    "Instagram": "2026-12-22T11:33:07.617Z",
+    "TikTok": "2026-12-22T11:47:41.935Z",
+    "Instagram": "2026-12-22T11:47:50.507Z",
     "YouTube Studio": "2026-12-22T11:07:26.900Z"
    },
    "upcoming": [
@@ -853,6 +895,42 @@
      "when": "2026-12-22T19:45:00-05:00",
      "platform": "Instagram",
      "title": "That Toll Text Is Probably a Scam. The Real Bill Comes by Mail",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-23T16:45:00-05:00",
+     "platform": "YouTube",
+     "title": "You Can't Pay the Hospital Bill. Two Clocks Just Started",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-23T16:45:00-05:00",
+     "platform": "TikTok",
+     "title": "You Can't Pay the Hospital Bill. Two Clocks Just Started",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-23T16:45:00-05:00",
+     "platform": "Instagram",
+     "title": "You Can't Pay the Hospital Bill. Two Clocks Just Started",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-23T19:45:00-05:00",
+     "platform": "YouTube",
+     "title": "In Texas, the Notice to Pay Rent or Leave Can Be One Day",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-23T19:45:00-05:00",
+     "platform": "TikTok",
+     "title": "In Texas, the Notice to Pay Rent or Leave Can Be One Day",
+     "status": "Planned"
+    },
+    {
+     "when": "2026-12-23T19:45:00-05:00",
+     "platform": "Instagram",
+     "title": "In Texas, the Notice to Pay Rent or Leave Can Be One Day",
      "status": "Planned"
     }
    ],
@@ -1116,6 +1194,14 @@
     {
      "day": "2026-12-23",
      "when": "2026-12-23T16:45:00-05:00",
+     "platform": "YouTube",
+     "title": "You Can't Pay the Hospital Bill. Two Clocks Just Started",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-23",
+     "when": "2026-12-23T16:45:00-05:00",
      "platform": "TikTok",
      "title": "Why Isn't Snow See-Through Like an Ice Cube?",
      "status": "Held",
@@ -1124,9 +1210,25 @@
     {
      "day": "2026-12-23",
      "when": "2026-12-23T16:45:00-05:00",
+     "platform": "TikTok",
+     "title": "You Can't Pay the Hospital Bill. Two Clocks Just Started",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-23",
+     "when": "2026-12-23T16:45:00-05:00",
      "platform": "Instagram",
      "title": "Why Isn't Snow See-Through Like an Ice Cube?",
      "status": "Held",
+     "url": null
+    },
+    {
+     "day": "2026-12-23",
+     "when": "2026-12-23T16:45:00-05:00",
+     "platform": "Instagram",
+     "title": "You Can't Pay the Hospital Bill. Two Clocks Just Started",
+     "status": "Planned",
      "url": null
     },
     {
@@ -1140,6 +1242,14 @@
     {
      "day": "2026-12-23",
      "when": "2026-12-23T19:45:00-05:00",
+     "platform": "YouTube",
+     "title": "In Texas, the Notice to Pay Rent or Leave Can Be One Day",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-23",
+     "when": "2026-12-23T19:45:00-05:00",
      "platform": "TikTok",
      "title": "Where Does the Little Cloud in My Breath Come From?",
      "status": "Held",
@@ -1148,9 +1258,25 @@
     {
      "day": "2026-12-23",
      "when": "2026-12-23T19:45:00-05:00",
+     "platform": "TikTok",
+     "title": "In Texas, the Notice to Pay Rent or Leave Can Be One Day",
+     "status": "Planned",
+     "url": null
+    },
+    {
+     "day": "2026-12-23",
+     "when": "2026-12-23T19:45:00-05:00",
      "platform": "Instagram",
      "title": "Where Does the Little Cloud in My Breath Come From?",
      "status": "Held",
+     "url": null
+    },
+    {
+     "day": "2026-12-23",
+     "when": "2026-12-23T19:45:00-05:00",
+     "platform": "Instagram",
+     "title": "In Texas, the Notice to Pay Rent or Leave Can Be One Day",
+     "status": "Planned",
      "url": null
     },
     {
@@ -1255,7 +1381,7 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/DhOpAo-yk3O/",
-    "views": 1155,
+    "views": 1159,
     "likes": 9,
     "comments": 0,
     "posted": "2026-12-21T18:21:00-05:00"
@@ -1268,7 +1394,7 @@
     "shares": 0
    },
    "length": "00:59",
-   "total": 1600
+   "total": 1604
   },
   {
    "channel": "kids",
@@ -1336,13 +1462,13 @@
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/993621166939701",
-    "views": 256,
+    "views": 258,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    "length": "00:45",
-   "total": 1375
+   "total": 1377
   },
   {
    "channel": "obh",
@@ -1366,20 +1492,20 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/DhOUam5ySoo/",
-    "views": 1248,
+    "views": 1253,
     "likes": 2,
     "comments": 0,
     "posted": "2026-12-21T15:20:00-05:00"
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1531234442235027",
-    "views": 267,
+    "views": 268,
     "likes": 2,
     "comments": 0,
     "shares": 0
    },
    "length": "00:50",
-   "total": 1998
+   "total": 2004
   },
   {
    "channel": "kids",
@@ -1447,13 +1573,13 @@
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/4191278131178269",
-    "views": 213,
+    "views": 214,
     "likes": 2,
     "comments": 0,
     "shares": 0
    },
    "length": "00:52",
-   "total": 1464
+   "total": 1465
   },
   {
    "channel": "turnsout",
@@ -1521,13 +1647,13 @@
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/2414472449379292",
-    "views": 514,
+    "views": 515,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    "length": "00:46",
-   "total": 1117
+   "total": 1118
   },
   {
    "channel": "kids",
@@ -1551,20 +1677,20 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/reel/DhNmBdFhltD/",
-    "views": 913,
+    "views": 917,
     "likes": 14,
     "comments": 0,
     "posted": "2026-12-21T08:34:00-05:00"
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1191375523449496",
-    "views": 219,
+    "views": 220,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    "length": "00:45",
-   "total": 1133
+   "total": 1138
   },
   {
    "channel": "turnsout",
@@ -4674,60 +4800,6 @@
   }
  ],
  "history": [
-  {
-   "t": "2026-12-16T10:17+00:00",
-   "turnsout": {
-    "views": {
-     "YouTube": 8759,
-     "TikTok": 1567,
-     "Instagram": 13832
-    },
-    "followers": {
-     "YouTube": 8,
-     "TikTok": 0,
-     "Instagram": 3
-    },
-    "likes": {
-     "YouTube": 122,
-     "TikTok": 77,
-     "Instagram": 344
-    }
-   },
-   "obh": {
-    "views": {
-     "YouTube": 17257,
-     "TikTok": 58074,
-     "Instagram": 20584
-    },
-    "followers": {
-     "YouTube": 14,
-     "TikTok": 13,
-     "Instagram": 4
-    },
-    "likes": {
-     "YouTube": 391,
-     "TikTok": 98,
-     "Instagram": 373
-    }
-   },
-   "kids": {
-    "views": {
-     "YouTube": 2,
-     "TikTok": 235,
-     "Instagram": 4464
-    },
-    "followers": {
-     "YouTube": 0,
-     "TikTok": 0,
-     "Instagram": 0
-    },
-    "likes": {
-     "YouTube": 1,
-     "TikTok": 4,
-     "Instagram": 64
-    }
-   }
-  },
   {
    "t": "2026-12-16T10:32+00:00",
    "turnsout": {
@@ -35714,6 +35786,69 @@
      "Facebook": 35
     }
    }
+  },
+  {
+   "t": "2026-12-22T11:48+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 35222,
+     "TikTok": 4283,
+     "Instagram": 40553,
+     "Facebook": 29978
+    },
+    "followers": {
+     "YouTube": 26,
+     "TikTok": 0,
+     "Instagram": 15,
+     "Facebook": 38
+    },
+    "likes": {
+     "YouTube": 563,
+     "TikTok": 131,
+     "Instagram": 877,
+     "Facebook": 135
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 30897,
+     "TikTok": 66539,
+     "Instagram": 278805,
+     "Facebook": 42720
+    },
+    "followers": {
+     "YouTube": 23,
+     "TikTok": 15,
+     "Instagram": 118,
+     "Facebook": 49
+    },
+    "likes": {
+     "YouTube": 568,
+     "TikTok": 241,
+     "Instagram": 3058,
+     "Facebook": 177
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 38,
+     "TikTok": 1780,
+     "Instagram": 18786,
+     "Facebook": 7265
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 2,
+     "Instagram": 2,
+     "Facebook": 4
+    },
+    "likes": {
+     "YouTube": 1,
+     "TikTok": 65,
+     "Instagram": 371,
+     "Facebook": 35
+    }
+   }
   }
  ],
  "daily": [
@@ -36721,14 +36856,14 @@
      }
     }
    },
-   "lastT": "2026-12-22T11:33+00:00",
+   "lastT": "2026-12-22T11:48+00:00",
    "last": {
     "turnsout": {
      "views": {
       "YouTube": 35222,
       "TikTok": 4283,
       "Instagram": 40553,
-      "Facebook": 29976
+      "Facebook": 29978
      },
      "followers": {
       "YouTube": 26,
@@ -36747,8 +36882,8 @@
      "views": {
       "YouTube": 30897,
       "TikTok": 66539,
-      "Instagram": 278796,
-      "Facebook": 42717
+      "Instagram": 278805,
+      "Facebook": 42720
      },
      "followers": {
       "YouTube": 23,
@@ -36767,14 +36902,14 @@
      "views": {
       "YouTube": 38,
       "TikTok": 1780,
-      "Instagram": 18782,
-      "Facebook": 7264
+      "Instagram": 18786,
+      "Facebook": 7265
      },
      "followers": {
       "YouTube": 0,
       "TikTok": 2,
       "Instagram": 2,
-      "Facebook": 3
+      "Facebook": 4
      },
      "likes": {
       "YouTube": 1,
@@ -102410,6 +102545,19 @@
     86,
     604,
     6400
+   ],
+   [
+    70.76,
+    1016,
+    null,
+    null
+   ],
+   [
+    70.79,
+    null,
+    86,
+    604,
+    6400
    ]
   ],
   "turnsout:st-francis": [
@@ -105068,6 +105216,19 @@
     107,
     2308,
     6800
+   ],
+   [
+    66.76,
+    1011,
+    null,
+    null
+   ],
+   [
+    66.79,
+    null,
+    107,
+    2308,
+    6800
    ]
   ],
   "turnsout:wellington": [
@@ -107570,6 +107731,19 @@
     93,
     1858,
     7000
+   ],
+   [
+    62.76,
+    181,
+    null,
+    null
+   ],
+   [
+    62.79,
+    null,
+    93,
+    1858,
+    7000
    ]
   ],
   "turnsout:big-thompson": [
@@ -109949,6 +110123,19 @@
     111,
     1637,
     null
+   ],
+   [
+    59.26,
+    569,
+    null,
+    null
+   ],
+   [
+    59.29,
+    null,
+    111,
+    1637,
+    null
    ]
   ],
   "turnsout:megantic": [
@@ -111834,6 +112021,19 @@
     92,
     1972,
     291
+   ],
+   [
+    46.76,
+    1343,
+    null,
+    null
+   ],
+   [
+    46.79,
+    null,
+    92,
+    1972,
+    291
    ]
   ],
   "turnsout:rana-plaza": [
@@ -113563,6 +113763,19 @@
     96,
     302,
     318
+   ],
+   [
+    42.76,
+    58,
+    null,
+    null
+   ],
+   [
+    42.79,
+    null,
+    96,
+    302,
+    318
    ]
   ],
   "turnsout:united173": [
@@ -115136,6 +115349,19 @@
     90,
     1070,
     551
+   ],
+   [
+    38.76,
+    1073,
+    null,
+    null
+   ],
+   [
+    38.79,
+    null,
+    90,
+    1070,
+    551
    ]
   ],
   "turnsout:oppau": [
@@ -116592,6 +116818,19 @@
     109,
     1457,
     331
+   ],
+   [
+    35.26,
+    165,
+    null,
+    null
+   ],
+   [
+    35.29,
+    null,
+    109,
+    1457,
+    331
    ]
   ],
   "turnsout:taum-sauk": [
@@ -117554,6 +117793,19 @@
     0,
     2203,
     331
+   ],
+   [
+    22.76,
+    231,
+    null,
+    null
+   ],
+   [
+    22.79,
+    null,
+    0,
+    2203,
+    331
    ]
   ],
   "turnsout:marcinelle": [
@@ -118360,6 +118612,19 @@
     0,
     159,
     473
+   ],
+   [
+    18.76,
+    10,
+    null,
+    null
+   ],
+   [
+    18.79,
+    null,
+    0,
+    159,
+    473
    ]
   ],
   "turnsout:beverly-hills": [
@@ -118999,6 +119264,19 @@
     90,
     136,
     256
+   ],
+   [
+    14.76,
+    868,
+    null,
+    null
+   ],
+   [
+    14.79,
+    null,
+    90,
+    136,
+    258
    ]
   ],
   "turnsout:morrell": [
@@ -119492,6 +119770,19 @@
    ],
    [
     11.05,
+    null,
+    31,
+    1705,
+    292
+   ],
+   [
+    11.26,
+    390,
+    null,
+    null
+   ],
+   [
+    11.29,
     null,
     31,
     1705,
@@ -170841,6 +171132,13 @@
     0,
     134,
     212
+   ],
+   [
+    70.29,
+    0,
+    0,
+    134,
+    212
    ]
   ],
   "obh:news-bread": [
@@ -172278,6 +172576,13 @@
     192,
     324,
     22
+   ],
+   [
+    69.79,
+    370,
+    192,
+    324,
+    22
    ]
   ],
   "obh:news-glemway": [
@@ -173645,6 +173950,13 @@
     277,
     164,
     7
+   ],
+   [
+    66.29,
+    93,
+    277,
+    164,
+    7
    ]
   ],
   "kids:dih-footasleep": [
@@ -175005,6 +175317,13 @@
     0,
     1414,
     215
+   ],
+   [
+    66.04,
+    4,
+    0,
+    1414,
+    215
    ]
   ],
   "obh:news-dewalt": [
@@ -176309,6 +176628,13 @@
     306,
     233000,
     508
+   ],
+   [
+    63.29,
+    655,
+    306,
+    233000,
+    508
    ]
   ],
   "kids:dih-voice": [
@@ -177585,6 +177911,13 @@
     0,
     140,
     410
+   ],
+   [
+    62.04,
+    2,
+    0,
+    140,
+    410
    ]
   ],
   "obh:news-mahomes": [
@@ -178826,6 +179159,13 @@
     284,
     305,
     278
+   ],
+   [
+    60.29,
+    911,
+    284,
+    305,
+    278
    ]
   ],
   "kids:dih-growl": [
@@ -180046,6 +180386,13 @@
     0,
     161,
     226
+   ],
+   [
+    59.04,
+    2,
+    0,
+    161,
+    226
    ]
   ],
   "kids:dih-blink": [
@@ -181000,6 +181347,13 @@
     0,
     193,
     216
+   ],
+   [
+    46.29,
+    0,
+    0,
+    193,
+    216
    ]
   ],
   "obh:news-dak": [
@@ -181940,6 +182294,13 @@
     155,
     216,
     38000
+   ],
+   [
+    45.79,
+    1090,
+    155,
+    216,
+    38000
    ]
   ],
   "obh:news-dewalt2": [
@@ -182810,6 +183171,13 @@
     183,
     10600,
     261
+   ],
+   [
+    42.29,
+    45,
+    183,
+    10600,
+    261
    ]
   ],
   "kids:dih-bruise": [
@@ -183673,6 +184041,13 @@
     1,
     567,
     295
+   ],
+   [
+    42.04,
+    2,
+    1,
+    567,
+    295
    ]
   ],
   "obh:news-treenext": [
@@ -184480,6 +184855,13 @@
     286,
     183,
     241
+   ],
+   [
+    39.29,
+    260,
+    286,
+    183,
+    241
    ]
   ],
   "kids:dih-onion": [
@@ -185259,6 +185641,13 @@
     0,
     321,
     267
+   ],
+   [
+    38.04,
+    0,
+    0,
+    321,
+    267
    ]
   ],
   "obh:news-balloonhouse": [
@@ -186003,6 +186392,13 @@
     153,
     290,
     157
+   ],
+   [
+    36.29,
+    371,
+    153,
+    290,
+    157
    ]
   ],
   "kids:dih-goosebumps": [
@@ -186726,6 +187122,13 @@
     0,
     129,
     282
+   ],
+   [
+    35.04,
+    0,
+    0,
+    129,
+    282
    ]
   ],
   "kids:dih-hiccup": [
@@ -187183,6 +187586,13 @@
     0,
     913,
     219
+   ],
+   [
+    22.29,
+    1,
+    0,
+    917,
+    220
    ]
   ],
   "obh:news-solstice": [
@@ -187626,6 +188036,13 @@
     204,
     306,
     514
+   ],
+   [
+    21.79,
+    93,
+    204,
+    306,
+    515
    ]
   ],
   "obh:news-punch": [
@@ -187999,6 +188416,13 @@
     275,
     7,
     213
+   ],
+   [
+    18.29,
+    969,
+    275,
+    7,
+    214
    ]
   ],
   "kids:dih-tv": [
@@ -188463,6 +188887,13 @@
     0,
     1535,
     1600
+   ],
+   [
+    18.13,
+    0,
+    0,
+    1535,
+    1600
    ]
   ],
   "obh:news-storm1": [
@@ -188787,6 +189218,13 @@
     201,
     1248,
     267
+   ],
+   [
+    15.54,
+    282,
+    201,
+    1253,
+    268
    ]
   ],
   "kids:dih2-parking": [
@@ -189076,6 +189514,13 @@
     0,
     144,
     206
+   ],
+   [
+    14.04,
+    14,
+    0,
+    144,
+    206
    ]
   ],
   "obh:news-sawrule": [
@@ -189330,6 +189775,13 @@
     94,
     1155,
     306
+   ],
+   [
+    12.54,
+    45,
+    94,
+    1159,
+    306
    ]
   ],
   "kids:dih2-taxes": [
@@ -189552,6 +190004,13 @@
    ],
    [
     10.8,
+    3,
+    0,
+    1367,
+    null
+   ],
+   [
+    11.04,
     3,
     0,
     1367,
@@ -191947,7 +192406,7 @@
      893,
      90,
      136,
-     256,
+     258,
      15
     ],
     "turnsout:morrell": [
@@ -192045,14 +192504,14 @@
      93,
      204,
      306,
-     514,
+     515,
      9
     ],
     "obh:news-punch": [
      969,
      275,
      7,
-     213,
+     214,
      31
     ],
     "obh:news-dewalt2": [
@@ -192065,15 +192524,15 @@
     "obh:news-sawrule": [
      45,
      94,
-     1155,
+     1159,
      306,
      12
     ],
     "obh:news-storm1": [
      282,
      201,
-     1248,
-     267,
+     1253,
+     268,
      8
     ],
     "kids:dih-helmet": [
@@ -192121,8 +192580,8 @@
     "kids:dih-hiccup": [
      1,
      0,
-     913,
-     219,
+     917,
+     220,
      14
     ],
     "kids:dih-tv": [
@@ -192150,22 +192609,22 @@
   }
  ],
  "facebook": {
-  "t": "2026-12-22T11:33:55.678Z",
+  "t": "2026-12-22T11:48:36.442Z",
   "pages": {
    "turnsout": {
     "followers": 38,
     "reels": 10,
-    "views": 13743
+    "views": 13745
    },
    "obh": {
     "followers": 49,
     "reels": 10,
-    "views": 40745
+    "views": 40748
    },
    "kids": {
-    "followers": 3,
+    "followers": 4,
     "reels": 10,
-    "views": 3950
+    "views": 3952
    }
   }
  }
