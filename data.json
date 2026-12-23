@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:47:35+00:00",
+ "generatedAt": "2026-12-23T23:05:38+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T22:46:52.676Z",
-  "Instagram": "2026-12-23T22:47:01.567Z",
-  "YouTube Studio": "2026-12-23T22:02:18.402Z"
+  "TikTok": "2026-12-23T23:01:43.816Z",
+  "Instagram": "2026-12-23T23:01:52.423Z",
+  "YouTube Studio": "2026-12-23T23:01:52.595Z"
  },
  "posts": [
   {
@@ -1749,9 +1749,9 @@
    "when": "2026-12-23T12:04:00-05:00",
    "key": "comair3272",
    "ytId": "wC1-uTFmW2g",
-   "stayed": 50,
+   "stayed": 37.5,
    "avgView": 17,
-   "studioViews": 5
+   "studioViews": 7
   },
   {
    "id": "2026-12-23-1200-tiktok",
@@ -1780,7 +1780,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
    "when": "2026-12-23T12:08:00-05:00",
    "key": "comair3272",
-   "views": 163
+   "views": 166
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -1794,9 +1794,9 @@
    "when": "2026-12-23T16:01:00-05:00",
    "key": "iroquois",
    "ytId": "PO3XieNSYQ4",
-   "stayed": null,
-   "avgView": 0,
-   "studioViews": 3
+   "stayed": 20,
+   "avgView": 5,
+   "studioViews": 7
   },
   {
    "id": "2026-12-23-1600-tiktok",
@@ -1825,7 +1825,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
    "key": "iroquois",
-   "views": 20
+   "views": 24
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -1839,9 +1839,9 @@
    "when": "2026-12-23T08:01:00-05:00",
    "key": "andes",
    "ytId": "_Je-x_EoepE",
-   "stayed": 25.6,
+   "stayed": 25,
    "avgView": 57,
-   "studioViews": 33
+   "studioViews": 34
   },
   {
    "id": "2026-12-23-0800-tiktok",
@@ -2159,6 +2159,42 @@
    "url": "",
    "when": "2026-12-24T12:00:00-05:00",
    "key": "tangiwai2"
+  },
+  {
+   "id": "2026-12-25-1600-youtube",
+   "day": "2026-12-25",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Johnstown flood",
+   "title": "The Fishing Club Said: You Are in No Danger #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T16:00:00-05:00",
+   "key": "johnstown"
+  },
+  {
+   "id": "2026-12-25-1600-tiktok",
+   "day": "2026-12-25",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Johnstown flood",
+   "title": "The Fishing Club Said: You Are in No Danger #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T16:00:00-05:00",
+   "key": "johnstown"
+  },
+  {
+   "id": "2026-12-25-1600-instagram",
+   "day": "2026-12-25",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Johnstown flood",
+   "title": "The Fishing Club Said: You Are in No Danger #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T16:00:00-05:00",
+   "key": "johnstown"
   }
  ],
  "retro": [
