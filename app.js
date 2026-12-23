@@ -339,6 +339,8 @@
       if (rows.before && reach) put(first, c, rows.before);
       for (const x of rows) if (x.key >= start) put(g === 'week' ? wkey(x.key) : x.key, c, x.by);
     }
+    // Kyle, 12-23: "when we are looking at 30 days why aren't all these charts showing the last 30 days?" A 7 or 30 day range draws every day (or week) of it, empty ones too
+    if (r === '7d' || r === '30d') for (let k = start; k <= todayKey(); k = addDays(k, 1)) { const kk = g === 'week' ? wkey(k) : k; if (!m.has(kk)) m.set(kk, { key: kk, by: Object.fromEntries(pls.map((p) => [p, 0])), ch: Object.fromEntries(cs.map((c) => [c, 0])), total: 0 }); }
     return [...m.values()].sort((a, b) => a.key.localeCompare(b.key)).map((e) => ({ ...e, label: (e.key === first ? 'to ' : g === 'week' ? 'wk ' : '') + dlabel(g === 'week' && e.key === first ? addDays(e.key, 6) : e.key),
       head: e.key === first ? `Everything counted up to ${g === 'week' ? 'the week of ' : ''}${dlabel(e.key)}` : `${g === 'week' ? 'Week of ' : ''}${dlabel(e.key)}${e.key === todayKey() ? ' (so far)' : ''}` }));
   }
@@ -539,7 +541,7 @@
       head('posts', 'Posted today', inR.length, `of ${tgt}`);
       $('#an-posts').innerHTML = inR.length ? `<ul class="vlist">${inR.map((v) => `<li><a href="${vhref(v)}"><span class="dot ${CC[v.channel]}"></span>${esc(noEmoji(v.title))}<span class="n">${esc(hm(v.published))} · ${fmt(v.total)}</span></a></li>`).join('')}</ul>` : '<p class="empty">Nothing posted yet today.</p>';
     } else {
-      const first = inR.map((v) => v.day).sort()[0] || todayKey(), m = new Map();
+      const first = r === '7d' || r === '30d' ? start : inR.map((v) => v.day).sort()[0] || todayKey(), m = new Map();
       for (let k = first; k <= todayKey(); k = addDays(k, 1)) { const kk = wk ? wkey(k) : k; if (!m.has(kk)) m.set(kk, { key: kk, by: Object.fromEntries(cs.map((c) => [c, 0])), total: 0 }); }
       for (const v of inR) { const e = m.get(wk ? wkey(v.day) : v.day); if (e) { e.by[v.channel]++; e.total++; } }
       const cparts = cs.map((c) => [CC[c], c, NAMES[c]]);
@@ -554,7 +556,7 @@
         ...series('followers', cs2, ps).filter((x) => dkey(x.t) >= start).map((x) => { const s = add((p) => x.by[p]); return s == null ? null : [x.t, s]; }).filter(Boolean)];
     };
     $('#an-followers-head').innerHTML = `<b>${fmt(Fn.total)}</b>${all ? 'followers' : signed(F.total) + ' ' + rangeWord(r)}`;
-    lineChart($('#an-followers'), (fch ? cs.map((c) => ({ name: NAMES[c], cls: CC[c], pts: fpts([c], pls) })) : pls.map((p) => ({ name: p, cls: PC[p], pts: fpts(cs, [p]) }))).filter((s) => s.pts.length), { endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Followers over time', empty: 'No follower readings for this range yet.' });
+    lineChart($('#an-followers'), (fch ? cs.map((c) => ({ name: NAMES[c], cls: CC[c], pts: fpts([c], pls) })) : pls.map((p) => ({ name: p, cls: PC[p], pts: fpts(cs, [p]) }))).filter((s) => s.pts.length), { ...(r === '7d' || r === '30d' ? { x0: +new Date(rangeStart(r) + 'T00:00') } : {}), endLabels: true, xticks: timeTicks, xname: (t) => when(new Date(t).toISOString()), aria: 'Followers over time', empty: 'No follower readings for this range yet.' });
     legend($('#an-followers-legend'), fch ? cs.map((c) => [CC[c], NAMES[c], true]) : pls.map((p) => [PC[p], p, true]));
     // --- every video, the platforms, then the sections ---
     state.tvs = vs; videoTable();
@@ -918,7 +920,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 29;
+  const BUILD = 30;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
