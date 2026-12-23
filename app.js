@@ -918,7 +918,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 28;
+  const BUILD = 29;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
@@ -927,11 +927,13 @@
     const btn = $('#refresh'), lab = btn.querySelector('.label'), fb = $('#feedback'); btn.disabled = true; lab.textContent = '…';
     const [a, d, f1, f2, f3] = await Promise.all([file('main', 'analytics.json'), file('main', 'data.json'), file('live-data', 'youtube.json'), file('live-data', 'youtube-obh.json'), file('live-data', 'youtube-kids.json')]);
     if (a) {
+      const was = state.a && state.a.generatedAt;
       state.a = prepare(a, [f1, f2, f3]); if (d) state.d = d;
       // the Mac reads the YouTube feeds itself on every run; GitHub's own feed read is mentioned only when it is newer (GitHub runs its timer only a few times a day)
       const feedNewer = state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt);
       btn.title = `Numbers read ${ago(state.a.generatedAt)}. Press to read them again; the page also does every 5 minutes.`;
-      fb.hidden = true; fb.textContent = '';
+      const same = manual && was && was === state.a.generatedAt;   // a press that finds nothing newer says so (Kyle, 12-23: "why is the refresh button not working?")
+      fb.hidden = !same; fb.textContent = same ? `Checked just now: nothing newer yet. The latest numbers were read at ${new Date(state.a.generatedAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}; the Mac sends new ones about every 15 minutes (the run on the hour takes about 20).` : '';
       draw();
     } else { fb.hidden = false; fb.textContent = 'Could not reach GitHub. Check the connection and press Refresh again.'; if (!state.a) $$('[data-panel]:not([hidden]) .chart, #ov-tiles').forEach((e) => { e.innerHTML = '<p class="empty">No data yet.</p>'; }); }
     btn.disabled = false; lab.textContent = state.a ? ago(state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt) ? state.a.feedCheckedAt : state.a.generatedAt) : 'Refresh';   // the button says how old the numbers are
