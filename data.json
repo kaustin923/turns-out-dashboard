@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:16:57+00:00",
+ "generatedAt": "2026-12-23T00:36:06+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T00:16:18.069Z",
-  "Instagram": "2026-12-23T00:16:26.653Z",
+  "TikTok": "2026-12-23T00:35:28.608Z",
+  "Instagram": "2026-12-23T00:35:37.005Z",
   "YouTube Studio": "2026-12-23T00:01:26.899Z"
  },
  "posts": [
@@ -1206,8 +1206,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhJn-YFA1Sp/",
    "when": "2026-12-19T19:34:00-05:00",
-   "key": "big-thompson",
-   "views": 1638
+   "key": "big-thompson"
   },
   {
    "id": "2026-12-17-repost-buffalo-creek-tiktok",
@@ -1272,7 +1271,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhK-V3bA_4-/",
    "when": "2026-12-20T08:10:00-05:00",
    "key": "megantic",
-   "views": 1974
+   "views": 1975
   },
   {
    "id": "2026-12-20-1200-youtube",
@@ -1530,7 +1529,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhOxiyEgNVY/",
    "when": "2026-12-21T19:35:00-05:00",
    "key": "morrell",
-   "views": 1710
+   "views": 1711
   },
   {
    "id": "2026-12-21-0800-youtube",
@@ -1558,11 +1557,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-21T08:02:00-05:00",
-   "key": "taum-sauk",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:00"
+   "key": "taum-sauk"
   },
   {
    "id": "2026-12-21-0800-instagram",
@@ -1620,7 +1615,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhQHb9agMV_/",
    "when": "2026-12-22T08:07:00-05:00",
    "key": "southwest",
-   "views": 457
+   "views": 468
   },
   {
    "id": "2026-12-22-1600-youtube",
@@ -1665,7 +1660,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhQ-VQWAvJy/",
    "when": "2026-12-22T16:05:00-05:00",
    "key": "rudolph",
-   "views": 22
+   "views": 23
   },
   {
    "id": "2026-12-22-1200-youtube",
@@ -1710,7 +1705,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhQi6ANAK-E/",
    "when": "2026-12-22T12:06:00-05:00",
    "key": "earthrise",
-   "views": 68
+   "views": 69
   },
   {
    "id": "2026-12-22-1930-youtube",
@@ -1719,10 +1714,14 @@
    "platform": "YouTube",
    "video": "Christmas truce",
    "title": "The Christmas Truce Had No Order. The Next Year Had One",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-22T19:30:00-05:00",
-   "key": "truce"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/Tb1bNBHPVh4",
+   "when": "2026-12-22T19:31:00-05:00",
+   "key": "truce",
+   "ytId": "Tb1bNBHPVh4",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-22-1930-tiktok",
@@ -1731,10 +1730,14 @@
    "platform": "TikTok",
    "video": "Christmas truce",
    "title": "The Christmas Truce Had No Order. The Next Year Had One",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-22T19:30:00-05:00",
-   "key": "truce"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-22T19:32:00-05:00",
+   "key": "truce",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:55"
   },
   {
    "id": "2026-12-22-1930-instagram",
@@ -1743,10 +1746,11 @@
    "platform": "Instagram",
    "video": "Christmas truce",
    "title": "The Christmas Truce Had No Order. The Next Year Had One",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-22T19:30:00-05:00",
-   "key": "truce"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhRWW1Ag6Cf/",
+   "when": "2026-12-22T19:35:00-05:00",
+   "key": "truce",
+   "views": 0
   },
   {
    "id": "2026-12-23-1200-youtube",
