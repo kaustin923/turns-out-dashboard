@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:47:11+00:00",
+ "generatedAt": "2026-12-23T17:12:24+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T16:46:27.112Z",
-  "Instagram": "2026-12-23T16:46:35.732Z",
-  "YouTube Studio": "2026-12-23T16:01:35.784Z"
+  "TikTok": "2026-12-23T17:08:47.276Z",
+  "Instagram": "2026-12-23T17:08:56.051Z",
+  "YouTube Studio": "2026-12-23T17:08:56.391Z"
  },
  "posts": [
   {
@@ -1310,8 +1310,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhLZ0OvAtYb/",
    "when": "2026-12-20T12:10:00-05:00",
-   "key": "rana-plaza",
-   "views": 303
+   "key": "rana-plaza"
   },
   {
    "id": "2026-12-20-1930-youtube",
@@ -1450,7 +1449,7 @@
    "ytId": "6YDuKOpr7Hw",
    "stayed": 45.6,
    "avgView": 15,
-   "studioViews": 971
+   "studioViews": 970
   },
   {
    "id": "2026-12-21-1600-tiktok",
@@ -1462,11 +1461,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-21T16:02:00-05:00",
-   "key": "beverly-hills",
-   "views": 91,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:45"
+   "key": "beverly-hills"
   },
   {
    "id": "2026-12-21-1600-instagram",
@@ -1669,9 +1664,9 @@
    "when": "2026-12-22T12:01:00-05:00",
    "key": "earthrise",
    "ytId": "0L1IsLDypFI",
-   "stayed": 48.9,
+   "stayed": 47.9,
    "avgView": 18,
-   "studioViews": 49
+   "studioViews": 50
   },
   {
    "id": "2026-12-22-1200-tiktok",
@@ -1700,7 +1695,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhQi6ANAK-E/",
    "when": "2026-12-22T12:06:00-05:00",
    "key": "earthrise",
-   "views": 131
+   "views": 132
   },
   {
    "id": "2026-12-22-1930-youtube",
@@ -1754,10 +1749,14 @@
    "platform": "YouTube",
    "video": "Comair 3272",
    "title": "The Controller Asked for 150 Knots. The Wing Had Ice on It",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T12:00:00-05:00",
-   "key": "comair3272"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/wC1-uTFmW2g",
+   "when": "2026-12-23T12:04:00-05:00",
+   "key": "comair3272",
+   "ytId": "wC1-uTFmW2g",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-23-1200-tiktok",
@@ -1766,10 +1765,14 @@
    "platform": "TikTok",
    "video": "Comair 3272",
    "title": "The Controller Asked for 150 Knots. The Wing Had Ice on It",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T12:00:00-05:00",
-   "key": "comair3272"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-23T12:05:00-05:00",
+   "key": "comair3272",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:00"
   },
   {
    "id": "2026-12-23-1200-instagram",
@@ -1778,10 +1781,11 @@
    "platform": "Instagram",
    "video": "Comair 3272",
    "title": "The Controller Asked for 150 Knots. The Wing Had Ice on It",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T12:00:00-05:00",
-   "key": "comair3272"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
+   "when": "2026-12-23T12:08:00-05:00",
+   "key": "comair3272",
+   "views": 0
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -1831,8 +1835,8 @@
    "when": "2026-12-23T08:01:00-05:00",
    "key": "andes",
    "ytId": "_Je-x_EoepE",
-   "stayed": 28.1,
-   "avgView": 47,
+   "stayed": 28.6,
+   "avgView": 49,
    "studioViews": 28
   },
   {
