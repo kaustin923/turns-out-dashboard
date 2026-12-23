@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:47:26+00:00",
+ "generatedAt": "2026-12-23T21:11:39+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T20:46:43.835Z",
-  "Instagram": "2026-12-23T20:46:52.449Z",
-  "YouTube Studio": "2026-12-23T20:01:43.946Z"
+  "TikTok": "2026-12-23T21:07:46.846Z",
+  "Instagram": "2026-12-23T21:07:55.239Z",
+  "YouTube Studio": "2026-12-23T21:07:55.494Z"
  },
  "posts": [
   {
@@ -1391,8 +1391,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhL0vERAcMD/",
    "when": "2026-12-20T16:05:00-05:00",
-   "key": "united173",
-   "views": 1071
+   "key": "united173"
   },
   {
    "id": "2026-12-21-1200-youtube",
@@ -1447,9 +1446,9 @@
    "when": "2026-12-21T16:01:00-05:00",
    "key": "beverly-hills",
    "ytId": "6YDuKOpr7Hw",
-   "stayed": 45.6,
+   "stayed": 45.5,
    "avgView": 15,
-   "studioViews": 970
+   "studioViews": 971
   },
   {
    "id": "2026-12-21-1600-tiktok",
@@ -1502,11 +1501,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-21T19:32:00-05:00",
-   "key": "morrell",
-   "views": 32,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:55"
+   "key": "morrell"
   },
   {
    "id": "2026-12-21-1930-instagram",
@@ -1574,9 +1569,9 @@
    "when": "2026-12-22T08:01:00-05:00",
    "key": "southwest",
    "ytId": "ctt5jHWRCNw",
-   "stayed": 68.6,
-   "avgView": 123,
-   "studioViews": 268
+   "stayed": 68.7,
+   "avgView": 122,
+   "studioViews": 269
   },
   {
    "id": "2026-12-22-0800-tiktok",
@@ -1709,9 +1704,9 @@
    "when": "2026-12-22T19:31:00-05:00",
    "key": "truce",
    "ytId": "Tb1bNBHPVh4",
-   "stayed": 40.5,
-   "avgView": 22,
-   "studioViews": 116
+   "stayed": 41.1,
+   "avgView": 21,
+   "studioViews": 117
   },
   {
    "id": "2026-12-22-1930-tiktok",
@@ -1754,9 +1749,9 @@
    "when": "2026-12-23T12:04:00-05:00",
    "key": "comair3272",
    "ytId": "wC1-uTFmW2g",
-   "stayed": 33.3,
+   "stayed": 25,
    "avgView": 13,
-   "studioViews": 3
+   "studioViews": 4
   },
   {
    "id": "2026-12-23-1200-tiktok",
@@ -1785,7 +1780,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
    "when": "2026-12-23T12:08:00-05:00",
    "key": "comair3272",
-   "views": 154
+   "views": 158
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -1794,10 +1789,14 @@
    "platform": "YouTube",
    "video": "Iroquois Theatre",
    "title": "A Fire Captain Warned Them Days Before the Theatre Opened",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T16:00:00-05:00",
-   "key": "iroquois"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/PO3XieNSYQ4",
+   "when": "2026-12-23T16:01:00-05:00",
+   "key": "iroquois",
+   "ytId": "PO3XieNSYQ4",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-23-1600-tiktok",
@@ -1806,10 +1805,14 @@
    "platform": "TikTok",
    "video": "Iroquois Theatre",
    "title": "A Fire Captain Warned Them Days Before the Theatre Opened",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T16:00:00-05:00",
-   "key": "iroquois"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-23T16:02:00-05:00",
+   "key": "iroquois",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:53"
   },
   {
    "id": "2026-12-23-1600-instagram",
@@ -1818,10 +1821,11 @@
    "platform": "Instagram",
    "video": "Iroquois Theatre",
    "title": "A Fire Captain Warned Them Days Before the Theatre Opened",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T16:00:00-05:00",
-   "key": "iroquois"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
+   "when": "2026-12-23T16:07:00-05:00",
+   "key": "iroquois",
+   "views": 0
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -1835,9 +1839,9 @@
    "when": "2026-12-23T08:01:00-05:00",
    "key": "andes",
    "ytId": "_Je-x_EoepE",
-   "stayed": 27,
+   "stayed": 26.3,
    "avgView": 57,
-   "studioViews": 31
+   "studioViews": 32
   },
   {
    "id": "2026-12-23-0800-tiktok",
