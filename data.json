@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:47:25+00:00",
+ "generatedAt": "2026-12-23T20:05:13+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T19:46:39.980Z",
-  "Instagram": "2026-12-23T19:46:48.611Z",
-  "YouTube Studio": "2026-12-23T19:01:44.809Z"
+  "TikTok": "2026-12-23T20:01:35.267Z",
+  "Instagram": "2026-12-23T20:01:43.760Z",
+  "YouTube Studio": "2026-12-23T20:01:43.946Z"
  },
  "posts": [
   {
@@ -735,7 +735,7 @@
    "platform": "YouTube",
    "video": "Tangiwai",
    "title": "The Man With the Torch 🔦",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T12:00:00-05:00",
    "key": "tangiwai"
@@ -747,7 +747,7 @@
    "platform": "TikTok",
    "video": "Tangiwai",
    "title": "The Man With the Torch 🔦",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T12:00:00-05:00",
    "key": "tangiwai"
@@ -759,7 +759,7 @@
    "platform": "Instagram",
    "video": "Tangiwai",
    "title": "The Man With the Torch 🔦",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T12:00:00-05:00",
    "key": "tangiwai"
@@ -1407,7 +1407,7 @@
    "key": "marcinelle",
    "ytId": "9bU2DIImF5s",
    "stayed": 55.6,
-   "avgView": null,
+   "avgView": 17,
    "studioViews": 28
   },
   {
@@ -1619,9 +1619,9 @@
    "when": "2026-12-22T16:01:00-05:00",
    "key": "rudolph",
    "ytId": "IKAOlZ-lb4A",
-   "stayed": 61.3,
+   "stayed": 60.7,
    "avgView": 33,
-   "studioViews": 122
+   "studioViews": 123
   },
   {
    "id": "2026-12-22-1600-tiktok",
@@ -1754,9 +1754,9 @@
    "when": "2026-12-23T12:04:00-05:00",
    "key": "comair3272",
    "ytId": "wC1-uTFmW2g",
-   "stayed": 100,
+   "stayed": 33.3,
    "avgView": 13,
-   "studioViews": 1
+   "studioViews": 3
   },
   {
    "id": "2026-12-23-1200-tiktok",
@@ -1769,7 +1769,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-23T12:05:00-05:00",
    "key": "comair3272",
-   "views": 88,
+   "views": 90,
    "likes": 2,
    "comments": 0,
    "length": "01:00"
@@ -1785,7 +1785,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
    "when": "2026-12-23T12:08:00-05:00",
    "key": "comair3272",
-   "views": 146
+   "views": 150
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -2119,6 +2119,42 @@
    "url": "",
    "when": "2026-12-24T16:00:00-05:00",
    "key": "silver-bridge"
+  },
+  {
+   "id": "2026-12-24-1200-youtube-tangiwai2",
+   "day": "2026-12-24",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "Tangiwai (re-cut)",
+   "title": "The Man Who Ran at the Express With a Torch",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T12:00:00-05:00",
+   "key": "tangiwai2"
+  },
+  {
+   "id": "2026-12-24-1200-tiktok-tangiwai2",
+   "day": "2026-12-24",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "Tangiwai (re-cut)",
+   "title": "The Man Who Ran at the Express With a Torch",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T12:00:00-05:00",
+   "key": "tangiwai2"
+  },
+  {
+   "id": "2026-12-24-1200-instagram-tangiwai2",
+   "day": "2026-12-24",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "Tangiwai (re-cut)",
+   "title": "The Man Who Ran at the Express With a Torch",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T12:00:00-05:00",
+   "key": "tangiwai2"
   }
  ],
  "retro": [
