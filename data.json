@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:04:25+00:00",
+ "generatedAt": "2026-12-23T12:16:55+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T12:01:26.694Z",
-  "Instagram": "2026-12-23T12:01:35.171Z",
+  "TikTok": "2026-12-23T12:16:18.342Z",
+  "Instagram": "2026-12-23T12:16:26.865Z",
   "YouTube Studio": "2026-12-23T12:01:35.328Z"
  },
  "posts": [
@@ -1903,7 +1903,7 @@
    "platform": "YouTube",
    "video": "Santa 1955",
    "title": "Santa Tracking Started With a Picture Pinned to a Radar Board",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T16:00:00-05:00",
    "key": "santa1955"
@@ -1915,7 +1915,7 @@
    "platform": "TikTok",
    "video": "Santa 1955",
    "title": "Santa Tracking Started With a Picture Pinned to a Radar Board",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T16:00:00-05:00",
    "key": "santa1955"
@@ -1927,7 +1927,7 @@
    "platform": "Instagram",
    "video": "Santa 1955",
    "title": "Santa Tracking Started With a Picture Pinned to a Radar Board",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T16:00:00-05:00",
    "key": "santa1955"
@@ -1939,7 +1939,7 @@
    "platform": "YouTube",
    "video": "Hurtgen cabin",
    "title": "Three Americans, Four Germans, One Cabin, One Rule",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T19:30:00-05:00",
    "key": "hurtgen-cabin"
@@ -1951,7 +1951,7 @@
    "platform": "TikTok",
    "video": "Hurtgen cabin",
    "title": "Three Americans, Four Germans, One Cabin, One Rule",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T19:30:00-05:00",
    "key": "hurtgen-cabin"
@@ -1963,7 +1963,7 @@
    "platform": "Instagram",
    "video": "Hurtgen cabin",
    "title": "Three Americans, Four Germans, One Cabin, One Rule",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T19:30:00-05:00",
    "key": "hurtgen-cabin"
@@ -1975,7 +1975,7 @@
    "platform": "YouTube",
    "video": "Stigler and Brown",
    "title": "He Saw the Gunner Never Move. He Didn't Fire.",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T08:00:00-05:00",
    "key": "stigler-brown"
@@ -1987,7 +1987,7 @@
    "platform": "TikTok",
    "video": "Stigler and Brown",
    "title": "He Saw the Gunner Never Move. He Didn't Fire.",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T08:00:00-05:00",
    "key": "stigler-brown"
@@ -1999,10 +1999,118 @@
    "platform": "Instagram",
    "video": "Stigler and Brown",
    "title": "He Saw the Gunner Never Move. He Didn't Fire.",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2026-12-24T08:00:00-05:00",
    "key": "stigler-brown"
+  },
+  {
+   "id": "2026-12-24-0800-youtube-eastern401",
+   "day": "2026-12-24",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Eastern 401: the light bulb",
+   "title": "Four Men, One Light Bulb, and Nobody Watching the Altitude",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T08:00:00-05:00",
+   "key": "eastern401"
+  },
+  {
+   "id": "2026-12-24-0800-tiktok-eastern401",
+   "day": "2026-12-24",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Eastern 401: the light bulb",
+   "title": "Four Men, One Light Bulb, and Nobody Watching the Altitude",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T08:00:00-05:00",
+   "key": "eastern401"
+  },
+  {
+   "id": "2026-12-24-0800-instagram-eastern401",
+   "day": "2026-12-24",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Eastern 401: the light bulb",
+   "title": "Four Men, One Light Bulb, and Nobody Watching the Altitude",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T08:00:00-05:00",
+   "key": "eastern401"
+  },
+  {
+   "id": "2026-12-24-1930-youtube-teton-dam",
+   "day": "2026-12-24",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Teton Dam: who he called",
+   "title": "The Leak Swallowed Two Bulldozers. Then the Dam. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T19:30:00-05:00",
+   "key": "teton-dam"
+  },
+  {
+   "id": "2026-12-24-1930-tiktok-teton-dam",
+   "day": "2026-12-24",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Teton Dam: who he called",
+   "title": "The Leak Swallowed Two Bulldozers. Then the Dam. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T19:30:00-05:00",
+   "key": "teton-dam"
+  },
+  {
+   "id": "2026-12-24-1930-instagram-teton-dam",
+   "day": "2026-12-24",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Teton Dam: who he called",
+   "title": "The Leak Swallowed Two Bulldozers. Then the Dam. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T19:30:00-05:00",
+   "key": "teton-dam"
+  },
+  {
+   "id": "2026-12-24-1600-youtube-silver-bridge",
+   "day": "2026-12-24",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Silver Bridge: the hidden crack",
+   "title": "They Were Stopped on the Bridge When It Began to Shake",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T16:00:00-05:00",
+   "key": "silver-bridge"
+  },
+  {
+   "id": "2026-12-24-1600-tiktok-silver-bridge",
+   "day": "2026-12-24",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Silver Bridge: the hidden crack",
+   "title": "They Were Stopped on the Bridge When It Began to Shake",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T16:00:00-05:00",
+   "key": "silver-bridge"
+  },
+  {
+   "id": "2026-12-24-1600-instagram-silver-bridge",
+   "day": "2026-12-24",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Silver Bridge: the hidden crack",
+   "title": "They Were Stopped on the Bridge When It Began to Shake",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-24T16:00:00-05:00",
+   "key": "silver-bridge"
   }
  ],
  "retro": [
