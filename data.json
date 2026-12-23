@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:27:18+00:00",
+ "generatedAt": "2026-12-23T23:32:38+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-23T23:26:34.845Z",
-  "Instagram": "2026-12-23T23:26:43.355Z",
+  "TikTok": "2026-12-23T23:31:52.709Z",
+  "Instagram": "2026-12-23T23:32:01.283Z",
   "YouTube Studio": "2026-12-23T23:01:52.595Z"
  },
  "posts": [
@@ -1825,7 +1825,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
    "key": "iroquois",
-   "views": 32
+   "views": 33
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -2195,6 +2195,114 @@
    "url": "",
    "when": "2026-12-25T16:00:00-05:00",
    "key": "johnstown"
+  },
+  {
+   "id": "2026-12-25-1930-youtube",
+   "day": "2026-12-25",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Tay Bridge",
+   "title": "This Engine Fell With Its Bridge, Then Worked 39 More Years #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T19:30:00-05:00",
+   "key": "tay-bridge"
+  },
+  {
+   "id": "2026-12-25-1930-tiktok",
+   "day": "2026-12-25",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Tay Bridge",
+   "title": "This Engine Fell With Its Bridge, Then Worked 39 More Years #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T19:30:00-05:00",
+   "key": "tay-bridge"
+  },
+  {
+   "id": "2026-12-25-1930-instagram",
+   "day": "2026-12-25",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Tay Bridge",
+   "title": "This Engine Fell With Its Bridge, Then Worked 39 More Years #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T19:30:00-05:00",
+   "key": "tay-bridge"
+  },
+  {
+   "id": "2026-12-25-0800-youtube",
+   "day": "2026-12-25",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "Kingston ash spill",
+   "title": "The Wall Was Checked That Day. It Broke That Night. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T08:00:00-05:00",
+   "key": "kingston-ash"
+  },
+  {
+   "id": "2026-12-25-0800-tiktok",
+   "day": "2026-12-25",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "Kingston ash spill",
+   "title": "The Wall Was Checked That Day. It Broke That Night. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T08:00:00-05:00",
+   "key": "kingston-ash"
+  },
+  {
+   "id": "2026-12-25-0800-instagram",
+   "day": "2026-12-25",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "Kingston ash spill",
+   "title": "The Wall Was Checked That Day. It Broke That Night. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T08:00:00-05:00",
+   "key": "kingston-ash"
+  },
+  {
+   "id": "2026-12-25-1200-youtube",
+   "day": "2026-12-25",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "Quebec Bridge",
+   "title": "The Telegram Said No More Load. The Bridge Fell at 5:31 #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T12:00:00-05:00",
+   "key": "quebec-bridge"
+  },
+  {
+   "id": "2026-12-25-1200-tiktok",
+   "day": "2026-12-25",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "Quebec Bridge",
+   "title": "The Telegram Said No More Load. The Bridge Fell at 5:31 #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T12:00:00-05:00",
+   "key": "quebec-bridge"
+  },
+  {
+   "id": "2026-12-25-1200-instagram",
+   "day": "2026-12-25",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "Quebec Bridge",
+   "title": "The Telegram Said No More Load. The Bridge Fell at 5:31 #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-25T12:00:00-05:00",
+   "key": "quebec-bridge"
   }
  ],
  "retro": [
