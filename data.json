@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:52:16+00:00",
+ "generatedAt": "2026-12-24T01:05:57+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-24T00:51:35.734Z",
-  "Instagram": "2026-12-24T00:51:44.198Z",
-  "YouTube Studio": "2026-12-24T00:02:01.943Z"
+  "TikTok": "2026-12-24T01:01:53.084Z",
+  "Instagram": "2026-12-24T01:02:01.605Z",
+  "YouTube Studio": "2026-12-24T01:02:01.914Z"
  },
  "posts": [
   {
@@ -1568,9 +1568,9 @@
    "when": "2026-12-22T08:01:00-05:00",
    "key": "southwest",
    "ytId": "ctt5jHWRCNw",
-   "stayed": 68.7,
+   "stayed": 68.9,
    "avgView": 122,
-   "studioViews": 269
+   "studioViews": 270
   },
   {
    "id": "2026-12-22-0800-tiktok",
@@ -1654,9 +1654,9 @@
    "when": "2026-12-22T12:01:00-05:00",
    "key": "earthrise",
    "ytId": "0L1IsLDypFI",
-   "stayed": 47.9,
+   "stayed": 60.7,
    "avgView": 18,
-   "studioViews": 50
+   "studioViews": null
   },
   {
    "id": "2026-12-22-1200-tiktok",
@@ -1744,7 +1744,7 @@
    "when": "2026-12-23T12:04:00-05:00",
    "key": "comair3272",
    "ytId": "wC1-uTFmW2g",
-   "stayed": 27.3,
+   "stayed": 25,
    "avgView": 17,
    "studioViews": 9
   },
@@ -1789,9 +1789,9 @@
    "when": "2026-12-23T16:01:00-05:00",
    "key": "iroquois",
    "ytId": "PO3XieNSYQ4",
-   "stayed": 37.5,
-   "avgView": 6,
-   "studioViews": 11
+   "stayed": 36.4,
+   "avgView": 5,
+   "studioViews": 15
   },
   {
    "id": "2026-12-23-1600-tiktok",
@@ -1820,7 +1820,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
    "key": "iroquois",
-   "views": 50
+   "views": 51
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -1880,8 +1880,8 @@
    "key": "texas-city",
    "ytId": "MTlf06mWBrs",
    "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-23-1930-tiktok",
@@ -1894,7 +1894,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-23T19:37:00-05:00",
    "key": "texas-city",
-   "views": 14,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "length": "01:06"
