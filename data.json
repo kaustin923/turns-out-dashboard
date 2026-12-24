@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:47:34+00:00",
+ "generatedAt": "2026-12-24T13:09:46+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-24T12:46:50.513Z",
-  "Instagram": "2026-12-24T12:46:59.230Z",
-  "YouTube Studio": "2026-12-24T11:01:59.813Z"
+  "TikTok": "2026-12-24T13:06:31.632Z",
+  "Instagram": "2026-12-24T13:06:40.322Z",
+  "YouTube Studio": "2026-12-24T13:06:40.549Z"
  },
  "posts": [
   {
@@ -1553,8 +1553,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhNilg2g5k2/",
    "when": "2026-12-21T08:05:00-05:00",
-   "key": "taum-sauk",
-   "views": 2206
+   "key": "taum-sauk"
   },
   {
    "id": "2026-12-22-0800-youtube",
@@ -1668,11 +1667,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-22T12:02:00-05:00",
-   "key": "earthrise",
-   "views": 89,
-   "likes": 2,
-   "comments": 0,
-   "length": "01:07"
+   "key": "earthrise"
   },
   {
    "id": "2026-12-22-1200-instagram",
@@ -1775,7 +1770,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
    "when": "2026-12-23T12:08:00-05:00",
    "key": "comair3272",
-   "views": 226
+   "views": 229
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -1820,7 +1815,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
    "key": "iroquois",
-   "views": 99
+   "views": 101
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -1835,8 +1830,8 @@
    "key": "andes",
    "ytId": "_Je-x_EoepE",
    "stayed": 25,
-   "avgView": 58,
-   "studioViews": 39
+   "avgView": 53,
+   "studioViews": 44
   },
   {
    "id": "2026-12-23-0800-tiktok",
@@ -1879,9 +1874,9 @@
    "when": "2026-12-23T19:31:00-05:00",
    "key": "texas-city",
    "ytId": "MTlf06mWBrs",
-   "stayed": 22.7,
-   "avgView": 45,
-   "studioViews": 22
+   "stayed": 25,
+   "avgView": 39,
+   "studioViews": 23
   },
   {
    "id": "2026-12-23-1930-tiktok",
@@ -2027,10 +2022,14 @@
    "platform": "YouTube",
    "video": "Eastern 401: the light bulb",
    "title": "Four Men, One Light Bulb, and Nobody Watching the Altitude",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T08:00:00-05:00",
-   "key": "eastern401"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/KVxC32Jj4Hg",
+   "when": "2026-12-24T08:01:00-05:00",
+   "key": "eastern401",
+   "ytId": "KVxC32Jj4Hg",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-24-0800-tiktok-eastern401",
@@ -2039,10 +2038,14 @@
    "platform": "TikTok",
    "video": "Eastern 401: the light bulb",
    "title": "Four Men, One Light Bulb, and Nobody Watching the Altitude",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T08:00:00-05:00",
-   "key": "eastern401"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-24T08:02:00-05:00",
+   "key": "eastern401",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:06"
   },
   {
    "id": "2026-12-24-0800-instagram-eastern401",
@@ -2051,10 +2054,11 @@
    "platform": "Instagram",
    "video": "Eastern 401: the light bulb",
    "title": "Four Men, One Light Bulb, and Nobody Watching the Altitude",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T08:00:00-05:00",
-   "key": "eastern401"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhVRA_2AcAj/",
+   "when": "2026-12-24T08:05:00-05:00",
+   "key": "eastern401",
+   "views": 0
   },
   {
    "id": "2026-12-24-1930-youtube-teton-dam",
