@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:47:35+00:00",
+ "generatedAt": "2026-12-24T17:10:15+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-24T16:46:50.636Z",
-  "Instagram": "2026-12-24T16:46:59.177Z",
-  "YouTube Studio": "2026-12-24T16:01:59.554Z"
+  "TikTok": "2026-12-24T17:06:44.455Z",
+  "Instagram": "2026-12-24T17:06:52.936Z",
+  "YouTube Studio": "2026-12-24T17:06:53.298Z"
  },
  "posts": [
   {
@@ -1430,8 +1430,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhN-D-OAp9l/",
    "when": "2026-12-21T12:05:00-05:00",
-   "key": "marcinelle",
-   "views": 166
+   "key": "marcinelle"
   },
   {
    "id": "2026-12-21-1600-youtube",
@@ -1622,11 +1621,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-22T16:02:00-05:00",
-   "key": "rudolph",
-   "views": 104,
-   "likes": 1,
-   "comments": 0,
-   "length": "01:03"
+   "key": "rudolph"
   },
   {
    "id": "2026-12-22-1600-instagram",
@@ -1741,7 +1736,7 @@
    "ytId": "wC1-uTFmW2g",
    "stayed": 37.5,
    "avgView": 22,
-   "studioViews": 20
+   "studioViews": 19
   },
   {
    "id": "2026-12-23-1200-tiktok",
@@ -1799,7 +1794,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-23T16:02:00-05:00",
    "key": "iroquois",
-   "views": 109,
+   "views": 111,
    "likes": 1,
    "comments": 0,
    "length": "00:53"
@@ -1815,7 +1810,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
    "key": "iroquois",
-   "views": 120
+   "views": 121
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -1860,7 +1855,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhSsK0NgEJX/",
    "when": "2026-12-23T08:05:00-05:00",
    "key": "andes",
-   "views": 173
+   "views": 174
   },
   {
    "id": "2026-12-23-1930-youtube",
@@ -2027,9 +2022,9 @@
    "when": "2026-12-24T08:01:00-05:00",
    "key": "eastern401",
    "ytId": "KVxC32Jj4Hg",
-   "stayed": 28,
-   "avgView": 36,
-   "studioViews": 23
+   "stayed": 29.6,
+   "avgView": 40,
+   "studioViews": 26
   },
   {
    "id": "2026-12-24-0800-tiktok-eastern401",
@@ -2058,7 +2053,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhVRA_2AcAj/",
    "when": "2026-12-24T08:05:00-05:00",
    "key": "eastern401",
-   "views": 49
+   "views": 51
   },
   {
    "id": "2026-12-24-1930-youtube-teton-dam",
@@ -2139,10 +2134,14 @@
    "platform": "YouTube",
    "video": "Tangiwai (re-cut)",
    "title": "The Man Who Ran at the Express With a Torch",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T12:00:00-05:00",
-   "key": "tangiwai2"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/Qcqv6ZstggY",
+   "when": "2026-12-24T12:01:00-05:00",
+   "key": "tangiwai2",
+   "ytId": "Qcqv6ZstggY",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-24-1200-tiktok-tangiwai2",
@@ -2151,10 +2150,14 @@
    "platform": "TikTok",
    "video": "Tangiwai (re-cut)",
    "title": "The Man Who Ran at the Express With a Torch",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T12:00:00-05:00",
-   "key": "tangiwai2"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-24T12:02:00-05:00",
+   "key": "tangiwai2",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:18"
   },
   {
    "id": "2026-12-24-1200-instagram-tangiwai2",
@@ -2163,10 +2166,11 @@
    "platform": "Instagram",
    "video": "Tangiwai (re-cut)",
    "title": "The Man Who Ran at the Express With a Torch",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T12:00:00-05:00",
-   "key": "tangiwai2"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhVsdAtgcho/",
+   "when": "2026-12-24T12:05:00-05:00",
+   "key": "tangiwai2",
+   "views": 0
   },
   {
    "id": "2026-12-25-1600-youtube",
