@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:17:22+00:00",
+ "generatedAt": "2026-12-24T00:41:47+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-24T00:16:51.982Z",
-  "Instagram": "2026-12-24T00:17:00.657Z",
+  "TikTok": "2026-12-24T00:41:05.856Z",
+  "Instagram": "2026-12-24T00:41:14.348Z",
   "YouTube Studio": "2026-12-24T00:02:01.943Z"
  },
  "posts": [
@@ -1350,8 +1350,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhMMwohAXHe/",
    "when": "2026-12-20T19:35:00-05:00",
-   "key": "oppau",
-   "views": 1459
+   "key": "oppau"
   },
   {
    "id": "2026-12-20-1600-youtube",
@@ -1583,11 +1582,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-22T08:02:00-05:00",
-   "key": "southwest",
-   "views": 66,
-   "likes": 1,
-   "comments": 0,
-   "length": "02:42"
+   "key": "southwest"
   },
   {
    "id": "2026-12-22-0800-instagram",
@@ -1780,7 +1775,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
    "when": "2026-12-23T12:08:00-05:00",
    "key": "comair3272",
-   "views": 170
+   "views": 172
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -1809,7 +1804,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-23T16:02:00-05:00",
    "key": "iroquois",
-   "views": 93,
+   "views": 95,
    "likes": 0,
    "comments": 0,
    "length": "00:53"
@@ -1825,7 +1820,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
    "key": "iroquois",
-   "views": 44
+   "views": 50
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -1879,10 +1874,14 @@
    "platform": "YouTube",
    "video": "Texas City",
    "title": "They Followed the Rule for a Ship Fire. The Cargo Was Fertilizer",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T19:30:00-05:00",
-   "key": "texas-city"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/MTlf06mWBrs",
+   "when": "2026-12-23T19:31:00-05:00",
+   "key": "texas-city",
+   "ytId": "MTlf06mWBrs",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-23-1930-tiktok",
@@ -1891,10 +1890,14 @@
    "platform": "TikTok",
    "video": "Texas City",
    "title": "They Followed the Rule for a Ship Fire. The Cargo Was Fertilizer",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T19:30:00-05:00",
-   "key": "texas-city"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-23T19:37:00-05:00",
+   "key": "texas-city",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:06"
   },
   {
    "id": "2026-12-23-1930-instagram",
@@ -1903,10 +1906,11 @@
    "platform": "Instagram",
    "video": "Texas City",
    "title": "They Followed the Rule for a Ship Fire. The Cargo Was Fertilizer",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-23T19:30:00-05:00",
-   "key": "texas-city"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhT7uM5g6BC/",
+   "when": "2026-12-23T19:40:00-05:00",
+   "key": "texas-city",
+   "views": 0
   },
   {
    "id": "2026-12-24-1600-youtube",
