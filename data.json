@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:47:32+00:00",
+ "generatedAt": "2026-12-24T21:14:16+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-24T20:46:50.550Z",
-  "Instagram": "2026-12-24T20:46:58.929Z",
-  "YouTube Studio": "2026-12-24T20:01:59.401Z"
+  "TikTok": "2026-12-24T21:10:29.841Z",
+  "Instagram": "2026-12-24T21:10:38.210Z",
+  "YouTube Studio": "2026-12-24T21:10:38.498Z"
  },
  "posts": [
   {
@@ -1470,8 +1470,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhOZildA87r/",
    "when": "2026-12-21T16:05:00-05:00",
-   "key": "beverly-hills",
-   "views": 163
+   "key": "beverly-hills"
   },
   {
    "id": "2026-12-21-1930-youtube",
@@ -1703,11 +1702,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-22T19:32:00-05:00",
-   "key": "truce",
-   "views": 101,
-   "likes": 2,
-   "comments": 0,
-   "length": "00:55"
+   "key": "truce"
   },
   {
    "id": "2026-12-22-1930-instagram",
@@ -1824,9 +1819,9 @@
    "when": "2026-12-23T08:01:00-05:00",
    "key": "andes",
    "ytId": "_Je-x_EoepE",
-   "stayed": 26.5,
-   "avgView": 52,
-   "studioViews": 44
+   "stayed": 28,
+   "avgView": 49,
+   "studioViews": 46
   },
   {
    "id": "2026-12-23-0800-tiktok",
@@ -1869,9 +1864,9 @@
    "when": "2026-12-23T19:31:00-05:00",
    "key": "texas-city",
    "ytId": "MTlf06mWBrs",
-   "stayed": 24,
+   "stayed": 23.1,
    "avgView": 39,
-   "studioViews": 24
+   "studioViews": 25
   },
   {
    "id": "2026-12-23-1930-tiktok",
@@ -1900,7 +1895,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhT7uM5g6BC/",
    "when": "2026-12-23T19:40:00-05:00",
    "key": "texas-city",
-   "views": 163
+   "views": 164
   },
   {
    "id": "2026-12-24-1600-youtube",
@@ -2022,9 +2017,9 @@
    "when": "2026-12-24T08:01:00-05:00",
    "key": "eastern401",
    "ytId": "KVxC32Jj4Hg",
-   "stayed": 28.1,
+   "stayed": 26.5,
    "avgView": 45,
-   "studioViews": 30
+   "studioViews": 32
   },
   {
    "id": "2026-12-24-0800-tiktok-eastern401",
@@ -2053,7 +2048,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhVRA_2AcAj/",
    "when": "2026-12-24T08:05:00-05:00",
    "key": "eastern401",
-   "views": 91
+   "views": 103
   },
   {
    "id": "2026-12-24-1930-youtube-teton-dam",
@@ -2098,10 +2093,14 @@
    "platform": "YouTube",
    "video": "Silver Bridge: the hidden crack",
    "title": "They Were Stopped on the Bridge When It Began to Shake",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T16:00:00-05:00",
-   "key": "silver-bridge"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/qb2Fy0Fxvtw",
+   "when": "2026-12-24T16:01:00-05:00",
+   "key": "silver-bridge",
+   "ytId": "qb2Fy0Fxvtw",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-24-1600-tiktok-silver-bridge",
@@ -2110,10 +2109,14 @@
    "platform": "TikTok",
    "video": "Silver Bridge: the hidden crack",
    "title": "They Were Stopped on the Bridge When It Began to Shake",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T16:00:00-05:00",
-   "key": "silver-bridge"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-24T16:07:00-05:00",
+   "key": "silver-bridge",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:55"
   },
   {
    "id": "2026-12-24-1600-instagram-silver-bridge",
@@ -2122,10 +2125,11 @@
    "platform": "Instagram",
    "video": "Silver Bridge: the hidden crack",
    "title": "They Were Stopped on the Bridge When It Began to Shake",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T16:00:00-05:00",
-   "key": "silver-bridge"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhWIdEugZW_/",
+   "when": "2026-12-24T16:09:00-05:00",
+   "key": "silver-bridge",
+   "views": 0
   },
   {
    "id": "2026-12-24-1200-youtube-tangiwai2",
@@ -2139,9 +2143,9 @@
    "when": "2026-12-24T12:01:00-05:00",
    "key": "tangiwai2",
    "ytId": "Qcqv6ZstggY",
-   "stayed": 83.3,
-   "avgView": 11,
-   "studioViews": 6
+   "stayed": 75,
+   "avgView": 22,
+   "studioViews": 9
   },
   {
    "id": "2026-12-24-1200-tiktok-tangiwai2",
@@ -2170,7 +2174,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhVsdAtgcho/",
    "when": "2026-12-24T12:05:00-05:00",
    "key": "tangiwai2",
-   "views": 244
+   "views": 247
   },
   {
    "id": "2026-12-25-1600-youtube",
