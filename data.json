@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:47:35+00:00",
+ "generatedAt": "2026-12-25T17:11:59+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 16
  },
  "checked": {
-  "TikTok": "2026-12-25T16:46:50.654Z",
-  "Instagram": "2026-12-25T16:46:59.135Z",
-  "YouTube Studio": "2026-12-25T16:02:01.185Z"
+  "TikTok": "2026-12-25T17:08:23.736Z",
+  "Instagram": "2026-12-25T17:08:32.210Z",
+  "YouTube Studio": "2026-12-25T17:08:32.449Z"
  },
  "posts": [
   {
@@ -1671,8 +1671,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhQi6ANAK-E/",
    "when": "2026-12-22T12:06:00-05:00",
-   "key": "earthrise",
-   "views": 134
+   "key": "earthrise"
   },
   {
    "id": "2026-12-22-1930-youtube",
@@ -1782,11 +1781,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-23T16:02:00-05:00",
-   "key": "iroquois",
-   "views": 118,
-   "likes": 2,
-   "comments": 0,
-   "length": "00:53"
+   "key": "iroquois"
   },
   {
    "id": "2026-12-23-1600-instagram",
@@ -1815,7 +1810,7 @@
    "ytId": "_Je-x_EoepE",
    "stayed": 26.4,
    "avgView": 49,
-   "studioViews": 49
+   "studioViews": 51
   },
   {
    "id": "2026-12-23-0800-tiktok",
@@ -2142,9 +2137,9 @@
    "when": "2026-12-24T12:01:00-05:00",
    "key": "tangiwai2",
    "ytId": "Qcqv6ZstggY",
-   "stayed": 78.6,
+   "stayed": 76.7,
    "avgView": 32,
-   "studioViews": 34
+   "studioViews": 36
   },
   {
    "id": "2026-12-24-1200-tiktok-tangiwai2",
@@ -2261,7 +2256,7 @@
    "ytId": "oSYGRpCMd_w",
    "stayed": 30.4,
    "avgView": 23,
-   "studioViews": 56
+   "studioViews": 54
   },
   {
    "id": "2026-12-25-0800-tiktok",
@@ -2299,10 +2294,14 @@
    "platform": "YouTube",
    "video": "Quebec Bridge",
    "title": "The Telegram Said No More Load. The Bridge Fell at 5:31 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-25T12:00:00-05:00",
-   "key": "quebec-bridge"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/RBDgf1Ltm8I",
+   "when": "2026-12-25T12:03:00-05:00",
+   "key": "quebec-bridge",
+   "ytId": "RBDgf1Ltm8I",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-25-1200-tiktok",
@@ -2311,10 +2310,14 @@
    "platform": "TikTok",
    "video": "Quebec Bridge",
    "title": "The Telegram Said No More Load. The Bridge Fell at 5:31 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-25T12:00:00-05:00",
-   "key": "quebec-bridge"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-25T12:04:00-05:00",
+   "key": "quebec-bridge",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:01"
   },
   {
    "id": "2026-12-25-1200-instagram",
@@ -2323,10 +2326,11 @@
    "platform": "Instagram",
    "video": "Quebec Bridge",
    "title": "The Telegram Said No More Load. The Bridge Fell at 5:31 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-25T12:00:00-05:00",
-   "key": "quebec-bridge"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhYRgwqAgob/",
+   "when": "2026-12-25T12:07:00-05:00",
+   "key": "quebec-bridge",
+   "views": 0
   },
   {
    "id": "2026-12-26-0800-youtube",
