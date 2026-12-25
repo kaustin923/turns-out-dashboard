@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:04:48+00:00",
+ "generatedAt": "2026-12-25T12:17:31+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 16
  },
  "checked": {
-  "TikTok": "2026-12-25T12:01:51.999Z",
-  "Instagram": "2026-12-25T12:02:00.527Z",
+  "TikTok": "2026-12-25T12:16:50.039Z",
+  "Instagram": "2026-12-25T12:16:58.630Z",
   "YouTube Studio": "2026-12-25T12:02:00.643Z"
  },
  "posts": [
@@ -2133,7 +2133,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhWIdEugZW_/",
    "when": "2026-12-24T16:09:00-05:00",
    "key": "silver-bridge",
-   "views": 991
+   "views": 998
   },
   {
    "id": "2026-12-24-1200-youtube-tangiwai2",
@@ -2178,7 +2178,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhVsdAtgcho/",
    "when": "2026-12-24T12:05:00-05:00",
    "key": "tangiwai2",
-   "views": 553
+   "views": 555
   },
   {
    "id": "2026-12-25-1600-youtube",
@@ -2395,6 +2395,78 @@
    "url": "",
    "when": "2026-12-26T12:00:00-05:00",
    "key": "herald"
+  },
+  {
+   "id": "2026-12-26-1600-youtube",
+   "day": "2026-12-26",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Hyatt Regency walkways 1981",
+   "title": "The Top Walkway Was Holding Both #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-26T16:00:00-05:00",
+   "key": "hyatt"
+  },
+  {
+   "id": "2026-12-26-1600-tiktok",
+   "day": "2026-12-26",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Hyatt Regency walkways 1981",
+   "title": "The Top Walkway Was Holding Both #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-26T16:00:00-05:00",
+   "key": "hyatt"
+  },
+  {
+   "id": "2026-12-26-1600-instagram",
+   "day": "2026-12-26",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Hyatt Regency walkways 1981",
+   "title": "The Top Walkway Was Holding Both #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-26T16:00:00-05:00",
+   "key": "hyatt"
+  },
+  {
+   "id": "2026-12-26-1930-youtube",
+   "day": "2026-12-26",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Vasa 1628",
+   "title": "They Stopped the Test So the Ship Would Not Tip #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-26T19:30:00-05:00",
+   "key": "vasa"
+  },
+  {
+   "id": "2026-12-26-1930-tiktok",
+   "day": "2026-12-26",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Vasa 1628",
+   "title": "They Stopped the Test So the Ship Would Not Tip #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-26T19:30:00-05:00",
+   "key": "vasa"
+  },
+  {
+   "id": "2026-12-26-1930-instagram",
+   "day": "2026-12-26",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Vasa 1628",
+   "title": "They Stopped the Test So the Ship Would Not Tip #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-26T19:30:00-05:00",
+   "key": "vasa"
   }
  ],
  "retro": [
