@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:17:33+00:00",
+ "generatedAt": "2026-12-25T00:37:11+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 15
  },
  "checked": {
-  "TikTok": "2026-12-25T00:16:51.860Z",
-  "Instagram": "2026-12-25T00:17:00.301Z",
+  "TikTok": "2026-12-25T00:36:27.684Z",
+  "Instagram": "2026-12-25T00:36:36.279Z",
   "YouTube Studio": "2026-12-25T00:02:01.183Z"
  },
  "posts": [
@@ -1510,8 +1510,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhOxiyEgNVY/",
    "when": "2026-12-21T19:35:00-05:00",
-   "key": "morrell",
-   "views": 1717
+   "key": "morrell"
   },
   {
    "id": "2026-12-21-0800-youtube",
@@ -1833,11 +1832,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-23T08:02:00-05:00",
-   "key": "andes",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:07"
+   "key": "andes"
   },
   {
    "id": "2026-12-23-0800-instagram",
@@ -2048,7 +2043,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhVRA_2AcAj/",
    "when": "2026-12-24T08:05:00-05:00",
    "key": "eastern401",
-   "views": 143
+   "views": 144
   },
   {
    "id": "2026-12-24-1930-youtube-teton-dam",
@@ -2057,10 +2052,14 @@
    "platform": "YouTube",
    "video": "Teton Dam: who he called",
    "title": "The Leak Swallowed Two Bulldozers. Then the Dam. #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T19:30:00-05:00",
-   "key": "teton-dam"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/BIhC0NokahU",
+   "when": "2026-12-24T19:31:00-05:00",
+   "key": "teton-dam",
+   "ytId": "BIhC0NokahU",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-24-1930-tiktok-teton-dam",
@@ -2069,10 +2068,14 @@
    "platform": "TikTok",
    "video": "Teton Dam: who he called",
    "title": "The Leak Swallowed Two Bulldozers. Then the Dam. #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T19:30:00-05:00",
-   "key": "teton-dam"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-24T19:32:00-05:00",
+   "key": "teton-dam",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:10"
   },
   {
    "id": "2026-12-24-1930-instagram-teton-dam",
@@ -2081,10 +2084,11 @@
    "platform": "Instagram",
    "video": "Teton Dam: who he called",
    "title": "The Leak Swallowed Two Bulldozers. Then the Dam. #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-24T19:30:00-05:00",
-   "key": "teton-dam"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhWf-5SAuPd/",
+   "when": "2026-12-24T19:35:00-05:00",
+   "key": "teton-dam",
+   "views": 0
   },
   {
    "id": "2026-12-24-1600-youtube-silver-bridge",
@@ -2129,7 +2133,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhWIdEugZW_/",
    "when": "2026-12-24T16:09:00-05:00",
    "key": "silver-bridge",
-   "views": 354
+   "views": 358
   },
   {
    "id": "2026-12-24-1200-youtube-tangiwai2",
