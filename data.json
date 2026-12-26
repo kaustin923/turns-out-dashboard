@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:17:38+00:00",
+ "generatedAt": "2026-12-26T12:32:33+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 18
  },
  "checked": {
-  "TikTok": "2026-12-26T12:16:52.696Z",
-  "Instagram": "2026-12-26T12:17:02.092Z",
+  "TikTok": "2026-12-26T12:31:50.693Z",
+  "Instagram": "2026-12-26T12:31:59.274Z",
   "YouTube Studio": "2026-12-26T12:02:01.316Z"
  },
  "posts": [
@@ -2483,6 +2483,150 @@
    "url": "",
    "when": "2026-12-26T19:30:00-05:00",
    "key": "vasa"
+  },
+  {
+   "id": "2026-12-27-1930-youtube",
+   "day": "2026-12-27",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "They Were Warned: Val di Stava",
+   "title": "The Dams Above the Village Were Made of Mine Waste",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T19:30:00-05:00",
+   "key": "stava"
+  },
+  {
+   "id": "2026-12-27-1930-tiktok",
+   "day": "2026-12-27",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "They Were Warned: Val di Stava",
+   "title": "The Dams Above the Village Were Made of Mine Waste",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T19:30:00-05:00",
+   "key": "stava"
+  },
+  {
+   "id": "2026-12-27-1930-instagram",
+   "day": "2026-12-27",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "They Were Warned: Val di Stava",
+   "title": "The Dams Above the Village Were Made of Mine Waste",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T19:30:00-05:00",
+   "key": "stava"
+  },
+  {
+   "id": "2026-12-27-1200-youtube",
+   "day": "2026-12-27",
+   "slot": "12:00",
+   "platform": "YouTube",
+   "video": "They Were Warned: Piper Alpha",
+   "title": "An Engineer Warned Them. They Said It Would Not Happen #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T12:00:00-05:00",
+   "key": "piper-alpha"
+  },
+  {
+   "id": "2026-12-27-1200-tiktok",
+   "day": "2026-12-27",
+   "slot": "12:00",
+   "platform": "TikTok",
+   "video": "They Were Warned: Piper Alpha",
+   "title": "An Engineer Warned Them. They Said It Would Not Happen #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T12:00:00-05:00",
+   "key": "piper-alpha"
+  },
+  {
+   "id": "2026-12-27-1200-instagram",
+   "day": "2026-12-27",
+   "slot": "12:00",
+   "platform": "Instagram",
+   "video": "They Were Warned: Piper Alpha",
+   "title": "An Engineer Warned Them. They Said It Would Not Happen #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T12:00:00-05:00",
+   "key": "piper-alpha"
+  },
+  {
+   "id": "2026-12-27-0800-youtube",
+   "day": "2026-12-27",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "They Were Warned: Schoharie Creek Bridge",
+   "title": "He Had the Rocks Taken Off the Bridge Plan #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T08:00:00-05:00",
+   "key": "schoharie"
+  },
+  {
+   "id": "2026-12-27-0800-tiktok",
+   "day": "2026-12-27",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "They Were Warned: Schoharie Creek Bridge",
+   "title": "He Had the Rocks Taken Off the Bridge Plan #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T08:00:00-05:00",
+   "key": "schoharie"
+  },
+  {
+   "id": "2026-12-27-0800-instagram",
+   "day": "2026-12-27",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "They Were Warned: Schoharie Creek Bridge",
+   "title": "He Had the Rocks Taken Off the Bridge Plan #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T08:00:00-05:00",
+   "key": "schoharie"
+  },
+  {
+   "id": "2026-12-27-1600-youtube",
+   "day": "2026-12-27",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Tasman Bridge, 1975",
+   "title": "Hobart Lost Its Bridge in One Night. Two Cars Hung Over the Gap #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T16:00:00-05:00",
+   "key": "tasman-bridge"
+  },
+  {
+   "id": "2026-12-27-1600-tiktok",
+   "day": "2026-12-27",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Tasman Bridge, 1975",
+   "title": "Hobart Lost Its Bridge in One Night. Two Cars Hung Over the Gap #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T16:00:00-05:00",
+   "key": "tasman-bridge"
+  },
+  {
+   "id": "2026-12-27-1600-instagram",
+   "day": "2026-12-27",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Tasman Bridge, 1975",
+   "title": "Hobart Lost Its Bridge in One Night. Two Cars Hung Over the Gap #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-27T16:00:00-05:00",
+   "key": "tasman-bridge"
   }
  ],
  "retro": [
