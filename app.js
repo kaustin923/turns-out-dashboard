@@ -10,10 +10,10 @@
   const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
   const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw' };
   const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute', Facebook: 'Turns Out' },
-    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@whatifidontshow', TikTok: '@do.i.have.to35', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' } };
+    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@okaybuthowstudio', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@whatifidontshow', TikTok: '@whatifidont64', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' } };
   const LINKS = { turnsout: { YouTube: 'https://www.youtube.com/@turnsoutminute', TikTok: 'https://www.tiktok.com/@turnsoutminute', Instagram: 'https://www.instagram.com/turnsoutminute/', Facebook: 'https://www.facebook.com/profile.php?id=61597449969803' },
     obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@okay.but.how8', Instagram: 'https://www.instagram.com/okaybuthowstudio/', Facebook: 'https://www.facebook.com/okaybuthowstudio' },
-    kids: { YouTube: 'https://www.youtube.com/@whatifidontshow', TikTok: 'https://www.tiktok.com/@do.i.have.to35', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' } };
+    kids: { YouTube: 'https://www.youtube.com/@whatifidontshow', TikTok: 'https://www.tiktok.com/@whatifidont64', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' } };
   // Facebook Pages (made Dec 16): shown as a fourth account on each channel; no numbers are collected from Facebook yet
   const FB = { turnsout: { handle: 'Turns Out', url: 'https://www.facebook.com/profile.php?id=61597449969803', note: 'Page set up' },
     obh: { handle: '@okaybuthowstudio', url: 'https://www.facebook.com/okaybuthowstudio', note: 'Page set up' },
@@ -920,7 +920,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 31;
+  const BUILD = 32;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
