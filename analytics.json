@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:19:03+00:00",
+ "generatedAt": "2026-12-26T13:37:46+00:00",
  "channels": [
   {
    "id": "turnsout",
@@ -18,8 +18,8 @@
     "Facebook": 44
    },
    "checked": {
-    "TikTok": "2026-12-26T13:16:53.277Z",
-    "Instagram": "2026-12-26T13:17:01.849Z",
+    "TikTok": "2026-12-26T13:35:16.186Z",
+    "Instagram": "2026-12-26T13:35:24.970Z",
     "YouTube Studio": "2026-12-26T13:06:37.839Z"
    },
    "upcoming": [
@@ -401,11 +401,11 @@
     "YouTube": 45,
     "TikTok": 15,
     "Instagram": 137,
-    "Facebook": 234
+    "Facebook": 238
    },
    "checked": {
-    "TikTok": "2026-12-26T13:17:55.067Z",
-    "Instagram": "2026-12-26T13:18:03.925Z",
+    "TikTok": "2026-12-26T13:36:21.255Z",
+    "Instagram": "2026-12-26T13:36:33.075Z",
     "YouTube Studio": "2026-12-26T13:10:13.448Z"
    },
    "upcoming": [
@@ -640,23 +640,11 @@
     "Facebook": 32
    },
    "checked": {
-    "TikTok": "2026-12-26T13:18:20.553Z",
-    "Instagram": "2026-12-26T13:18:29.487Z",
+    "TikTok": "2026-12-26T13:36:49.988Z",
+    "Instagram": "2026-12-26T13:36:58.507Z",
     "YouTube Studio": "2026-12-26T13:12:54.871Z"
    },
    "upcoming": [
-    {
-     "when": "2026-12-26T08:30:00-05:00",
-     "platform": "YouTube",
-     "title": "He Was $8.41 Short. They Sold His House",
-     "status": "Planned"
-    },
-    {
-     "when": "2026-12-26T08:30:00-05:00",
-     "platform": "Instagram",
-     "title": "He Was $8.41 Short. They Sold His House",
-     "status": "Planned"
-    },
     {
      "when": "2026-12-26T12:30:00-05:00",
      "platform": "YouTube",
@@ -746,14 +734,6 @@
     {
      "day": "2026-12-26",
      "when": "2026-12-26T08:30:00-05:00",
-     "platform": "YouTube",
-     "title": "He Was $8.41 Short. They Sold His House",
-     "status": "Planned",
-     "url": null
-    },
-    {
-     "day": "2026-12-26",
-     "when": "2026-12-26T08:30:00-05:00",
      "platform": "TikTok",
      "title": "He Was $8.41 Short. They Sold His House",
      "status": "Held",
@@ -761,11 +741,19 @@
     },
     {
      "day": "2026-12-26",
-     "when": "2026-12-26T08:30:00-05:00",
+     "when": "2026-12-26T08:31:00-05:00",
+     "platform": "YouTube",
+     "title": "He Was $8.41 Short. They Sold His House",
+     "status": "Public",
+     "url": "https://youtube.com/shorts/8HFSotjn89s"
+    },
+    {
+     "day": "2026-12-26",
+     "when": "2026-12-26T08:34:00-05:00",
      "platform": "Instagram",
      "title": "He Was $8.41 Short. They Sold His House",
-     "status": "Planned",
-     "url": null
+     "status": "Public",
+     "url": "https://www.instagram.com/doihavetoshow/reels/"
     },
     {
      "day": "2026-12-26",
@@ -940,6 +928,37 @@
  ],
  "videos": [
   {
+   "channel": "kids",
+   "key": "wid-841",
+   "title": "He Was $8.41 Short. They Sold His House",
+   "published": "2026-12-26T08:31:00-05:00",
+   "YouTube": {
+    "url": "https://youtube.com/shorts/8HFSotjn89s",
+    "views": 0,
+    "likes": 0,
+    "stayed": null,
+    "avgView": null,
+    "posted": "2026-12-26T08:31:00-05:00"
+   },
+   "TikTok": null,
+   "Instagram": {
+    "url": "https://www.instagram.com/reel/Dhad6jbBbgF/",
+    "views": 0,
+    "likes": 0,
+    "comments": null,
+    "posted": "2026-12-26T08:34:00-05:00"
+   },
+   "Facebook": {
+    "url": "https://www.facebook.com/reel/30118567121082348",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "length": "00:56",
+   "total": 0
+  },
+  {
    "channel": "turnsout",
    "key": "austin-dam",
    "title": "The Owner Said His Dam Had Proved Itself #shorts",
@@ -954,27 +973,27 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@turnsoutminute/video/7723597234738171149",
-    "views": 24,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "posted": "2026-12-26T08:03:00-05:00"
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/DhaaoNDAAxw/",
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "comments": null,
     "posted": "2026-12-26T08:05:00-05:00"
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1527982816064125",
-    "views": 2,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    "length": "00:59",
-   "total": 26
+   "total": 64
   },
   {
    "channel": "kids",
@@ -1036,13 +1055,13 @@
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1205864425225369",
-    "views": 266,
+    "views": 267,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    "length": "00:50",
-   "total": 2280
+   "total": 2281
   },
   {
    "channel": "obh",
@@ -1059,7 +1078,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7723385126717099278",
-    "views": 116,
+    "views": 117,
     "likes": 2,
     "comments": 0,
     "posted": "2026-12-25T18:19:00-05:00"
@@ -1079,7 +1098,7 @@
     "shares": 0
    },
    "length": "00:50",
-   "total": 418
+   "total": 419
   },
   {
    "channel": "kids",
@@ -1104,13 +1123,13 @@
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1611390990814271",
-    "views": 316,
+    "views": 318,
     "likes": 1,
     "comments": 0,
     "shares": 0
    },
    "length": "00:43",
-   "total": 2065
+   "total": 2067
   },
   {
    "channel": "turnsout",
@@ -1134,7 +1153,7 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/DhYsvUzARsM/",
-    "views": 1684,
+    "views": 1686,
     "likes": 34,
     "comments": 1,
     "posted": "2026-12-25T16:05:00-05:00"
@@ -1147,7 +1166,7 @@
     "shares": 0
    },
    "length": "00:57",
-   "total": 2133
+   "total": 2135
   },
   {
    "channel": "obh",
@@ -1164,7 +1183,7 @@
    },
    "TikTok": {
     "url": "https://www.tiktok.com/@okay.but.how8/video/7723339517687549197",
-    "views": 172,
+    "views": 173,
     "likes": 4,
     "comments": 0,
     "posted": "2026-12-25T15:22:00-05:00"
@@ -1184,7 +1203,7 @@
     "shares": 2
    },
    "length": "01:05",
-   "total": 3016
+   "total": 3017
   },
   {
    "channel": "kids",
@@ -1202,7 +1221,7 @@
    "TikTok": null,
    "Instagram": {
     "url": "https://www.instagram.com/reel/DhYUnZHhdqQ/",
-    "views": 3272,
+    "views": 3274,
     "likes": 35,
     "comments": 1,
     "posted": "2026-12-25T12:34:00-05:00"
@@ -1215,7 +1234,7 @@
     "shares": 0
    },
    "length": "00:52",
-   "total": 3765
+   "total": 3767
   },
   {
    "channel": "turnsout",
@@ -1239,7 +1258,7 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/turnsoutminute/reel/DhYRgwqAgob/",
-    "views": 1454,
+    "views": 1457,
     "likes": 29,
     "comments": 0,
     "posted": "2026-12-25T12:07:00-05:00"
@@ -1252,7 +1271,7 @@
     "shares": 0
    },
    "length": "01:01",
-   "total": 1950
+   "total": 1953
   },
   {
    "channel": "obh",
@@ -1276,14 +1295,14 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/DhYOXzcSzJL/",
-    "views": 1326,
+    "views": 1328,
     "likes": 20,
     "comments": 0,
     "posted": "2026-12-25T11:40:00-05:00"
    },
    "Facebook": null,
    "length": "00:49",
-   "total": 1810
+   "total": 1812
   },
   {
    "channel": "obh",
@@ -1585,20 +1604,20 @@
    },
    "Instagram": {
     "url": "https://www.instagram.com/okaybuthowstudio/reel/DhWDMxXy1jj/",
-    "views": 3616,
+    "views": 3619,
     "likes": 52,
     "comments": 0,
     "posted": "2026-12-24T15:24:00-05:00"
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1511090677660562",
-    "views": 316,
+    "views": 317,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    "length": "01:01",
-   "total": 4410
+   "total": 4414
   },
   {
    "channel": "kids",
@@ -1639,7 +1658,7 @@
    "YouTube": {
     "url": "https://youtube.com/shorts/mqXRxIFWFm8",
     "views": 30600,
-    "likes": 101,
+    "likes": 102,
     "stayed": 52.9,
     "avgView": 43,
     "posted": "2026-12-24T12:21:00-05:00"
@@ -1989,8 +2008,7 @@
     "url": "https://www.facebook.com/reel/1187731300460137",
     "views": 1400,
     "likes": 0,
-    "comments": 0,
-    "shares": 0
+    "comments": 0
    },
    "length": "00:52",
    "total": 4298
@@ -2235,8 +2253,7 @@
     "url": "https://www.instagram.com/reel/DhSwLASh5OO/",
     "views": 15800,
     "likes": 180,
-    "comments": 0,
-    "posted": "2026-12-23T08:40:00-05:00"
+    "comments": 0
    },
    "Facebook": {
     "url": "https://www.facebook.com/reel/1182169641226901",
@@ -3448,8 +3465,7 @@
     "url": "https://www.facebook.com/reel/1203319878869252",
     "views": 319,
     "likes": 4,
-    "comments": 1,
-    "shares": 0
+    "comments": 1
    },
    "length": "00:50",
    "total": 778
@@ -6179,69 +6195,6 @@
   }
  ],
  "history": [
-  {
-   "t": "2026-12-20T20:48+00:00",
-   "turnsout": {
-    "views": {
-     "YouTube": 32066,
-     "TikTok": 3863,
-     "Instagram": 33637,
-     "Facebook": 27632
-    },
-    "followers": {
-     "YouTube": 23,
-     "TikTok": 0,
-     "Instagram": 13,
-     "Facebook": 36
-    },
-    "likes": {
-     "YouTube": 493,
-     "TikTok": 127,
-     "Instagram": 789,
-     "Facebook": null
-    }
-   },
-   "obh": {
-    "views": {
-     "YouTube": 28495,
-     "TikTok": 65241,
-     "Instagram": 241467,
-     "Facebook": 3215
-    },
-    "followers": {
-     "YouTube": 19,
-     "TikTok": 15,
-     "Instagram": 82,
-     "Facebook": 0
-    },
-    "likes": {
-     "YouTube": 525,
-     "TikTok": 213,
-     "Instagram": 2758,
-     "Facebook": null
-    }
-   },
-   "kids": {
-    "views": {
-     "YouTube": 15,
-     "TikTok": 1779,
-     "Instagram": 13957,
-     "Facebook": 4405
-    },
-    "followers": {
-     "YouTube": 0,
-     "TikTok": 0,
-     "Instagram": 0,
-     "Facebook": 0
-    },
-    "likes": {
-     "YouTube": 1,
-     "TikTok": 65,
-     "Instagram": 290,
-     "Facebook": null
-    }
-   }
-  },
   {
    "t": "2026-12-20T21:16+00:00",
    "turnsout": {
@@ -37678,6 +37631,69 @@
      "Facebook": 134
     }
    }
+  },
+  {
+   "t": "2026-12-26T13:37+00:00",
+   "turnsout": {
+    "views": {
+     "YouTube": 36645,
+     "TikTok": 5489,
+     "Instagram": 52273,
+     "Facebook": 37090
+    },
+    "followers": {
+     "YouTube": 26,
+     "TikTok": 0,
+     "Instagram": 18,
+     "Facebook": 44
+    },
+    "likes": {
+     "YouTube": 599,
+     "TikTok": 147,
+     "Instagram": 1117,
+     "Facebook": 152
+    }
+   },
+   "obh": {
+    "views": {
+     "YouTube": 66256,
+     "TikTok": 70470,
+     "Instagram": 301596,
+     "Facebook": 137052
+    },
+    "followers": {
+     "YouTube": 45,
+     "TikTok": 15,
+     "Instagram": 137,
+     "Facebook": 238
+    },
+    "likes": {
+     "YouTube": 722,
+     "TikTok": 438,
+     "Instagram": 3417,
+     "Facebook": 593
+    }
+   },
+   "kids": {
+    "views": {
+     "YouTube": 1383,
+     "TikTok": 1780,
+     "Instagram": 58320,
+     "Facebook": 40486
+    },
+    "followers": {
+     "YouTube": 0,
+     "TikTok": 2,
+     "Instagram": 5,
+     "Facebook": 32
+    },
+    "likes": {
+     "YouTube": 17,
+     "TikTok": 65,
+     "Instagram": 851,
+     "Facebook": 134
+    }
+   }
   }
  ],
  "daily": [
@@ -39201,14 +39217,14 @@
      }
     }
    },
-   "lastT": "2026-12-26T13:19+00:00",
+   "lastT": "2026-12-26T13:37+00:00",
    "last": {
     "turnsout": {
      "views": {
       "YouTube": 36645,
-      "TikTok": 5480,
-      "Instagram": 52260,
-      "Facebook": 37068
+      "TikTok": 5489,
+      "Instagram": 52273,
+      "Facebook": 37090
      },
      "followers": {
       "YouTube": 26,
@@ -39226,18 +39242,18 @@
     "obh": {
      "views": {
       "YouTube": 66256,
-      "TikTok": 70468,
-      "Instagram": 301591,
-      "Facebook": 137051
+      "TikTok": 70470,
+      "Instagram": 301596,
+      "Facebook": 137052
      },
      "followers": {
       "YouTube": 45,
       "TikTok": 15,
       "Instagram": 137,
-      "Facebook": 234
+      "Facebook": 238
      },
      "likes": {
-      "YouTube": 721,
+      "YouTube": 722,
       "TikTok": 438,
       "Instagram": 3417,
       "Facebook": 593
@@ -39247,8 +39263,8 @@
      "views": {
       "YouTube": 1383,
       "TikTok": 1780,
-      "Instagram": 58318,
-      "Facebook": 40484
+      "Instagram": 58320,
+      "Facebook": 40486
      },
      "followers": {
       "YouTube": 0,
@@ -156147,6 +156163,19 @@
     25,
     null,
     null
+   ],
+   [
+    68.52,
+    25,
+    null,
+    null
+   ],
+   [
+    68.56,
+    null,
+    90,
+    282,
+    375
    ]
   ],
   "turnsout:iroquois": [
@@ -158861,6 +158890,19 @@
     118,
     126,
     226
+   ],
+   [
+    64.57,
+    17,
+    null,
+    null
+   ],
+   [
+    64.61,
+    null,
+    118,
+    126,
+    226
    ]
   ],
   "turnsout:texas-city": [
@@ -161433,6 +161475,19 @@
     87,
     171,
     299
+   ],
+   [
+    61.07,
+    30,
+    null,
+    null
+   ],
+   [
+    61.11,
+    null,
+    87,
+    171,
+    299
    ]
   ],
   "turnsout:eastern401": [
@@ -163477,6 +163532,19 @@
     0,
     204,
     260
+   ],
+   [
+    48.57,
+    42,
+    null,
+    null
+   ],
+   [
+    48.61,
+    null,
+    0,
+    204,
+    260
    ]
   ],
   "turnsout:tangiwai2": [
@@ -165360,6 +165428,19 @@
     86,
     605,
     322
+   ],
+   [
+    44.57,
+    48,
+    null,
+    null
+   ],
+   [
+    44.61,
+    null,
+    86,
+    605,
+    322
    ]
   ],
   "turnsout:silver-bridge": [
@@ -167075,6 +167156,19 @@
     93,
     1475,
     1200
+   ],
+   [
+    40.57,
+    81,
+    null,
+    null
+   ],
+   [
+    40.61,
+    null,
+    93,
+    1475,
+    1200
    ]
   ],
   "turnsout:teton-dam": [
@@ -168642,6 +168736,19 @@
     86,
     1769,
     1200
+   ],
+   [
+    37.07,
+    35,
+    null,
+    null
+   ],
+   [
+    37.11,
+    null,
+    86,
+    1769,
+    1200
    ]
   ],
   "turnsout:kingston-ash": [
@@ -169648,6 +169755,19 @@
     0,
     135,
     507
+   ],
+   [
+    24.57,
+    59,
+    null,
+    null
+   ],
+   [
+    24.61,
+    null,
+    0,
+    135,
+    507
    ]
   ],
   "turnsout:quebec-bridge": [
@@ -170531,6 +170651,19 @@
     4,
     null,
     null
+   ],
+   [
+    20.54,
+    4,
+    null,
+    null
+   ],
+   [
+    20.58,
+    null,
+    86,
+    1457,
+    405
    ]
   ],
   "turnsout:johnstown": [
@@ -171221,6 +171354,19 @@
     86,
     1683,
     272
+   ],
+   [
+    16.57,
+    85,
+    null,
+    null
+   ],
+   [
+    16.61,
+    null,
+    86,
+    1686,
+    272
    ]
   ],
   "turnsout:tay-bridge": [
@@ -171782,6 +171928,19 @@
     74,
     null,
     null
+   ],
+   [
+    13.06,
+    80,
+    null,
+    null
+   ],
+   [
+    13.1,
+    null,
+    78,
+    1853,
+    267
    ]
   ],
   "turnsout:austin-dam": [
@@ -171797,6 +171956,19 @@
     0,
     0,
     0
+   ],
+   [
+    0.57,
+    3,
+    null,
+    null
+   ],
+   [
+    0.61,
+    null,
+    33,
+    8,
+    23
    ]
   ],
   "obh:old-bergen": [
@@ -272544,6 +272716,13 @@
     208,
     1508,
     1300
+   ],
+   [
+    71.61,
+    52,
+    208,
+    1508,
+    1300
    ]
   ],
   "obh:news-playoffs": [
@@ -274289,6 +274468,13 @@
     263,
     2273,
     12000
+   ],
+   [
+    68.26,
+    405,
+    263,
+    2273,
+    12000
    ]
   ],
   "kids:wid-vhs": [
@@ -276027,6 +276213,13 @@
     0,
     2524,
     1900
+   ],
+   [
+    68.01,
+    50,
+    0,
+    2524,
+    1900
    ]
   ],
   "obh:news-storm3": [
@@ -277345,6 +277538,13 @@
     136,
     250,
     253
+   ],
+   [
+    65.36,
+    694,
+    136,
+    250,
+    253
    ]
   ],
   "kids:wid-rowhouse": [
@@ -278635,6 +278835,13 @@
     0,
     2475,
     1400
+   ],
+   [
+    63.86,
+    423,
+    0,
+    2475,
+    1400
    ]
   ],
   "obh:news-autopay": [
@@ -279911,6 +280118,13 @@
     100,
     833,
     262
+   ],
+   [
+    62.35,
+    38,
+    100,
+    833,
+    262
    ]
   ],
   "kids:wid-shirt": [
@@ -281138,6 +281352,13 @@
     0,
     863,
     213
+   ],
+   [
+    60.86,
+    56,
+    0,
+    863,
+    213
    ]
   ],
   "obh:news-namechange": [
@@ -282344,6 +282565,13 @@
     271,
     539,
     232
+   ],
+   [
+    59.86,
+    90,
+    271,
+    539,
+    232
    ]
   ],
   "kids:wid-form": [
@@ -283319,6 +283547,13 @@
     null,
     2465,
     1700
+   ],
+   [
+    48.11,
+    111,
+    null,
+    2465,
+    1700
    ]
   ],
   "obh:news-redcross": [
@@ -284283,6 +284518,13 @@
    ],
    [
     47.25,
+    5,
+    279,
+    474,
+    281
+   ],
+   [
+    47.61,
     5,
     279,
     474,
@@ -285374,6 +285616,13 @@
     286,
     2306,
     76000
+   ],
+   [
+    44.28,
+    30600,
+    286,
+    2306,
+    76000
    ]
   ],
   "kids:wid-book": [
@@ -286261,6 +286510,13 @@
    ],
    [
     43.75,
+    20,
+    null,
+    351,
+    218
+   ],
+   [
+    44.11,
     20,
     null,
     351,
@@ -287226,6 +287482,13 @@
     216,
     3615,
     316
+   ],
+   [
+    41.31,
+    262,
+    216,
+    3619,
+    317
    ]
   ],
   "kids:wid-condo": [
@@ -288054,6 +288317,13 @@
     null,
     2037,
     374
+   ],
+   [
+    39.85,
+    26,
+    null,
+    2037,
+    374
    ]
   ],
   "obh:news-nix": [
@@ -288826,6 +289096,13 @@
     231,
     1566,
     652
+   ],
+   [
+    38.36,
+    1011,
+    231,
+    1566,
+    652
    ]
   ],
   "kids:wid-mail": [
@@ -289577,6 +289854,13 @@
     null,
     1340,
     214
+   ],
+   [
+    36.86,
+    33,
+    null,
+    1340,
+    214
    ]
   ],
   "kids:wid-hotmail": [
@@ -290048,6 +290332,13 @@
     null,
     253,
     228
+   ],
+   [
+    24.11,
+    21,
+    null,
+    253,
+    228
    ]
   ],
   "obh:news-bearsxmas": [
@@ -290505,6 +290796,13 @@
     320,
     1584,
     577
+   ],
+   [
+    23.61,
+    836,
+    320,
+    1584,
+    577
    ]
   ],
   "obh:news-incentives": [
@@ -290913,6 +291211,13 @@
     251,
     1325,
     null
+   ],
+   [
+    21.11,
+    233,
+    251,
+    1328,
+    null
    ]
   ],
   "kids:wid-grass": [
@@ -291307,6 +291612,13 @@
     null,
     3269,
     257
+   ],
+   [
+    20.11,
+    236,
+    null,
+    3274,
+    257
    ]
   ],
   "obh:news-storm5": [
@@ -291645,6 +291957,13 @@
     171,
     1298,
     1200
+   ],
+   [
+    17.36,
+    346,
+    173,
+    1298,
+    1200
    ]
   ],
   "kids:wid-jury": [
@@ -291955,6 +292274,13 @@
     null,
     1628,
     316
+   ],
+   [
+    15.86,
+    121,
+    null,
+    1628,
+    318
    ]
   ],
   "obh:news-giftcard": [
@@ -292237,6 +292563,13 @@
     116,
     132,
     152
+   ],
+   [
+    14.33,
+    18,
+    117,
+    132,
+    152
    ]
   ],
   "kids:wid-comma": [
@@ -292491,6 +292824,22 @@
     null,
     1335,
     215
+   ],
+   [
+    12.86,
+    43,
+    null,
+    1335,
+    215
+   ]
+  ],
+  "kids:wid-841": [
+   [
+    0.11,
+    0,
+    null,
+    0,
+    0
    ]
   ]
  },
@@ -296413,7 +296762,7 @@
     "turnsout:johnstown": [
      91,
      86,
-     1684,
+     1686,
      272,
      41
     ],
@@ -296421,7 +296770,7 @@
      83,
      78,
      1853,
-     266,
+     267,
      41
     ],
     "turnsout:kingston-ash": [
@@ -296434,15 +296783,15 @@
     "turnsout:quebec-bridge": [
      5,
      86,
-     1454,
+     1457,
      405,
      32
     ],
     "turnsout:austin-dam": [
      0,
-     24,
-     0,
-     2,
+     33,
+     8,
+     23,
      0
     ],
     "obh:news-loans": [
@@ -296520,7 +296869,7 @@
      286,
      2306,
      76000,
-     476
+     477
     ],
     "obh:news-bearsxmas": [
      836,
@@ -296531,7 +296880,7 @@
     ],
     "obh:news-giftcard": [
      18,
-     116,
+     117,
      132,
      152,
      4
@@ -296539,20 +296888,20 @@
     "obh:news-storm4": [
      262,
      216,
-     3616,
-     316,
+     3619,
+     317,
      68
     ],
     "obh:news-incentives": [
      233,
      251,
-     1326,
+     1328,
      null,
      37
     ],
     "obh:news-storm5": [
      346,
-     172,
+     173,
      1298,
      1200,
      37
@@ -296581,7 +296930,7 @@
     "kids:wid-grass": [
      236,
      null,
-     3272,
+     3274,
      257,
      40
     ],
@@ -296596,7 +296945,7 @@
      121,
      null,
      1628,
-     316,
+     318,
      15
     ],
     "kids:wid-comma": [
@@ -296605,27 +296954,34 @@
      1335,
      215,
      14
+    ],
+    "kids:wid-841": [
+     0,
+     null,
+     0,
+     0,
+     0
     ]
    }
   }
  ],
  "facebook": {
-  "t": "2026-12-26T13:19:03.260Z",
+  "t": "2026-12-26T13:37:45.667Z",
   "pages": {
    "turnsout": {
     "followers": 44,
-    "reels": 11,
-    "views": 4733
+    "reels": 10,
+    "views": 4755
    },
    "obh": {
-    "followers": 234,
+    "followers": 238,
     "reels": 10,
-    "views": 80065
+    "views": 80067
    },
    "kids": {
     "followers": 32,
     "reels": 10,
-    "views": 5135
+    "views": 3737
    }
   }
  }
