@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:47:54+00:00",
+ "generatedAt": "2026-12-26T13:09:47+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 18
  },
  "checked": {
-  "TikTok": "2026-12-26T12:47:08.548Z",
-  "Instagram": "2026-12-26T12:47:17.089Z",
-  "YouTube Studio": "2026-12-26T12:02:01.316Z"
+  "TikTok": "2026-12-26T13:06:29.107Z",
+  "Instagram": "2026-12-26T13:06:37.560Z",
+  "YouTube Studio": "2026-12-26T13:06:37.839Z"
  },
  "posts": [
   {
@@ -1832,8 +1832,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhSsK0NgEJX/",
    "when": "2026-12-23T08:05:00-05:00",
-   "key": "andes",
-   "views": 176
+   "key": "andes"
   },
   {
    "id": "2026-12-23-1930-youtube",
@@ -2037,7 +2036,7 @@
    "when": "2026-12-24T19:31:00-05:00",
    "key": "teton-dam",
    "ytId": "BIhC0NokahU",
-   "stayed": 58.6,
+   "stayed": 56.7,
    "avgView": 54,
    "studioViews": 36
   },
@@ -2141,11 +2140,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-24T12:02:00-05:00",
-   "key": "tangiwai2",
-   "views": 86,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:18"
+   "key": "tangiwai2"
   },
   {
    "id": "2026-12-24-1200-instagram-tangiwai2",
@@ -2172,9 +2167,9 @@
    "when": "2026-12-25T16:01:00-05:00",
    "key": "johnstown",
    "ytId": "oW1UWoEFKQs",
-   "stayed": 40,
-   "avgView": 33,
-   "studioViews": 89
+   "stayed": 40.2,
+   "avgView": 32,
+   "studioViews": 91
   },
   {
    "id": "2026-12-25-1600-tiktok",
@@ -2203,7 +2198,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhYsvUzARsM/",
    "when": "2026-12-25T16:05:00-05:00",
    "key": "johnstown",
-   "views": 1681
+   "views": 1683
   },
   {
    "id": "2026-12-25-1930-youtube",
@@ -2217,9 +2212,9 @@
    "when": "2026-12-25T19:32:00-05:00",
    "key": "tay-bridge",
    "ytId": "v5CTp1h-xs0",
-   "stayed": 33.7,
-   "avgView": 19,
-   "studioViews": 81
+   "stayed": 34.5,
+   "avgView": 20,
+   "studioViews": 83
   },
   {
    "id": "2026-12-25-1930-tiktok",
@@ -2307,9 +2302,9 @@
    "when": "2026-12-25T12:03:00-05:00",
    "key": "quebec-bridge",
    "ytId": "RBDgf1Ltm8I",
-   "stayed": 50,
-   "avgView": 7,
-   "studioViews": 4
+   "stayed": 60,
+   "avgView": 9,
+   "studioViews": 5
   },
   {
    "id": "2026-12-25-1200-tiktok",
@@ -2338,7 +2333,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhYRgwqAgob/",
    "when": "2026-12-25T12:07:00-05:00",
    "key": "quebec-bridge",
-   "views": 1453
+   "views": 1454
   },
   {
    "id": "2026-12-26-0800-youtube",
@@ -2347,10 +2342,14 @@
    "platform": "YouTube",
    "video": "Austin Dam 1911",
    "title": "The Owner Said His Dam Had Proved Itself #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T08:00:00-05:00",
-   "key": "austin-dam"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/Ab7g5K43Xk4",
+   "when": "2026-12-26T08:01:00-05:00",
+   "key": "austin-dam",
+   "ytId": "Ab7g5K43Xk4",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-26-0800-tiktok",
@@ -2359,9 +2358,9 @@
    "platform": "TikTok",
    "video": "Austin Dam 1911",
    "title": "The Owner Said His Dam Had Proved Itself #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T08:00:00-05:00",
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-26T08:03:00-05:00",
    "key": "austin-dam"
   },
   {
@@ -2371,10 +2370,11 @@
    "platform": "Instagram",
    "video": "Austin Dam 1911",
    "title": "The Owner Said His Dam Had Proved Itself #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T08:00:00-05:00",
-   "key": "austin-dam"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhaaoNDAAxw/",
+   "when": "2026-12-26T08:05:00-05:00",
+   "key": "austin-dam",
+   "views": 0
   },
   {
    "id": "2026-12-26-1200-youtube",
