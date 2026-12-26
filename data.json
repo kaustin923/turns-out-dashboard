@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:47:39+00:00",
+ "generatedAt": "2026-12-26T21:26:14+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 19
  },
  "checked": {
-  "TikTok": "2026-12-26T20:46:50.046Z",
-  "Instagram": "2026-12-26T20:46:58.460Z",
-  "YouTube Studio": "2026-12-26T20:01:59.117Z"
+  "TikTok": "2026-12-26T21:22:23.483Z",
+  "Instagram": "2026-12-26T21:22:31.845Z",
+  "YouTube Studio": "2026-12-26T21:22:32.156Z"
  },
  "posts": [
   {
@@ -1790,8 +1790,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTjI4fAwF8/",
    "when": "2026-12-23T16:07:00-05:00",
-   "key": "iroquois",
-   "views": 127
+   "key": "iroquois"
   },
   {
    "id": "2026-12-23-0800-youtube",
@@ -2383,9 +2382,9 @@
    "when": "2026-12-26T12:04:00-05:00",
    "key": "herald",
    "ytId": "SOxhNYuOdvE",
-   "stayed": 60,
-   "avgView": 44,
-   "studioViews": 7
+   "stayed": 66.7,
+   "avgView": 38,
+   "studioViews": 11
   },
   {
    "id": "2026-12-26-1200-tiktok",
@@ -2414,7 +2413,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dha2X2VghJW/",
    "when": "2026-12-26T12:08:00-05:00",
    "key": "herald",
-   "views": 681
+   "views": 701
   },
   {
    "id": "2026-12-26-1600-youtube",
@@ -2423,10 +2422,14 @@
    "platform": "YouTube",
    "video": "Hyatt Regency walkways 1981",
    "title": "The Top Walkway Was Holding Both #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T16:00:00-05:00",
-   "key": "hyatt"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/f1fU7Snli60",
+   "when": "2026-12-26T16:01:00-05:00",
+   "key": "hyatt",
+   "ytId": "f1fU7Snli60",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-26-1600-tiktok",
@@ -2435,7 +2438,7 @@
    "platform": "TikTok",
    "video": "Hyatt Regency walkways 1981",
    "title": "The Top Walkway Was Holding Both #shorts",
-   "status": "Planned",
+   "status": "Posting",
    "url": "",
    "when": "2026-12-26T16:00:00-05:00",
    "key": "hyatt"
@@ -2447,10 +2450,11 @@
    "platform": "Instagram",
    "video": "Hyatt Regency walkways 1981",
    "title": "The Top Walkway Was Holding Both #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T16:00:00-05:00",
-   "key": "hyatt"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhbTYT8gJF5/",
+   "when": "2026-12-26T16:21:00-05:00",
+   "key": "hyatt",
+   "views": 0
   },
   {
    "id": "2026-12-26-1930-youtube",
