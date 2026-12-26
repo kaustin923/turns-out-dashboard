@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T00:17:34+00:00",
+ "generatedAt": "2026-12-26T00:37:11+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 16
  },
  "checked": {
-  "TikTok": "2026-12-26T00:16:51.299Z",
-  "Instagram": "2026-12-26T00:16:59.775Z",
+  "TikTok": "2026-12-26T00:36:23.930Z",
+  "Instagram": "2026-12-26T00:36:32.857Z",
   "YouTube Studio": "2026-12-26T00:01:59.222Z"
  },
  "posts": [
@@ -1710,8 +1710,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhRWW1Ag6Cf/",
    "when": "2026-12-22T19:35:00-05:00",
-   "key": "truce",
-   "views": 133
+   "key": "truce"
   },
   {
    "id": "2026-12-23-1200-youtube",
@@ -2011,11 +2010,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-24T08:02:00-05:00",
-   "key": "eastern401",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:06"
+   "key": "eastern401"
   },
   {
    "id": "2026-12-24-0800-instagram-eastern401",
@@ -2217,10 +2212,14 @@
    "platform": "YouTube",
    "video": "Tay Bridge",
    "title": "This Engine Fell With Its Bridge, Then Worked 39 More Years #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-25T19:30:00-05:00",
-   "key": "tay-bridge"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/v5CTp1h-xs0",
+   "when": "2026-12-25T19:32:00-05:00",
+   "key": "tay-bridge",
+   "ytId": "v5CTp1h-xs0",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-25-1930-tiktok",
@@ -2229,10 +2228,14 @@
    "platform": "TikTok",
    "video": "Tay Bridge",
    "title": "This Engine Fell With Its Bridge, Then Worked 39 More Years #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-25T19:30:00-05:00",
-   "key": "tay-bridge"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-25T19:32:00-05:00",
+   "key": "tay-bridge",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:50"
   },
   {
    "id": "2026-12-25-1930-instagram",
@@ -2241,10 +2244,11 @@
    "platform": "Instagram",
    "video": "Tay Bridge",
    "title": "This Engine Fell With Its Bridge, Then Worked 39 More Years #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-25T19:30:00-05:00",
-   "key": "tay-bridge"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhZEyYTgfhN/",
+   "when": "2026-12-25T19:35:00-05:00",
+   "key": "tay-bridge",
+   "views": 0
   },
   {
    "id": "2026-12-25-0800-youtube",
@@ -2334,7 +2338,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhYRgwqAgob/",
    "when": "2026-12-25T12:07:00-05:00",
    "key": "quebec-bridge",
-   "views": 702
+   "views": 715
   },
   {
    "id": "2026-12-26-0800-youtube",
