@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:47:44+00:00",
+ "generatedAt": "2026-12-26T17:12:37+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 18
  },
  "checked": {
-  "TikTok": "2026-12-26T16:46:50.788Z",
-  "Instagram": "2026-12-26T16:46:59.221Z",
-  "YouTube Studio": "2026-12-26T16:02:17.800Z"
+  "TikTok": "2026-12-26T17:08:59.065Z",
+  "Instagram": "2026-12-26T17:09:07.614Z",
+  "YouTube Studio": "2026-12-26T17:09:08.070Z"
  },
  "posts": [
   {
@@ -1750,8 +1750,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhTIAuIgnYD/",
    "when": "2026-12-23T12:08:00-05:00",
-   "key": "comair3272",
-   "views": 282
+   "key": "comair3272"
   },
   {
    "id": "2026-12-23-1600-youtube",
@@ -1995,9 +1994,9 @@
    "when": "2026-12-24T08:01:00-05:00",
    "key": "eastern401",
    "ytId": "KVxC32Jj4Hg",
-   "stayed": 30.4,
+   "stayed": null,
    "avgView": 43,
-   "studioViews": 42
+   "studioViews": null
   },
   {
    "id": "2026-12-24-0800-tiktok-eastern401",
@@ -2095,11 +2094,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-24T16:07:00-05:00",
-   "key": "silver-bridge",
-   "views": 93,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:55"
+   "key": "silver-bridge"
   },
   {
    "id": "2026-12-24-1600-instagram-silver-bridge",
@@ -2167,9 +2162,9 @@
    "when": "2026-12-25T16:01:00-05:00",
    "key": "johnstown",
    "ytId": "oW1UWoEFKQs",
-   "stayed": 40.2,
-   "avgView": 32,
-   "studioViews": 91
+   "stayed": 40.9,
+   "avgView": 31,
+   "studioViews": 92
   },
   {
    "id": "2026-12-25-1600-tiktok",
@@ -2212,9 +2207,9 @@
    "when": "2026-12-25T19:32:00-05:00",
    "key": "tay-bridge",
    "ytId": "v5CTp1h-xs0",
-   "stayed": 34.4,
+   "stayed": 34.7,
    "avgView": 19,
-   "studioViews": 89
+   "studioViews": 90
   },
   {
    "id": "2026-12-25-1930-tiktok",
@@ -2257,8 +2252,8 @@
    "when": "2026-12-25T08:01:00-05:00",
    "key": "kingston-ash",
    "ytId": "oSYGRpCMd_w",
-   "stayed": 31.7,
-   "avgView": 26,
+   "stayed": 32.8,
+   "avgView": 25,
    "studioViews": 60
   },
   {
@@ -2304,7 +2299,7 @@
    "ytId": "RBDgf1Ltm8I",
    "stayed": 50,
    "avgView": 9,
-   "studioViews": 6
+   "studioViews": 5
   },
   {
    "id": "2026-12-25-1200-tiktok",
@@ -2347,9 +2342,9 @@
    "when": "2026-12-26T08:01:00-05:00",
    "key": "austin-dam",
    "ytId": "Ab7g5K43Xk4",
-   "stayed": 50,
-   "avgView": 33,
-   "studioViews": 33
+   "stayed": 44.1,
+   "avgView": 32,
+   "studioViews": 39
   },
   {
    "id": "2026-12-26-0800-tiktok",
@@ -2383,10 +2378,14 @@
    "platform": "YouTube",
    "video": "Herald of Free Enterprise 1987",
    "title": "The Warning Light the Office Called a No Go #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T12:00:00-05:00",
-   "key": "herald"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/SOxhNYuOdvE",
+   "when": "2026-12-26T12:04:00-05:00",
+   "key": "herald",
+   "ytId": "SOxhNYuOdvE",
+   "stayed": null,
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-26-1200-tiktok",
@@ -2395,10 +2394,14 @@
    "platform": "TikTok",
    "video": "Herald of Free Enterprise 1987",
    "title": "The Warning Light the Office Called a No Go #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T12:00:00-05:00",
-   "key": "herald"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-26T12:05:00-05:00",
+   "key": "herald",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:01"
   },
   {
    "id": "2026-12-26-1200-instagram",
@@ -2407,10 +2410,11 @@
    "platform": "Instagram",
    "video": "Herald of Free Enterprise 1987",
    "title": "The Warning Light the Office Called a No Go #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T12:00:00-05:00",
-   "key": "herald"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dha2X2VghJW/",
+   "when": "2026-12-26T12:08:00-05:00",
+   "key": "herald",
+   "views": 0
   },
   {
    "id": "2026-12-26-1600-youtube",
