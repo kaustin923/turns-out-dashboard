@@ -890,7 +890,7 @@
     const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1060 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' } : NAMES;
     $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
       + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') : '') + (PLAT[state.tab] ? seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
-      + (an ? seg('g', Object.entries(GS), state.an.g, 'Group by') : '');
+      + (an ? seg('g', Object.entries(GS).filter(([k]) => k !== 'week' || (state.an.r !== '7d' && state.an.r !== 'today')), state.an.g, 'Group by') : '');
     $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : NAMES[state.ch], ...(f ? [RANGES[state.an.r]] : []), ...(PLAT[state.tab] ? [state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
     $('#fsum').hidden = fopen; $('#top').classList.toggle('collapsed', !fopen); $('#ftog').setAttribute('aria-expanded', String(fopen)); $('#ftog').hidden = state.tab === 'video';
     document.documentElement.style.setProperty('--top-h', $('#top').offsetHeight + 'px');
@@ -899,6 +899,7 @@
   const foldFilters = () => { fopen = !fopen; try { localStorage.setItem('deskF', fopen ? '1' : '0'); } catch (e) { /* no storage */ } filters(); };
   $('#ftog').addEventListener('click', foldFilters); $('#fsum').addEventListener('click', foldFilters);
   function apply() {
+    if ((state.an.r === '7d' || state.an.r === 'today') && state.an.g === 'week') state.an.g = 'day';
     const navTab = state.tab === 'video' ? 'videos' : state.tab;
     $$('.tabs a').forEach((a) => { if (a.dataset.tab === navTab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     $$('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== state.tab; });
@@ -920,7 +921,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 32;
+  const BUILD = 33;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
