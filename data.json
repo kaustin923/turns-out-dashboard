@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:17:39+00:00",
+ "generatedAt": "2026-12-27T12:32:41+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 25
  },
  "checked": {
-  "TikTok": "2026-12-27T12:16:52.630Z",
-  "Instagram": "2026-12-27T12:17:01.230Z",
+  "TikTok": "2026-12-27T12:31:51.326Z",
+  "Instagram": "2026-12-27T12:31:59.893Z",
   "YouTube Studio": "2026-12-27T12:02:01.302Z"
  },
  "posts": [
@@ -2404,7 +2404,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dha2X2VghJW/",
    "when": "2026-12-26T12:08:00-05:00",
    "key": "herald",
-   "views": 997
+   "views": 1000
   },
   {
    "id": "2026-12-26-1600-youtube",
@@ -2675,6 +2675,114 @@
    "url": "",
    "when": "2026-12-28T19:30:00-05:00",
    "key": "maurienne"
+  },
+  {
+   "id": "2026-12-28-1000-youtube",
+   "day": "2026-12-28",
+   "slot": "10:00",
+   "platform": "YouTube",
+   "video": "Tenerife, two 747s on one runway",
+   "title": "Two Radio Calls Garbled Each Other, Then Two 747s Collided #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T10:00:00-05:00",
+   "key": "tenerife"
+  },
+  {
+   "id": "2026-12-28-1000-tiktok",
+   "day": "2026-12-28",
+   "slot": "10:00",
+   "platform": "TikTok",
+   "video": "Tenerife, two 747s on one runway",
+   "title": "Two Radio Calls Garbled Each Other, Then Two 747s Collided #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T10:00:00-05:00",
+   "key": "tenerife"
+  },
+  {
+   "id": "2026-12-28-1000-instagram",
+   "day": "2026-12-28",
+   "slot": "10:00",
+   "platform": "Instagram",
+   "video": "Tenerife, two 747s on one runway",
+   "title": "Two Radio Calls Garbled Each Other, Then Two 747s Collided #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T10:00:00-05:00",
+   "key": "tenerife"
+  },
+  {
+   "id": "2026-12-28-1600-youtube",
+   "day": "2026-12-28",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Ocean Ranger, the rig and one window",
+   "title": "The Crew Was Never Told How to Save the Rig #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T16:00:00-05:00",
+   "key": "ocean-ranger"
+  },
+  {
+   "id": "2026-12-28-1600-tiktok",
+   "day": "2026-12-28",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Ocean Ranger, the rig and one window",
+   "title": "The Crew Was Never Told How to Save the Rig #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T16:00:00-05:00",
+   "key": "ocean-ranger"
+  },
+  {
+   "id": "2026-12-28-1600-instagram",
+   "day": "2026-12-28",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Ocean Ranger, the rig and one window",
+   "title": "The Crew Was Never Told How to Save the Rig #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T16:00:00-05:00",
+   "key": "ocean-ranger"
+  },
+  {
+   "id": "2026-12-28-1300-youtube",
+   "day": "2026-12-28",
+   "slot": "13:00",
+   "platform": "YouTube",
+   "video": "Willow Island, the cooling tower",
+   "title": "They Built on Concrete Poured the Day Before #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T13:00:00-05:00",
+   "key": "willow-island"
+  },
+  {
+   "id": "2026-12-28-1300-tiktok",
+   "day": "2026-12-28",
+   "slot": "13:00",
+   "platform": "TikTok",
+   "video": "Willow Island, the cooling tower",
+   "title": "They Built on Concrete Poured the Day Before #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T13:00:00-05:00",
+   "key": "willow-island"
+  },
+  {
+   "id": "2026-12-28-1300-instagram",
+   "day": "2026-12-28",
+   "slot": "13:00",
+   "platform": "Instagram",
+   "video": "Willow Island, the cooling tower",
+   "title": "They Built on Concrete Poured the Day Before #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-28T13:00:00-05:00",
+   "key": "willow-island"
   }
  ],
  "retro": [
