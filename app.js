@@ -64,7 +64,7 @@
   const trunc = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
   const noEmoji = (s) => String(s || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').trim();
 
-  const state = { a: null, d: null, tab: 'overview', ch: 'all', noteKind: 'all', an: null, vq: null, vid: null, focus: null, ts: { k: null, d: -1 } };   // an: the filters every tab shares (range r, platform p, grouping g, open sections o)
+  const state = { a: null, d: null, tab: 'overview', ch: 'all', noteKind: 'all', an: null, vq: null, vid: null, focus: null };   // an: the filters every tab shares (range r, platform p, grouping g, open sections o)
   try { const s = JSON.parse(localStorage.getItem('desk') || '{}'); if (TABS[s.tab]) state.tab = s.tab; if (s.ch === 'all' || CHS.includes(s.ch)) state.ch = s.ch; } catch (e) { /* no storage */ }
   const inScope = (ch) => state.ch === 'all' || state.ch === ch;
 
@@ -429,7 +429,7 @@
     const r = state.an.r, p = state.an.p, pls = selPls();
     const rows = vids().filter((v) => !v.paid && pls.some((q) => v[q])).map((v) => ({ v, g: vGain(v, p, r) })).filter((x) => x.g > 0).sort((a, b) => b.g - a.g).slice(0, 8);
     $('#ov-top-title').textContent = r === 'all' ? 'Top videos' : `Top videos, ${rangeWord(r)}`;
-    $('#ov-top').innerHTML = rows.length ? `<table class="dt"><thead><tr><th>Video</th>${pls.length > 1 ? pls.map((q) => `<th class="n pcol"><span class="dot ${PC[q]}"></span> ${ABBR[q]}</th>`).join('') : ''}<th class="n">${r === 'all' ? 'Views' : 'Gained'}</th><th class="n">Likes</th></tr></thead><tbody>${rows.map(({ v, g }) => `<tr><td class="t"><a href="${vhref(v)}" title="${esc(v.title)}"><span class="dot ${CC[v.channel]}"></span> ${esc(noEmoji(v.title))}</a></td>${pls.length > 1 ? pls.map((q) => `<td class="n pcol">${v[q] ? fmt(vGain(v, q, r)) : '–'}</td>`).join('') : ''}<td class="n"><b>${signed(g)}</b></td><td class="n">${fmt(likesOf(v, p === 'all' ? null : p))}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No views in this range yet.</p>';
+    $('#ov-top').innerHTML = rows.length ? `<table class="dt" data-def="gain:-1"><thead><tr><th>Video</th>${pls.length > 1 ? pls.map((q) => `<th class="n pcol" data-c="${q}"><span class="dot ${PC[q]}"></span> ${ABBR[q]}</th>`).join('') : ''}<th class="n" data-c="gain">${r === 'all' ? 'Views' : 'Gained'}</th><th class="n">Likes</th></tr></thead><tbody>${rows.map(({ v, g }) => `<tr><td class="t"><a href="${vhref(v)}" title="${esc(v.title)}"><span class="dot ${CC[v.channel]}"></span> ${esc(noEmoji(v.title))}</a></td>${pls.length > 1 ? pls.map((q) => `<td class="n pcol">${v[q] ? fmt(vGain(v, q, r)) : '–'}</td>`).join('') : ''}<td class="n"><b>${signed(g)}</b></td><td class="n">${fmt(likesOf(v, p === 'all' ? null : p))}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No views in this range yet.</p>';
   }
 
   // Spotlight: the top video for the filters in force (channel, range, platform). Its count is the first row of "Top videos";
@@ -470,6 +470,57 @@
       : plsFor().map((p) => row(PC[p], p, cs.filter((c) => plOf(c).includes(p)).map((c) => ({ cls: CC[c], name: NAMES[c], v: Math.max(0, gained('views', r, [c], [p]).by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) })))).join('');
   }
 
+  // ---------- sortable tables ----------
+  // One mechanism for every table: sortTables() runs after each render, turns each header into a button and puts the rows in the order picked
+  // for that table (tsort, kept while the page is open). A cell sorts by its data-s value if it has one, else by the text shown; blanks and
+  // dashes go last both ways; footers stay put. A table may name its present order (data-def="column:direction"), and show only its first
+  // rows after sorting all of them (data-lim). A header whose words change with the filters carries a fixed name in data-c.
+  const tsort = {};   // table (the id of the element around it) -> { k: column, d: 1 | -1 }
+  const colKey = (th) => th.dataset.c || th.textContent.trim();
+  const cellVal = (td) => {   // null for a blank, a number where the value is one (counts, %, 0:27, 1.2K, ISO dates), else its text
+    if (!td) return null;
+    let t = td.dataset.s; if (t == null) { const x = td.cloneNode(true); x.querySelectorAll('small, svg').forEach((e) => e.remove()); t = x.textContent; }
+    t = t.trim(); if (!t || /^[–—-]$/.test(t)) return null;
+    if (/^\d{4}-\d\d-\d\d(T|$)/.test(t)) { const n = Date.parse(t); if (!Number.isNaN(n)) return n; }
+    const clock = /^(?:(\d+):)?(\d+):(\d\d)$/.exec(t); if (clock) return (+clock[1] || 0) * 3600 + +clock[2] * 60 + +clock[3];
+    const m = /^([+\-−]?)([\d,]*\.?\d+)\s*([kmb%×]?)$/i.exec(t); if (!m) return t;
+    return (m[1] && m[1] !== '+' ? -1 : 1) * parseFloat(m[2].replace(/,/g, '')) * ({ k: 1e3, m: 1e6, b: 1e9 }[m[3].toLowerCase()] || 1);
+  };
+  const tableId = (t) => t.parentElement.closest('[id]').id;
+  function tableSort(t) {   // the order in force: the one picked, if its column is still shown, else the table's own
+    const ths = [...t.tHead.rows[0].cells], picked = tsort[tableId(t)], def = (t.dataset.def || '').split(':'), at = (k) => ths.findIndex((th) => colKey(th) === k);
+    if (picked && at(picked.k) >= 0) return { i: at(picked.k), d: picked.d, picked: true };
+    return { i: def[0] ? at(def[0]) : -1, d: +def[1] || -1 };
+  }
+  function sortTable(t) {
+    const body = t.tBodies[0], rows = [...body.rows], ths = [...t.tHead.rows[0].cells];
+    ths.forEach((th) => { if (th.querySelector('.thb')) return; th.dataset.c = colKey(th);
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'thb'; [...th.childNodes].filter((n) => !(n.classList && n.classList.contains('ibtn'))).forEach((n) => b.appendChild(n)); th.prepend(b); });
+    rows.forEach((tr, i) => { if (tr._i == null) tr._i = i; });
+    const o = tableSort(t);
+    ths.forEach((th, i) => { if (i === o.i) th.setAttribute('aria-sort', o.d < 0 ? 'descending' : 'ascending'); else th.removeAttribute('aria-sort'); });
+    if (o.i >= 0 && (o.picked || t.dataset.lim)) {
+      const val = new Map(rows.map((tr) => [tr, cellVal(tr.cells[o.i])]));
+      rows.sort((x, y) => { const a = val.get(x), b = val.get(y); if (a == null || b == null) return (a == null) - (b == null) || x._i - y._i;
+        const r = typeof a === 'number' && typeof b === 'number' ? a - b : String(a).localeCompare(String(b), 'en', { numeric: true, sensitivity: 'base' }); return r * o.d || x._i - y._i; });
+      body.append(...rows);
+    }
+    const lim = +t.dataset.lim || Infinity; rows.forEach((tr, i) => { tr.hidden = i >= lim; });
+  }
+  const VCOL = { posted: 'new', views: 'views', likes: 'likes', stayed: 'stayed' };   // the Videos headers that are also in its dropdown
+  function sortTables() {
+    $$('#main table').forEach((t) => { if (t.tHead && t.tBodies[0]) sortTable(t); });
+    const vt = $('#vtab table'); $('#vsort').value = vt && tableSort(vt).picked ? 'col' : state.vq.sort;
+  }
+  document.addEventListener('click', (e) => {
+    const th = e.target.closest && e.target.closest('#main thead th'); if (!th || !th.querySelector('.thb') || e.target.closest('.ibtn')) return;
+    const t = th.closest('table'), id = tableId(t), i = th.cellIndex, now = tableSort(t);
+    const kinds = [...t.tBodies[0].rows].map((tr) => cellVal(tr.cells[i])).filter((v) => v != null), first = kinds.some((v) => typeof v === 'string') ? 1 : -1;   // numbers and dates: largest first; text: A to Z
+    const k = colKey(th), d = now.i === i ? -now.d : first;
+    if (id === 'vtab' && d < 0 && VCOL[k]) { delete tsort.vtab; state.vq.sort = VCOL[k]; saveAn(); apply(); const again = $(`#vtab th[data-c="${k}"] .thb`); if (again) again.focus({ preventScroll: true }); return; }   // the same order as a dropdown choice: make it that choice
+    tsort[id] = { k, d }; sortTables();
+  });
+
   // ---------- Videos ----------
   const VSORT = { new: 'Newest first', views: 'Most viewed', likes: 'Most liked', likerate: 'Likes per 1,000 views', stayed: 'Best stayed to watch' };
   function renderVideos() {
@@ -481,14 +532,15 @@
     const cmp = { views: (a, b) => val(b) - val(a), likes: (a, b) => lk(b) - lk(a), likerate: (a, b) => (likeRate(b) ?? -1) - (likeRate(a) ?? -1), stayed: (a, b) => (b.stayed ?? -1) - (a.stayed ?? -1) }[q.sort] || ((a, b) => b.published.localeCompare(a.published));
     vs.sort(cmp);
     $('#vcount').textContent = `${vs.length} video${vs.length === 1 ? '' : 's'}`;
-    const tableView = q.view !== 'grid';
-    document.querySelectorAll('#vview button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.v === 'grid') !== tableView)));
+    const tableView = q.lay === 'table';
+    document.querySelectorAll('#vview button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.v === 'table') === tableView)));
     $('#vgrid').hidden = tableView; $('#vtab').hidden = !tableView;
     if (tableView) {
       const cols = pl === 'all' ? PL.filter((p) => vs.some((v) => v[p])) : [];
       const cell = (v, p) => { const x = v[p]; if (!x) return '<td class="n pcol z">–</td>'; const u = safe(x.url); return `<td class="n pcol">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener" title="Open on ${p}">${fmt(x.views)}</a>` : fmt(x.views)}</td>`; };
       const head = (pl === 'all' ? 'Views' : pl + ' views') + (r === 'all' ? '' : ', ' + rangeWord(r));
-      $('#vtab').innerHTML = vs.length ? `<table class="dt vt"><thead><tr><th>Video</th><th class="vwhen">Posted</th>${cols.map((p) => `<th class="n pcol"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('')}<th class="n">${head}</th><th class="n vlk">Likes</th><th class="n vst">Stayed</th></tr></thead><tbody>${vs.map((v) => `<tr><td class="t"><a href="${vhref(v)}" title="${esc(v.title)}">${spotThumb(v, 'vt-img')}<span class="vt-tt"><span class="vt-title">${esc(noEmoji(v.title))}</span><span class="vt-sub"><span class="dot ${CC[v.channel]}"></span>${NAMES[v.channel]}${v.paid ? ' · paid views' : ''}<span class="vt-ago"> · ${ago(v.published)}</span></span></span></a></td><td class="vwhen">${esc(when(v.published))}</td>${cols.map((p) => cell(v, p)).join('')}<td class="n"><b>${signed(val(v))}</b></td><td class="n vlk">${fmt(lk(v))}</td><td class="n vst">${v.stayed != null ? Math.round(v.stayed) + '%' : '<span class="z">–</span>'}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No videos match.</p>';
+      const def = { new: 'posted', views: 'views', likes: 'likes', stayed: 'stayed' }[q.sort];
+      $('#vtab').innerHTML = vs.length ? `<table class="dt vt"${def ? ` data-def="${def}:-1"` : ''}><thead><tr><th data-c="title">Video</th><th class="vwhen" data-c="posted">Posted</th>${cols.map((p) => `<th class="n pcol" data-c="${p}"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('')}<th class="n" data-c="views">${head}</th><th class="n vlk" data-c="likes">Likes</th><th class="n vst" data-c="stayed">Stayed</th></tr></thead><tbody>${vs.map((v) => `<tr><td class="t" data-s="${esc(noEmoji(v.title))}"><a href="${vhref(v)}" title="${esc(v.title)}">${spotThumb(v, 'vt-img')}<span class="vt-tt"><span class="vt-title">${esc(noEmoji(v.title))}</span><span class="vt-sub"><span class="dot ${CC[v.channel]}"></span>${NAMES[v.channel]}${v.paid ? ' · paid views' : ''}<span class="vt-ago"> · ${ago(v.published)}</span></span></span></a></td><td class="vwhen" data-s="${esc(v.published)}">${esc(when(v.published))}</td>${cols.map((p) => cell(v, p)).join('')}<td class="n"><b>${signed(val(v))}</b></td><td class="n vlk">${fmt(lk(v))}</td><td class="n vst" data-s="${v.stayed ?? ''}">${v.stayed != null ? Math.round(v.stayed) + '%' : '<span class="z">–</span>'}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No videos match.</p>';
       $('#vgrid').innerHTML = ''; return;
     }
     $('#vtab').innerHTML = '';
@@ -543,7 +595,7 @@
       for (const v of vs) { if (v.day < start) continue; let k = r === 'today' ? String(new Date(v.published).getHours()) : q.g === 'week' ? wkey(v.day) : v.day; if (r !== 'today' && k < firstKey) k = firstKey; n[k] = (n[k] || 0) + 1; }
       const cell = (x) => `<td class="n">${x ? fmt(x) : '<span class="z">0</span>'}</td>`, tot = (f) => fmt(V.reduce((s, x) => s + (f(x) || 0), 0));
       $('#an-days-title').textContent = r === 'today' ? 'By hour' : q.g === 'week' ? 'By week' : 'By day';
-      $('#an-days').innerHTML = V.length ? `<table class="dt"><thead><tr><th>${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n" title="${NAMES[c]}"><span class="dot ${CC[c]}"></span> ${{ turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' }[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
+      $('#an-days').innerHTML = V.length ? `<table class="dt" data-def="period:-1"><thead><tr><th data-c="period">${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n" title="${NAMES[c]}"><span class="dot ${CC[c]}"></span> ${{ turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' }[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t" data-s="${esc(x.key)}">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
     }
     // --- videos posted ---
     const inR = vs.filter((v) => v.day >= start), tgt = cs.reduce((s, c) => s + target(c), 0), wk = q.g === 'week';
@@ -573,37 +625,35 @@
     state.tvs = vs; videoTable();
     const prow = (name, dot, c2, foot) => { const V = gained('views', r, c2, pls), L = gained('likes', r, c2, pls), Fo = gained('followers', 'all', c2, pls), Fg = gained('followers', r, c2, pls), n = vs.filter((v) => c2.includes(v.channel) && v.day >= start).length;
       return `<tr><td class="t">${dot ? `<span class="dot ${dot}"></span> ` : ''}${name}</td>${pls.map((p) => `<td class="n">${signed(V.by[p])}<small>${V.total > 0 && V.by[p] != null ? Math.round(100 * V.by[p] / V.total) + '%' : ''}</small></td>`).join('')}<td class="n"><b>${signed(V.total)}</b></td><td class="n">${signed(L.total)}</td><td class="n">${fmt(Fo.total)}${all || !Fg.total ? '' : `<small>${signed(Fg.total)}</small>`}</td><td class="n">${V.total > 0 && Fg.total != null ? (1000 * Fg.total / V.total).toFixed(2) : '–'}</td><td class="n">${n}</td><td class="n">${n && V.total != null ? fmt(V.total / n) : '–'}</td></tr>`; };
-    $('#an-plat').innerHTML = `<table class="dt"><thead><tr><th>Channel</th>${pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${p}</th>`).join('')}<th class="n">Views</th><th class="n">Likes</th><th class="n">Followers</th><th class="n">Followers / 1k views</th><th class="n">Videos</th><th class="n">Views / video</th></tr></thead><tbody>${cs.map((c) => prow(NAMES[c], CC[c], [c])).join('')}</tbody>${cs.length > 1 ? `<tfoot>${prow('All channels', '', cs)}</tfoot>` : ''}</table>`;
+    $('#an-plat').innerHTML = `<table class="dt"><thead><tr><th>Channel</th>${pls.map((p) => `<th class="n" data-c="${p}"><span class="dot ${PC[p]}"></span> ${p}</th>`).join('')}<th class="n">Views</th><th class="n">Likes</th><th class="n">Followers</th><th class="n">Followers / 1k views</th><th class="n">Videos</th><th class="n">Views / video</th></tr></thead><tbody>${cs.map((c) => prow(NAMES[c], CC[c], [c])).join('')}</tbody>${cs.length > 1 ? `<tfoot>${prow('All channels', '', cs)}</tfoot>` : ''}</table>`;
     sections(q, vs, org);
     // a drill-down asked for one chart: open its section if it has one, bring it into view and mark it for a moment
     if (state.focus) { const f = state.focus; state.focus = null; const el = $(`#an-card-${f}`) || $(`#an-sec-${f}`); if (el) { if (el.tagName === 'DETAILS') el.open = true; requestAnimationFrame(() => { el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }); } }
   }
 
-  // every video in scope as one table; a header sorts by its column (again to flip)
+  // every video in scope as one table: all its rows are in the page, sortTables() orders them and shows the first 15 until Show all
   function videoTable() {
     const r = state.an.r, p = state.an.p, pls = selPls(), vs = state.tvs || [], filt = (state.vfilter || '').toLowerCase(), lk = (v) => likesOf(v, p === 'all' ? null : p);
-    const cols = [   // [id, heading, sort value, cell]
-      ['title', 'Video', (v) => noEmoji(v.title).toLowerCase(), (v) => `<td class="t"><a href="${vhref(v)}" title="${esc(v.title)}"><span class="dot ${CC[v.channel]}"></span> ${esc(noEmoji(v.title))}</a></td>`],
-      ['posted', 'Posted', (v) => v.published, (v) => `<td>${esc(tfmt(v.published, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}</td>`],
-      ...(r === 'all' ? [] : [['gain', RANGES[r], (v) => vGain(v, p, r), (v) => `<td class="n"><b>${signed(vGain(v, p, r))}</b></td>`]]),
-      ['views', r === 'all' ? 'Views' : 'All time', (v) => vval(v, p), (v) => `<td class="n">${r === 'all' ? `<b>${fmt(vval(v, p))}</b>` : fmt(vval(v, p))}</td>`],
-      ...(pls.length > 1 ? pls.map((q) => [q, ABBR[q], (v) => (v[q] ? v[q].views || 0 : -1), (v) => `<td class="n">${v[q] ? fmt(v[q].views) : '–'}</td>`]) : []),
-      ['likes', 'Likes', lk, (v) => `<td class="n">${fmt(lk(v))}</td>`],
-      ['rate', 'Likes / 1k', (v) => likeRate(v) ?? -1, (v) => `<td class="n">${likeRate(v) == null ? '–' : likeRate(v).toFixed(1)}</td>`],
-      ['stayed', 'Stayed', (v) => v.stayed ?? -1, (v) => `<td class="n">${v.stayed == null ? '–' : Math.round(v.stayed) + '%'}</td>`],
-      ['watched', 'Avg view', (v) => v.watched ?? -1, (v) => `<td class="n">${mmss(v.watched)}</td>`],
-      ['len', 'Length', (v) => v.lengthS ?? -1, (v) => `<td class="n">${mmss(v.lengthS)}</td>`],
+    const cols = [   // [id, heading, cell]
+      ['title', 'Video', (v) => `<td class="t"><a href="${vhref(v)}" title="${esc(v.title)}"><span class="dot ${CC[v.channel]}"></span> ${esc(noEmoji(v.title))}</a></td>`],
+      ['posted', 'Posted', (v) => `<td data-s="${esc(v.published)}">${esc(tfmt(v.published, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}</td>`],
+      ...(r === 'all' ? [] : [['gain', RANGES[r], (v) => `<td class="n"><b>${signed(vGain(v, p, r))}</b></td>`]]),
+      ['views', r === 'all' ? 'Views' : 'All time', (v) => `<td class="n">${r === 'all' ? `<b>${fmt(vval(v, p))}</b>` : fmt(vval(v, p))}</td>`],
+      ...(pls.length > 1 ? pls.map((q) => [q, ABBR[q], (v) => `<td class="n">${v[q] ? fmt(v[q].views) : '–'}</td>`]) : []),
+      ['likes', 'Likes', (v) => `<td class="n">${fmt(lk(v))}</td>`],
+      ['rate', 'Likes / 1k', (v) => `<td class="n" data-s="${likeRate(v) ?? ''}">${likeRate(v) == null ? '–' : likeRate(v).toFixed(1)}</td>`],
+      ['stayed', 'Stayed', (v) => `<td class="n" data-s="${v.stayed ?? ''}">${v.stayed == null ? '–' : Math.round(v.stayed) + '%'}</td>`],
+      ['watched', 'Avg view', (v) => `<td class="n">${mmss(v.watched)}</td>`],
+      ['len', 'Length', (v) => `<td class="n">${mmss(v.lengthS)}</td>`],
     ];
-    const ts = state.ts, col = cols.find((c) => c[0] === ts.k) || cols.find((c) => c[0] === (r === 'all' ? 'views' : 'gain')), dir = col[0] === 'title' ? -ts.d : ts.d;
-    const rows = vs.filter((v) => !filt || v.title.toLowerCase().includes(filt)).sort((a, b) => { const x = col[2](a), y = col[2](b); return (x < y ? -1 : x > y ? 1 : 0) * dir; });
-    const lim = showAll.has('tbl') || filt ? Infinity : 15, sum = (f) => fmt(rows.reduce((s, v) => s + Math.max(0, f(v)), 0));
+    const rows = vs.filter((v) => !filt || v.title.toLowerCase().includes(filt));
+    const lim = showAll.has('tbl') || filt ? 0 : 15, sum = (f) => fmt(rows.reduce((s, v) => s + Math.max(0, f(v)), 0));
     const foot = { title: `<td class="t">${rows.length} videos</td>`, posted: '<td></td>', gain: `<td class="n">${signed(rows.reduce((s, v) => s + vGain(v, p, r), 0))}</td>`, views: `<td class="n">${sum((v) => vval(v, p))}</td>`, likes: `<td class="n">${sum(lk)}</td>` };
     $('#an-table-title').textContent = `Videos (${rows.length})`;
-    $('#an-table').innerHTML = rows.length ? `<table class="dt"><thead><tr>${cols.map((c, i) => `<th class="${i > 1 ? 'n' : ''}"><button type="button" class="thb" data-sort="${c[0]}" aria-pressed="${c === col}">${c[1]}${c === col ? `<i aria-hidden="true">${dir < 0 ? '↓' : '↑'}</i>` : ''}</button></th>`).join('')}</tr></thead><tbody>${rows.slice(0, lim).map((v) => `<tr>${cols.map((c) => c[3](v)).join('')}</tr>`).join('')}</tbody><tfoot><tr>${cols.map((c) => foot[c[0]] || (PL.includes(c[0]) ? `<td class="n">${sum((v) => (v[c[0]] && v[c[0]].views) || 0)}</td>` : '<td></td>')).join('')}</tr></tfoot></table>` : '<p class="empty">No video matches.</p>';
+    $('#an-table').innerHTML = rows.length ? `<table class="dt" data-def="${r === 'all' ? 'views' : 'gain'}:-1"${lim ? ` data-lim="${lim}"` : ''}><thead><tr>${cols.map((c, i) => `<th class="${i > 1 ? 'n' : ''}" data-c="${c[0]}">${c[1]}</th>`).join('')}</tr></thead><tbody>${rows.map((v) => `<tr>${cols.map((c) => c[2](v)).join('')}</tr>`).join('')}</tbody><tfoot><tr>${cols.map((c) => foot[c[0]] || (PL.includes(c[0]) ? `<td class="n">${sum((v) => (v[c[0]] && v[c[0]].views) || 0)}</td>` : '<td></td>')).join('')}</tr></tfoot></table>` : '<p class="empty">No video matches.</p>';
     $('#an-table-more').innerHTML = filt ? '' : rows.length > 15 ? (showAll.has('tbl') ? '<button type="button" class="more-btn" data-less="tbl">Show 15</button>' : `<button type="button" class="more-btn" data-more="tbl">Show all ${rows.length}</button>`) : '';
   }
-  document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-sort]'); if (!b) return; const k = b.dataset.sort; state.ts = { k, d: state.ts.k === k ? -state.ts.d : -1 }; videoTable(); });
-  $('#vfind').addEventListener('input', (e) => { state.vfilter = e.target.value; videoTable(); });
+  $('#vfind').addEventListener('input', (e) => { state.vfilter = e.target.value; videoTable(); sortTables(); });
 
   function sections(q, vs, org) {
     const open = new Set(q.o || []), pls = selPls();
@@ -649,7 +699,7 @@
   }, true);
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('[data-more],[data-less]'); if (!b) return;
-    if (b.dataset.more) showAll.add(b.dataset.more); else showAll.delete(b.dataset.less); if ((b.dataset.more || b.dataset.less) === 'tbl') videoTable(); else draw();
+    if (b.dataset.more) showAll.add(b.dataset.more); else showAll.delete(b.dataset.less); if ((b.dataset.more || b.dataset.less) === 'tbl') { videoTable(); sortTables(); } else draw();
   });
 
   function lengthScatter(org) {
@@ -780,12 +830,12 @@
     const group = both ? (state.sp.money === 'pl' ? 'pl' : 'ch') : pcols.length < 2 && cs.length > 1 ? 'pl' : 'ch';   // one card an account, or one card a platform
     const ibtn = (key, pl) => `<button type="button" class="ibtn" data-info="${key}" aria-expanded="${openInfo.has(key)}" aria-label="How ${pl} pays" title="How ${pl} pays">${IBTN}</button>`;
     const info = (key, pl, title) => openInfo.has(key) ? `<dl class="minfo">${title ? `<dt class="h"><span class="dot ${PC[pl]}"></span> ${pl}</dt><dd class="h"></dd>` : ''}${MINFO[pl].map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : '';
-    // the table: one row an account, one column a platform, each cell the platform's first open program. A name narrows the tab to it.
-    const chLink = (c) => link('money', {}, state.ch === c ? 'all' : c), plLink = (pl) => link('money', { p: state.an.p === pl ? 'all' : pl });
-    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th><a href="${esc(plLink(pl))}" title="${state.an.p === pl ? 'Show every platform' : 'Show only ' + pl}"><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span></a>${ibtn('t|' + pl, pl)}</th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(chLink(c))}" title="${state.ch === c ? 'Show every account' : 'Show only ' + NAMES[c]}"><span class="dot ${CC[c]}"></span> ${innerWidth < 640 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' }[c] : NAMES[c]}${CHEV}</a></td>${pcols.map((pl) => {
+    // the table: one row an account, one column a platform, each cell the platform's first open program. An account's name narrows the tab to it.
+    const chLink = (c) => link('money', {}, state.ch === c ? 'all' : c);
+    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th data-c="${pl}"><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span>${ibtn('t|' + pl, pl)}</th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(chLink(c))}" title="${state.ch === c ? 'Show every account' : 'Show only ' + NAMES[c]}"><span class="dot ${CC[c]}"></span> ${innerWidth < 640 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' }[c] : NAMES[c]}${CHEV}</a></td>${pcols.map((pl) => {
       if (!plOf(c).includes(pl)) return '<td>–</td>';
       const g = moneyProg(c, pl, MONEY[pl].find((x) => x.main)); cells.push({ c, pl, g });
-      return `<td><span class="mcell"><b>${g.met ? TICK + 'Ready' : pct(g.done)}</b>${meter(PC[pl], g.done)}<small>${g.limit ? `${fmt(g.limit.val)} of ${big(g.limit.need)} ${esc(g.limit.sl)}` : ''}</small></span></td>`;
+      return `<td data-s="${g.done ?? ''}"><span class="mcell"><b>${g.met ? TICK + 'Ready' : pct(g.done)}</b>${meter(PC[pl], g.done)}<small>${g.limit ? `${fmt(g.limit.val)} of ${big(g.limit.need)} ${esc(g.limit.sl)}` : ''}</small></span></td>`;
     }).join('')}</tr>`).join('')}</tbody></table>${pcols.map((pl) => info('t|' + pl, pl, true)).join('')}<p class="malso">Rules read ${esc(tfmt(MONEY_READ + 'T12:00', { month: 'short', day: 'numeric', year: 'numeric' }))}. Platforms count only qualified views, so a views bar is an upper bound.</p>`;
     const best = cells.filter((x) => x.g.done != null).sort((a, b) => b.g.done - a.g.done)[0];
     $('#mn-head').innerHTML = best ? `<b>${pct(best.g.done)}</b>closest: ${NAMES[best.c]} on ${best.pl}` : '';
@@ -805,7 +855,7 @@
       : pcols.map((pl) => { const key = 'p|' + pl; return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="mplat-head"><span class="ico ${PC[pl]}">${ICON[pl]}</span></span>${pl}${ibtn(key, pl)}</h2></div>${info(key, pl)}
         <div class="mplats">${cs.filter((c) => plOf(c).includes(pl)).map((c) => `<div class="mplat"><div class="mplat-head"><span class="dot ${CC[c]}"></span>${NAMES[c]}<span class="angle">${esc(HANDLE[c][pl])}</span></div>${kidsNote(c, pl)}${progs(c, pl)}</div>`).join('')}</div></section>`; }).join('');
   }
-  $('#tab-money').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-info]'); if (!b) return; const k = b.dataset.info; if (openInfo.has(k)) openInfo.delete(k); else openInfo.add(k); renderMoney(); const again = $(`#tab-money button[data-info="${k}"]`); if (again) again.focus(); });
+  $('#tab-money').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-info]'); if (!b) return; const k = b.dataset.info; if (openInfo.has(k)) openInfo.delete(k); else openInfo.add(k); renderMoney(); sortTables(); const again = $(`#tab-money button[data-info="${k}"]`); if (again) again.focus(); });
 
   // ---------- the Account / Platform switch on a chart ----------
   // each chart remembers its own split. The switch shows only while both would draw more than one series; with one account in
@@ -860,10 +910,10 @@
   // #video/<channel>/<key> for one video. Drill-down links push a new address, so the back button returns; changing a filter
   // replaces it. The analytics and video-list options are also remembered in this browser.
   const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, money: renderMoney, soon: renderSoon, links: renderLinks, video: renderVideo };
-  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new', view: 'table' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
+  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new', lay: 'grid' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
   const load = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } };
   const saveAn = () => { try { localStorage.setItem('deskAn', JSON.stringify(state.an)); localStorage.setItem('deskVq', JSON.stringify(state.vq)); } catch (e) { /* no storage */ } };
-  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0); state.sp = load('deskSp', SP0);
+  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0); delete state.vq.view; state.sp = load('deskSp', SP0);
   if (!RANGES[state.an.r]) state.an.r = 'all'; if (!GROUPS[state.an.g]) state.an.g = 'day'; if (state.an.p !== 'all' && !PL.includes(state.an.p)) state.an.p = 'all';
   state.an.o = (Array.isArray(state.an.o) ? state.an.o : []).filter((x) => SECTIONS.includes(x));
   function parseHash() {
@@ -923,17 +973,17 @@
     try { localStorage.setItem('desk', JSON.stringify({ tab: state.tab === 'video' ? 'videos' : state.tab, ch: state.ch })); } catch (e) { /* no storage */ }
     draw();
   }
-  function draw() { if (!state.a) return; tips = []; hideTip(); try { splitSegs(); RENDER[state.tab](); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
+  function draw() { if (!state.a) return; tips = []; hideTip(); try { splitSegs(); RENDER[state.tab](); sortTables(); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
   let depth = 0;   // in-page steps taken, so Back can use the browser's history
   addEventListener('hashchange', () => { const p = parseHash(); if (!p) return; depth++; const moved = p.tab !== state.tab || p.tab === 'video' || (p.q && p.q.f); take(p); apply(); if (moved && !state.focus) scrollTo(0, 0); });
   document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-back]'); if (b && depth > 0) { e.preventDefault(); history.back(); } });
-  $('#vview').addEventListener('click', (e) => { const b = e.target.closest('button[data-v]'); if (!b) return; state.vq.view = b.dataset.v; saveAn(); apply(); });
-  $('#vsort').addEventListener('change', (e) => { state.vq.sort = e.target.value; saveAn(); apply(); });
+  $('#vview').addEventListener('click', (e) => { const b = e.target.closest('button[data-v]'); if (!b) return; state.vq.lay = b.dataset.v; saveAn(); apply(); });
+  $('#vsort').addEventListener('change', (e) => { if (!VSORT[e.target.value]) return; state.vq.sort = e.target.value; delete tsort.vtab; saveAn(); apply(); });
   let rz, lastW = innerWidth; addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rz); rz = setTimeout(() => { filters(); draw(); }, 150); });
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 34;
+  const BUILD = 35;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
@@ -953,7 +1003,7 @@
     } else { fb.hidden = false; fb.textContent = 'Could not reach GitHub. Check the connection and press Refresh again.'; if (!state.a) $$('[data-panel]:not([hidden]) .chart, #ov-tiles').forEach((e) => { e.innerHTML = '<p class="empty">No data yet.</p>'; }); }
     btn.disabled = false; lab.textContent = state.a ? ago(state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt) ? state.a.feedCheckedAt : state.a.generatedAt) : 'Refresh';   // the button says how old the numbers are
   }
-  $('#ov-channels').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button.kpi'); if (!b) return; const c = b.dataset.ch, k = b.dataset.k; CHS.forEach((x) => { openKpi[x] = k; });   /* one pick switches every channel's card (Kyle, 12-16) */ renderOverview(); const again = $(`#ov-channels button.kpi[data-ch="${c}"][data-k="${k}"]`); if (again) again.focus(); });
+  $('#ov-channels').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button.kpi'); if (!b) return; const c = b.dataset.ch, k = b.dataset.k; CHS.forEach((x) => { openKpi[x] = k; });   /* one pick switches every channel's card (Kyle, 12-16) */ renderOverview(); sortTables(); const again = $(`#ov-channels button.kpi[data-ch="${c}"][data-k="${k}"]`); if (again) again.focus(); });
   $('#refresh').addEventListener('click', () => refresh(true));
   const p0 = parseHash(); if (p0) take(p0);
   apply(); refresh(false);
