@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T00:17:39+00:00",
+ "generatedAt": "2026-12-27T00:43:17+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 21
  },
  "checked": {
-  "TikTok": "2026-12-27T00:16:50.056Z",
-  "Instagram": "2026-12-27T00:16:58.527Z",
+  "TikTok": "2026-12-27T00:42:21.385Z",
+  "Instagram": "2026-12-27T00:42:30.058Z",
   "YouTube Studio": "2026-12-27T00:01:59.318Z"
  },
  "posts": [
@@ -1870,8 +1870,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhT7uM5g6BC/",
    "when": "2026-12-23T19:40:00-05:00",
-   "key": "texas-city",
-   "views": 178
+   "key": "texas-city"
   },
   {
    "id": "2026-12-24-1600-youtube",
@@ -2261,11 +2260,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-25T08:02:00-05:00",
-   "key": "kingston-ash",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:00"
+   "key": "kingston-ash"
   },
   {
    "id": "2026-12-25-0800-instagram",
@@ -2364,7 +2359,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhaaoNDAAxw/",
    "when": "2026-12-26T08:05:00-05:00",
    "key": "austin-dam",
-   "views": 181
+   "views": 183
   },
   {
    "id": "2026-12-26-1200-youtube",
@@ -2409,7 +2404,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dha2X2VghJW/",
    "when": "2026-12-26T12:08:00-05:00",
    "key": "herald",
-   "views": 811
+   "views": 820
   },
   {
    "id": "2026-12-26-1600-youtube",
@@ -2454,7 +2449,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhbTYT8gJF5/",
    "when": "2026-12-26T16:21:00-05:00",
    "key": "hyatt",
-   "views": 658
+   "views": 677
   },
   {
    "id": "2026-12-26-1930-youtube",
@@ -2463,10 +2458,14 @@
    "platform": "YouTube",
    "video": "Vasa 1628",
    "title": "They Stopped the Test So the Ship Would Not Tip #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T19:30:00-05:00",
-   "key": "vasa"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/fNqvPux-mXQ",
+   "when": "2026-12-26T19:33:00-05:00",
+   "key": "vasa",
+   "ytId": "fNqvPux-mXQ",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-26-1930-tiktok",
@@ -2475,10 +2474,14 @@
    "platform": "TikTok",
    "video": "Vasa 1628",
    "title": "They Stopped the Test So the Ship Would Not Tip #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T19:30:00-05:00",
-   "key": "vasa"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-26T19:38:00-05:00",
+   "key": "vasa",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:56"
   },
   {
    "id": "2026-12-26-1930-instagram",
@@ -2487,10 +2490,11 @@
    "platform": "Instagram",
    "video": "Vasa 1628",
    "title": "They Stopped the Test So the Ship Would Not Tip #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-26T19:30:00-05:00",
-   "key": "vasa"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhbqP9PgB26/",
+   "when": "2026-12-26T19:41:00-05:00",
+   "key": "vasa",
+   "views": 0
   },
   {
    "id": "2026-12-27-1930-youtube",
