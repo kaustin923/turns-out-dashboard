@@ -481,6 +481,17 @@
     const cmp = { views: (a, b) => val(b) - val(a), likes: (a, b) => lk(b) - lk(a), likerate: (a, b) => (likeRate(b) ?? -1) - (likeRate(a) ?? -1), stayed: (a, b) => (b.stayed ?? -1) - (a.stayed ?? -1) }[q.sort] || ((a, b) => b.published.localeCompare(a.published));
     vs.sort(cmp);
     $('#vcount').textContent = `${vs.length} video${vs.length === 1 ? '' : 's'}`;
+    const tableView = q.view !== 'grid';
+    document.querySelectorAll('#vview button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.v === 'grid') !== tableView)));
+    $('#vgrid').hidden = tableView; $('#vtab').hidden = !tableView;
+    if (tableView) {
+      const cols = pl === 'all' ? PL.filter((p) => vs.some((v) => v[p])) : [];
+      const cell = (v, p) => { const x = v[p]; if (!x) return '<td class="n pcol z">–</td>'; const u = safe(x.url); return `<td class="n pcol">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener" title="Open on ${p}">${fmt(x.views)}</a>` : fmt(x.views)}</td>`; };
+      const head = (pl === 'all' ? 'Views' : pl + ' views') + (r === 'all' ? '' : ', ' + rangeWord(r));
+      $('#vtab').innerHTML = vs.length ? `<table class="dt vt"><thead><tr><th>Video</th><th class="vwhen">Posted</th>${cols.map((p) => `<th class="n pcol"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('')}<th class="n">${head}</th><th class="n vlk">Likes</th><th class="n vst">Stayed</th></tr></thead><tbody>${vs.map((v) => `<tr><td class="t"><a href="${vhref(v)}" title="${esc(v.title)}">${spotThumb(v, 'vt-img')}<span class="vt-tt"><span class="vt-title">${esc(noEmoji(v.title))}</span><span class="vt-sub"><span class="dot ${CC[v.channel]}"></span>${NAMES[v.channel]}${v.paid ? ' · paid views' : ''}<span class="vt-ago"> · ${ago(v.published)}</span></span></span></a></td><td class="vwhen">${esc(when(v.published))}</td>${cols.map((p) => cell(v, p)).join('')}<td class="n"><b>${signed(val(v))}</b></td><td class="n vlk">${fmt(lk(v))}</td><td class="n vst">${v.stayed != null ? Math.round(v.stayed) + '%' : '<span class="z">–</span>'}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">No videos match.</p>';
+      $('#vgrid').innerHTML = ''; return;
+    }
+    $('#vtab').innerHTML = '';
     $('#vgrid').innerHTML = vs.map((v) => {
       const id = ytId(v), lr = likeRate(v);
       const chip = (p) => { const x = v[p]; if (!x) return plOf(v.channel).includes(p) ? `<span class="pc none"><span class="dot ${PC[p]}"></span>${p} –</span>` : '';
@@ -849,7 +860,7 @@
   // #video/<channel>/<key> for one video. Drill-down links push a new address, so the back button returns; changing a filter
   // replaces it. The analytics and video-list options are also remembered in this browser.
   const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, money: renderMoney, soon: renderSoon, links: renderLinks, video: renderVideo };
-  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
+  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new', view: 'table' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
   const load = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } };
   const saveAn = () => { try { localStorage.setItem('deskAn', JSON.stringify(state.an)); localStorage.setItem('deskVq', JSON.stringify(state.vq)); } catch (e) { /* no storage */ } };
   state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0); state.sp = load('deskSp', SP0);
@@ -916,12 +927,13 @@
   let depth = 0;   // in-page steps taken, so Back can use the browser's history
   addEventListener('hashchange', () => { const p = parseHash(); if (!p) return; depth++; const moved = p.tab !== state.tab || p.tab === 'video' || (p.q && p.q.f); take(p); apply(); if (moved && !state.focus) scrollTo(0, 0); });
   document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-back]'); if (b && depth > 0) { e.preventDefault(); history.back(); } });
+  $('#vview').addEventListener('click', (e) => { const b = e.target.closest('button[data-v]'); if (!b) return; state.vq.view = b.dataset.v; saveAn(); apply(); });
   $('#vsort').addEventListener('change', (e) => { state.vq.sort = e.target.value; saveAn(); apply(); });
   let rz, lastW = innerWidth; addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rz); rz = setTimeout(() => { filters(); draw(); }, 150); });
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 33;
+  const BUILD = 34;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
