@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:04:54+00:00",
+ "generatedAt": "2026-12-28T06:17:41+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 27
  },
  "checked": {
-  "TikTok": "2026-12-28T06:01:50.729Z",
-  "Instagram": "2026-12-28T06:01:59.178Z",
+  "TikTok": "2026-12-28T06:16:52.965Z",
+  "Instagram": "2026-12-28T06:17:01.591Z",
   "YouTube Studio": "2026-12-28T06:01:59.350Z"
  },
  "posts": [
@@ -2523,7 +2523,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhePZPaAAeS/",
    "when": "2026-12-27T19:44:00-05:00",
    "key": "stava",
-   "views": 259
+   "views": 260
   },
   {
    "id": "2026-12-27-1200-youtube",
@@ -2613,7 +2613,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhc_m0SAv-m/",
    "when": "2026-12-27T08:06:00-05:00",
    "key": "schoharie",
-   "views": 893
+   "views": 901
   },
   {
    "id": "2026-12-27-1600-youtube",
@@ -2658,7 +2658,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhd2WoSgz_U/",
    "when": "2026-12-27T16:06:00-05:00",
    "key": "tasman-bridge",
-   "views": 1435
+   "views": 1436
   },
   {
    "id": "2026-12-28-1930-youtube",
@@ -2803,6 +2803,78 @@
    "url": "",
    "when": "2026-12-28T13:00:00-05:00",
    "key": "willow-island"
+  },
+  {
+   "id": "2026-12-29-1600-youtube",
+   "day": "2026-12-29",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "The DC-10 cargo door",
+   "title": "This Door Had Already Blown Off Another DC-10 #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T16:00:00-05:00",
+   "key": "dc10-door"
+  },
+  {
+   "id": "2026-12-29-1600-tiktok",
+   "day": "2026-12-29",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "The DC-10 cargo door",
+   "title": "This Door Had Already Blown Off Another DC-10 #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T16:00:00-05:00",
+   "key": "dc10-door"
+  },
+  {
+   "id": "2026-12-29-1600-instagram",
+   "day": "2026-12-29",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "The DC-10 cargo door",
+   "title": "This Door Had Already Blown Off Another DC-10 #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T16:00:00-05:00",
+   "key": "dc10-door"
+  },
+  {
+   "id": "2026-12-29-1930-youtube",
+   "day": "2026-12-29",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Fern Hollow: holes in the legs for sixteen years",
+   "title": "They Fixed the Sign and Left the Holes in the Bridge #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T19:30:00-05:00",
+   "key": "fern-hollow"
+  },
+  {
+   "id": "2026-12-29-1930-tiktok",
+   "day": "2026-12-29",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Fern Hollow: holes in the legs for sixteen years",
+   "title": "They Fixed the Sign and Left the Holes in the Bridge #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T19:30:00-05:00",
+   "key": "fern-hollow"
+  },
+  {
+   "id": "2026-12-29-1930-instagram",
+   "day": "2026-12-29",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Fern Hollow: holes in the legs for sixteen years",
+   "title": "They Fixed the Sign and Left the Holes in the Bridge #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T19:30:00-05:00",
+   "key": "fern-hollow"
   }
  ],
  "retro": [
