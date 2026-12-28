@@ -5,7 +5,7 @@
 (() => {
   const REPO = 'kaustin923/turns-out-dashboard', TARGET = 4, GOOD = 60;
   const PL = ['YouTube', 'TikTok', 'Instagram', 'Facebook'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig', Facebook: 'fb' };   // Facebook Pages joined on Dec 16
-  const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'Okay But How', kids: "What If I Don't?" };
+  const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'The Sports Board', kids: "What If I Don't?" }, SHORT = { turnsout: 'Turns Out', obh: 'Sports Board', kids: 'What If' };
   // every channel is on all three platforms (Do I Have To? joined TikTok and Instagram on Dec 15) and posts four new videos a day (Kyle, Dec 16)
   const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
   const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw' };
@@ -64,24 +64,27 @@
   const trunc = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
   const noEmoji = (s) => String(s || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').trim();
 
-  const state = { a: null, d: null, tab: 'overview', ch: 'all', noteKind: 'all', an: null, vq: null, vid: null, focus: null };   // an: the filters every tab shares (range r, platform p, grouping g, open sections o)
+  const state = { a: null, tab: 'overview', ch: 'all', noteKind: 'all', an: null, vq: null, vid: null, focus: null };   // an: the filters every tab shares (range r, platform p, grouping g, open sections o)
   try { const s = JSON.parse(localStorage.getItem('desk') || '{}'); if (TABS[s.tab]) state.tab = s.tab; if (s.ch === 'all' || CHS.includes(s.ch)) state.ch = s.ch; } catch (e) { /* no storage */ }
   const inScope = (ch) => state.ch === 'all' || state.ch === ch;
 
   // ---------- data ----------
   async function file(ref, name) {
-    const tries = [
-      () => fetch(`https://api.github.com/repos/${REPO}/contents/${name}?ref=${ref}`, { headers: { Accept: 'application/vnd.github.raw+json' }, cache: 'no-store' }),
-      () => fetch(`https://raw.githubusercontent.com/${REPO}/${ref}/${name}?t=${Date.now()}`, { cache: 'no-store' }),
-      () => fetch(`${name}?t=${Date.now()}`, { cache: 'no-store' }),
-    ];
-    if (/^(localhost|127\.)/.test(location.hostname)) tries.unshift(tries.pop());   // testing on this machine: the local copy first
-    for (const t of tries) { try { const r = await t(); if (r.ok) return await r.json(); } catch (e) { /* next */ } }
-    return null;
+    // the page's own copy first: it has no limit. GitHub's API allows 60 reads an hour from one address, and five reads every five minutes used all of
+    // them with one tab open; after that the page fell back to a copy up to five minutes older, so numbers could step backwards (12-28)
+    const get = (u, o = {}) => fetch(u, { cache: 'no-store', signal: AbortSignal.timeout ? AbortSignal.timeout(25000) : undefined, ...o }), t = Date.now();
+    const own = () => get(`${name}?t=${t}`), raw = () => get(`https://raw.githubusercontent.com/${REPO}/${ref}/${name}?t=${t}`);
+    const api = () => get(`https://api.github.com/repos/${REPO}/contents/${name}?ref=${ref}`, { headers: { Accept: 'application/vnd.github.raw+json' } });
+    let best = null;
+    for (const go of ref === 'main' ? [own, api, raw] : [raw, api]) {
+      try { const r = await go(); if (!r.ok) continue; const j = await r.json(); if (!best || (j.generatedAt || '') > (best.generatedAt || '')) best = j; } catch (e) { continue; }
+      if (!best.generatedAt || Date.now() - new Date(best.generatedAt) < 30 * 60000) break;   // older than two runs: ask GitHub directly whether there is a newer one
+    }
+    return best;
   }
 
   function prepare(a, feeds) {
-    const byId = {}; for (const f of feeds) for (const v of (f && f.videos) || []) byId[v.id] = v;
+    const byId = {}; for (const f of feeds) if (f && f.checkedAt && new Date(f.checkedAt) > new Date(a.generatedAt)) for (const v of f.videos || []) byId[v.id] = v;   // GitHub's own reading of YouTube is often hours old: used only when it is the newer one
     a.videos = (a.videos || []).filter((v) => v && v.title && CHS.includes(v.channel));
     for (const v of a.videos) {
       const y = v.YouTube, f = y && byId[ytId(v)];
@@ -99,6 +102,11 @@
   const chan = (id) => (state.a.channels.find((c) => c.id === id) || { id, name: NAMES[id], followers: {}, schedule: [], links: LINKS[id] });
   const vids = (ch = state.ch) => state.a.videos.filter((v) => ch === 'all' || v.channel === ch);
 
+  // the numbers of a channel that were last read a while before the rest: 'YouTube Studio as of Mon 2:05 AM' (Studio is read hourly, the others every run)
+  function stale(c) {
+    const ck = chan(c).checked || {}, g = +new Date(state.a.generatedAt);
+    return [...PL.slice(1), 'YouTube Studio'].filter((p) => ck[p] && g - new Date(ck[p]) > (p === 'YouTube Studio' ? 150 : 60) * 60000).map((p) => `${p} as of ${tfmt(ck[p], { weekday: 'short', hour: 'numeric', minute: '2-digit' })}`).join(' · ');
+  }
   function sched(ch) { return (chan(ch).schedule || []).map((r) => ({ ...r, ch })); }
   function slotsOf(rows) {   // group platform rows into slots: one per time and title
     const m = new Map();
@@ -113,16 +121,18 @@
     if (r.status === 'To be made' && late) return 'Missed';
     return r.status;
   }
+  const heldSlot = (s) => s.rows.every((r) => r.status === 'Held');   // a video kept back is not one of the day's posts
   function postsToday(ch) {
     const t = dkey(Date.now()), posted = vids(ch).filter((v) => v.day === t).length;
     const cs = ch === 'all' ? CHS : [ch]; let planned = 0, open = 0;
     for (const c of cs) for (const s of slotsOf(sched(c).filter((r) => r.day === t))) {
+      if (heldSlot(s)) continue;
       if (s.rows.some((r) => r.status === 'Public')) continue;
       const st = s.rows.map(effStatus);
       if (st.every((x) => x === 'To be made' || x === 'Missed')) { if (st.includes('To be made')) open++; } else if (!st.every((x) => x === 'Missed')) planned++;
     }
     // the target counts new videos only: a slot with no YouTube row is a repost or a late cross-post (a TikTok second chance, last night's video reaching the other platforms), not one of the day's four
-    return { posted, planned, open, target: cs.reduce((s, c) => s + Math.max(target(c), slotsOf(sched(c).filter((r) => r.day === t)).filter((sl) => sl.rows.some((r) => r.platform === 'YouTube')).length), 0) };
+    return { posted, planned, open, target: cs.reduce((s, c) => s + Math.max(target(c), slotsOf(sched(c).filter((r) => r.day === t)).filter((sl) => !heldSlot(sl) && sl.rows.some((r) => r.platform === 'YouTube')).length), 0) };
   }
 
   // ---------- tooltip ----------
@@ -416,9 +426,9 @@
       const byPl = (pl, full) => op === 'videos' ? fmt(inR.filter((v) => v[pl]).length) : op === 'followers' ? fmt(G.followers.by[pl]) : (full ? signed : sshort)(G[op].by[pl]);   // short on the card (25k), in full in the tooltip
       const big = (id) => id === 'views' || id === 'likes' ? sshort(x[id].value) : short(x[id].value);
       const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${big(id)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? `<i class="kt"> · ${smallTxt}</i>` : ''}</span></button>`;
-      return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(cc.name || NAMES[c])}</h2></div>
+      return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(NAMES[c])}</h2></div>
         <div class="kpis">${mini('views')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
-        <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${byPl(pl, true)} ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div></section>`;
+        <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${byPl(pl, true)} ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div>${stale(c) ? `<p class="asof">${esc(stale(c))}</p>` : ''}</section>`;
     }).join('');
     $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
     topVideos(); growth(); platformSplit(); spotlight();
@@ -550,7 +560,7 @@
         const u = safe(x.url); return u ? `<a class="pc" href="${esc(u)}" target="_blank" rel="noopener" title="Open on ${p}"><span class="dot ${PC[p]}"></span>${p} ${fmt(x.views)} <span class="arrow">↗</span></a>` : `<span class="pc"><span class="dot ${PC[p]}"></span>${p} ${fmt(x.views)}</span>`; };
       const big = q.sort === 'likes' ? [fmt(lk(v)), 'likes'] : q.sort === 'likerate' ? [lr == null ? '–' : lr.toFixed(1), 'likes per 1,000 views'] : [signed(val(v)), (pl === 'all' ? 'views' : pl + ' views') + (r === 'all' ? '' : ', ' + rangeWord(r))];
       return `<article class="vcard"><a class="vthumb" href="${vhref(v)}" aria-label="Numbers for ${esc(v.title)}"><span class="ph">${esc(noEmoji(v.title))}</span>${thumb(id)}
-          <span class="chtag"><span class="dot ${CC[v.channel]}"></span>${NAMES[v.channel]}</span>${v.lengthS ? `<span class="len">${mmss(v.lengthS)}</span>` : ''}</a>
+          <span class="chtag"><span class="dot ${CC[v.channel]}"></span>${(innerWidth < 640 ? SHORT : NAMES)[v.channel]}</span>${v.lengthS ? `<span class="len">${mmss(v.lengthS)}</span>` : ''}</a>
         <div class="vbody"><h3 class="vtitle"><a href="${vhref(v)}">${esc(v.title)}</a>${v.paid ? '<span class="tag">paid views</span>' : ''}</h3>
           <div class="vmeta">${esc(when(v.published))} · ${ago(v.published)}</div>
           <div class="vtotal"><strong>${big[0]}</strong><span>${big[1]}</span></div>
@@ -595,7 +605,7 @@
       for (const v of vs) { if (v.day < start) continue; let k = r === 'today' ? String(new Date(v.published).getHours()) : q.g === 'week' ? wkey(v.day) : v.day; if (r !== 'today' && k < firstKey) k = firstKey; n[k] = (n[k] || 0) + 1; }
       const cell = (x) => `<td class="n">${x ? fmt(x) : '<span class="z">0</span>'}</td>`, tot = (f) => fmt(V.reduce((s, x) => s + (f(x) || 0), 0));
       $('#an-days-title').textContent = r === 'today' ? 'By hour' : q.g === 'week' ? 'By week' : 'By day';
-      $('#an-days').innerHTML = V.length ? `<table class="dt" data-def="period:-1"><thead><tr><th data-c="period">${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n" title="${NAMES[c]}"><span class="dot ${CC[c]}"></span> ${{ turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' }[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t" data-s="${esc(x.key)}">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
+      $('#an-days').innerHTML = V.length ? `<table class="dt" data-def="period:-1"><thead><tr><th data-c="period">${r === 'today' ? 'Hour' : q.g === 'week' ? 'Week' : 'Day'}</th><th class="n">Views</th>${pls.length > 1 ? pls.map((p) => `<th class="n"><span class="dot ${PC[p]}"></span> ${ABBR[p]}</th>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<th class="n" title="${NAMES[c]}"><span class="dot ${CC[c]}"></span> ${SHORT[c]}</th>`).join('') : ''}<th class="n">Likes</th><th class="n">Followers</th><th class="n">Videos</th></tr></thead><tbody>${[...V].reverse().map((x) => `<tr><td class="t" data-s="${esc(x.key)}">${esc(x.label)}${x.key === todayKey() ? ' <small>so far</small>' : ''}</td><td class="n"><b>${fmt(x.total)}</b></td>${pls.length > 1 ? pls.map((p) => cell(x.by[p])).join('') : ''}${cs.length > 1 ? cs.map((c) => cell(x.ch[c])).join('') : ''}${cell((L[x.key] || {}).total)}${cell((Fo[x.key] || {}).total)}${cell(n[x.key])}</tr>`).join('')}</tbody><tfoot><tr><td class="t">Total</td><td class="n">${tot((x) => x.total)}</td>${pls.length > 1 ? pls.map((p) => `<td class="n">${tot((x) => x.by[p])}</td>`).join('') : ''}${cs.length > 1 ? cs.map((c) => `<td class="n">${tot((x) => x.ch[c])}</td>`).join('') : ''}<td class="n">${tot((x) => (L[x.key] || {}).total)}</td><td class="n">${tot((x) => (Fo[x.key] || {}).total)}</td><td class="n">${tot((x) => n[x.key])}</td></tr></tfoot></table>` : '<p class="empty">No readings for this range yet.</p>';
     }
     // --- videos posted ---
     const inR = vs.filter((v) => v.day >= start), tgt = cs.reduce((s, c) => s + target(c), 0), wk = q.g === 'week';
@@ -832,7 +842,7 @@
     const info = (key, pl, title) => openInfo.has(key) ? `<dl class="minfo">${title ? `<dt class="h"><span class="dot ${PC[pl]}"></span> ${pl}</dt><dd class="h"></dd>` : ''}${MINFO[pl].map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : '';
     // the table: one row an account, one column a platform, each cell the platform's first open program. An account's name narrows the tab to it.
     const chLink = (c) => link('money', {}, state.ch === c ? 'all' : c);
-    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th data-c="${pl}"><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span>${ibtn('t|' + pl, pl)}</th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(chLink(c))}" title="${state.ch === c ? 'Show every account' : 'Show only ' + NAMES[c]}"><span class="dot ${CC[c]}"></span> ${innerWidth < 640 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' }[c] : NAMES[c]}${CHEV}</a></td>${pcols.map((pl) => {
+    $('#mn-matrix').innerHTML = `<table class="mtable"><thead><tr><th>Account</th>${pcols.map((pl) => `<th data-c="${pl}"><span class="dot ${PC[pl]}"></span> <span class="mh-l">${pl} · ${esc(MONEY[pl].find((x) => x.main).name)}</span><span class="mh-s">${ABBR[pl]}</span>${ibtn('t|' + pl, pl)}</th>`).join('')}</tr></thead><tbody>${cs.map((c) => `<tr><td class="t"><a href="${esc(chLink(c))}" title="${state.ch === c ? 'Show every account' : 'Show only ' + NAMES[c]}"><span class="dot ${CC[c]}"></span> ${innerWidth < 640 ? SHORT[c] : NAMES[c]}${CHEV}</a></td>${pcols.map((pl) => {
       if (!plOf(c).includes(pl)) return '<td>–</td>';
       const g = moneyProg(c, pl, MONEY[pl].find((x) => x.main)); cells.push({ c, pl, g });
       return `<td data-s="${g.done ?? ''}"><span class="mcell"><b>${g.met ? TICK + 'Ready' : pct(g.done)}</b>${meter(PC[pl], g.done)}<small>${g.limit ? `${fmt(g.limit.val)} of ${big(g.limit.need)} ${esc(g.limit.sl)}` : ''}</small></span></td>`;
@@ -881,14 +891,14 @@
     };
     $('#soon-cols').innerHTML = cs.map((c) => {
       const sl = slotsOf(sched(c)), later = sl.filter((s) => s.day > tm);
-      const day = (k) => { const x = sl.filter((s) => s.day === k); return `<div class="daycol"><h3>${dayName(k)}<small>${esc(tfmt(k + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))} · ${(() => { const n = x.filter((s) => !s.rows.every((r) => r.status === 'To be made')).length, of = Math.max(target(c), x.length); return `${n} of ${of} slot${of === 1 ? '' : 's'} filled`; })()}</small></h3>${x.length ? `<ol class="slots">${x.map(slotHtml).join('')}</ol>` : '<p class="empty">Nothing scheduled.</p>'}</div>`; };
+      const day = (k) => { const x = sl.filter((s) => s.day === k); return `<div class="daycol"><h3>${dayName(k)}<small>${esc(tfmt(k + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))} · ${(() => { const live = x.filter((s) => !heldSlot(s)), n = live.filter((s) => !s.rows.every((r) => r.status === 'To be made')).length, of = Math.max(target(c), live.length); return `${n} of ${of} slot${of === 1 ? '' : 's'} filled`; })()}</small></h3>${x.length ? `<ol class="slots">${x.map(slotHtml).join('')}</ol>` : '<p class="empty">Nothing scheduled.</p>'}</div>`; };
       const ld = [...new Set(later.map((s) => s.day))];
       return `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2></div><div class="days">${day(t)}${day(tm)}
         ${ld.length ? `<details class="tv"><summary>Later: ${later.filter((s) => !s.rows.every((r) => r.status === 'To be made')).length} videos planned, ${later.filter((s) => s.rows.every((r) => r.status === 'To be made')).length} open slots</summary><div class="days" style="margin-top:12px">${ld.map((k) => `<div class="daycol"><h3>${esc(tfmt(k + 'T12:00', { weekday: 'long', month: 'short', day: 'numeric' }))}</h3><ol class="slots">${later.filter((s) => s.day === k).map(slotHtml).join('')}</ol></div>`).join('')}</div></details>` : ''}</div></section>`;
     }).join('');
     const open = cs.flatMap((c) => slotsOf(sched(c)).filter((s) => s.rows.every((r) => r.status === 'To be made') && new Date(s.when) > Date.now()).map((s) => ({ ...s, c })));
     const odays = [...new Set(open.map((s) => s.day))];
-    $('#soon-prod').innerHTML = `<div><h3 style="font:600 17px var(--display);margin-bottom:8px">Open slots to fill (${open.length})</h3>${open.length ? `<ul class="openlist">${odays.map((k) => `<li><b>${esc(tfmt(k + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))}</b><span>${open.filter((s) => s.day === k).map((s) => `<span class="chip">${sChip('To be made')}<span class="dot ${CC[s.c]}"></span>${esc(hm(s.when))}${state.ch === 'all' ? ' ' + NAMES[s.c] : ''}</span>`).join('')}</span></li>`).join('')}</ul>` : '<p class="empty">Every upcoming slot has a video.</p>'}</div>`;
+    $('#soon-prod').innerHTML = `<div><h3 style="font:600 17px var(--display);margin-bottom:8px">Open slots to fill (${open.length})</h3>${open.length ? `<ul class="openlist">${odays.map((k) => `<li><b>${esc(tfmt(k + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))}</b><span>${open.filter((s) => s.day === k).map((s) => `<span class="chip">${sChip('To be made')}<span class="dot ${CC[s.c]}"></span>${esc(hm(s.when))}${state.ch === 'all' ? ' ' + NAMES[s.c] : ''}</span>`).join('')}</span></li>`).join('')}</ul>` : '<p class="empty">No slot is marked open.</p>'}</div>`;
   }
 
   // ---------- Links ----------
@@ -898,10 +908,10 @@
     const btn = (cls, ico, title, sub, url) => `<a class="lbtn ${cls}" href="${esc(url)}" target="_blank" rel="noopener"><span class="ico">${ico}</span><span class="pl"><b>${esc(title)}</b><small>${esc(sub)}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`;
     const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
     const groups = CHS.map((c) => `<section class="card chcard ${CC[c]} lgroup"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2></div>
-      <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : pl === 'Facebook' ? `<p class="lnote">New on Dec 16. Managed by switching into the Page on Facebook; every Instagram reel is posted here too.</p>` : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}</div></section>`);
+      <div class="lgrid">${plOf(c).map((pl) => `<div class="lcol">${btn(PC[pl], ICON[pl], pl, HANDLE[c][pl], LINKS[c][pl])}${STUDIO[pl] ? btn('studio', LOCK, pl === 'YouTube' ? 'YouTube Studio' : 'TikTok Studio', "Needs that channel's login", STUDIO[pl](c)) : pl === 'Facebook' ? `<p class="lnote">Managed by switching into the Page on Facebook; every Instagram reel is posted here too.</p>` : `<p class="lnote">Instagram has no separate studio page: the profile above is the place, signed in as the channel.</p>`}</div>`).join('')}</div></section>`);
     const other = `<section class="card lgroup"><div class="chtop"><h2 class="chname">Other</h2></div><div class="lgrid">
       <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>', "This tracker's code", 'github.com/kaustin923/turns-out-dashboard', 'https://github.com/kaustin923/turns-out-dashboard')}</div>
-      <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg>', "Okay But How's older film page", 'kaustin923.github.io/okay-but-how-dashboard', 'https://kaustin923.github.io/okay-but-how-dashboard/')}</div></div></section>`;
+      <div class="lcol">${btn('other', '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg>', "The Sports Board's older film page", 'kaustin923.github.io/okay-but-how-dashboard', 'https://kaustin923.github.io/okay-but-how-dashboard/')}</div></div></section>`;
     $('#links-list').innerHTML = groups.join('') + other;
   }
 
@@ -948,7 +958,7 @@
   function filters() {
     const seg = (name, opts, cur, aria) => `<div class="seg" role="group" aria-label="${aria}">${opts.map(([k, l, dot]) => `<button type="button" data-f="${name}" data-v="${k}" aria-pressed="${k === cur}">${dot ? `<span class="dot ${dot}"></span>` : ''}${l}</button>`).join('')}</div>`;
     const f = FILTERED[state.tab], an = state.tab === 'analytics', wide = innerWidth >= 1280 && !an, phone = innerWidth < 640;   // platform names in full only where the whole bar still fits on one line
-    const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1060 ? { turnsout: 'Turns Out', obh: 'OBH', kids: 'What If' } : NAMES;
+    const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1100 ? SHORT : NAMES;
     $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
       + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') : '') + (PLAT[state.tab] ? seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
       + (an ? seg('g', Object.entries(GS).filter(([k]) => k !== 'week' || (state.an.r !== '7d' && state.an.r !== 'today')), state.an.g, 'Group by') : '');
@@ -983,17 +993,22 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 35;
+  const BUILD = 36;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
+  let busy = false, lastTry = 0;
   async function refresh(manual) {
+    if (busy) return; busy = true; lastTry = Date.now();
+    try { await readAll(manual); } catch (e) { console.error(e); } finally { busy = false; const b = $('#refresh'); b.disabled = false; const l = b.querySelector('.label'); if (l.textContent === '…') l.textContent = state.a ? ago(state.a.generatedAt) : 'Refresh'; }
+  }
+  async function readAll(manual) {
     if (await newerBuild()) { try { if (sessionStorage.getItem('reloadedFor') !== 'pending') { sessionStorage.setItem('reloadedFor', 'pending'); location.reload(); return; } } catch { location.reload(); return; } } else { try { sessionStorage.removeItem('reloadedFor'); } catch {} }
     const btn = $('#refresh'), lab = btn.querySelector('.label'), fb = $('#feedback'); btn.disabled = true; lab.textContent = '…';
-    const [a, d, f1, f2, f3] = await Promise.all([file('main', 'analytics.json'), file('main', 'data.json'), file('live-data', 'youtube.json'), file('live-data', 'youtube-obh.json'), file('live-data', 'youtube-kids.json')]);
+    const [a, f1, f2, f3] = await Promise.all([file('main', 'analytics.json'), file('live-data', 'youtube.json'), file('live-data', 'youtube-obh.json'), file('live-data', 'youtube-kids.json')]);
     if (a) {
       const was = state.a && state.a.generatedAt;
-      state.a = prepare(a, [f1, f2, f3]); if (d) state.d = d;
+      if (!was || a.generatedAt >= was) state.a = prepare(a, [f1, f2, f3]);   // never step back to an older copy
       // the Mac reads the YouTube feeds itself on every run; GitHub's own feed read is mentioned only when it is newer (GitHub runs its timer only a few times a day)
       const feedNewer = state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt);
       btn.title = `Numbers read ${ago(state.a.generatedAt)}. Press to read them again; the page also does every 5 minutes.`;
@@ -1008,4 +1023,5 @@
   const p0 = parseHash(); if (p0) take(p0);
   apply(); refresh(false);
   setInterval(() => { if (document.visibilityState === 'visible') refresh(false); }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - lastTry > 2 * 60000) refresh(false); });   // a phone stops the timer while the page is away
 })();

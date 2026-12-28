@@ -684,3 +684,6 @@ table.vt td.n a { color: inherit; text-decoration: none; } table.vt td.n a:hover
 table.vt th { position: sticky; top: 0; }
 @media (max-width: 900px) { table.vt .vwhen { display: none; } table.vt .vt-ago { display: inline; } }
 @media (max-width: 640px) { table.vt .pcol, table.vt .vst, table.vt .vlk { display: none; } table.vt td.t { min-width: 0; } table.vt .vt-img { width: 28px; height: 50px; } .vtcard { padding: 4px 10px; } }
+.asof { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
+@media (min-width: 720px) and (max-width: 1099px) { .fbar .seg button { padding: 5px 7px; } }
+@media (min-width: 720px) and (max-width: 999px) { .fbar .seg button { padding: 5px 6px; } }

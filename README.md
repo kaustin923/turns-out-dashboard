@@ -1,6 +1,6 @@
-# Channel Desk (Turns Out, Okay But How and Do I Have To?)
+# Channel Desk (Turns Out, The Sports Board and What If I Don't?)
 
-Live numbers, every video, charts, the posting schedule and the retrospective notes for both channels.
+Live numbers, every video, charts, the posting schedule and the retrospective notes for all three channels.
 Page: https://kaustin923.github.io/turns-out-dashboard/ with tabs `#overview`, `#videos`, `#analytics`, `#soon`, `#notes`, `#links`
 (add `/turnsout`, `/obh` or `/kids` for one channel, e.g. `#videos/obh`). `turnsout.html` and `analytics.html` redirect into it.
 
