@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:47:57+00:00",
+ "generatedAt": "2026-12-28T21:07:19+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 28
  },
  "checked": {
-  "TikTok": "2026-12-28T20:47:00.486Z",
-  "Instagram": "2026-12-28T20:47:08.918Z",
+  "TikTok": "2026-12-28T21:06:23.945Z",
+  "Instagram": "2026-12-28T21:06:32.459Z",
   "YouTube Studio": "2026-12-28T20:04:50.029Z"
  },
  "posts": [
@@ -2142,8 +2142,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhYsvUzARsM/",
    "when": "2026-12-25T16:05:00-05:00",
-   "key": "johnstown",
-   "views": 1727
+   "key": "johnstown"
   },
   {
    "id": "2026-12-25-1930-youtube",
@@ -2415,11 +2414,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-26T19:38:00-05:00",
-   "key": "vasa",
-   "views": 93,
-   "likes": 3,
-   "comments": 0,
-   "length": "00:56"
+   "key": "vasa"
   },
   {
    "id": "2026-12-26-1930-instagram",
@@ -2477,7 +2472,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhePZPaAAeS/",
    "when": "2026-12-27T19:44:00-05:00",
    "key": "stava",
-   "views": 294
+   "views": 296
   },
   {
    "id": "2026-12-27-1200-youtube",
@@ -2612,7 +2607,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhd2WoSgz_U/",
    "when": "2026-12-27T16:06:00-05:00",
    "key": "tasman-bridge",
-   "views": 1529
+   "views": 1533
   },
   {
    "id": "2026-12-28-1930-youtube",
@@ -2693,7 +2688,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhfyKY9ABm2/",
    "when": "2026-12-28T10:07:00-05:00",
    "key": "tenerife",
-   "views": 182
+   "views": 184
   },
   {
    "id": "2026-12-28-1600-youtube",
@@ -2702,10 +2697,14 @@
    "platform": "YouTube",
    "video": "Ocean Ranger, the rig and one window",
    "title": "The Crew Was Never Told How to Save the Rig #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-28T16:00:00-05:00",
-   "key": "ocean-ranger"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/BrcOFZyMLlU",
+   "when": "2026-12-28T16:01:00-05:00",
+   "key": "ocean-ranger",
+   "ytId": "BrcOFZyMLlU",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-28-1600-tiktok",
@@ -2714,9 +2713,9 @@
    "platform": "TikTok",
    "video": "Ocean Ranger, the rig and one window",
    "title": "The Crew Was Never Told How to Save the Rig #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-28T16:00:00-05:00",
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-28T16:03:00-05:00",
    "key": "ocean-ranger"
   },
   {
@@ -2726,10 +2725,11 @@
    "platform": "Instagram",
    "video": "Ocean Ranger, the rig and one window",
    "title": "The Crew Was Never Told How to Save the Rig #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-28T16:00:00-05:00",
-   "key": "ocean-ranger"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhgbJdKgMMX/",
+   "when": "2026-12-28T16:05:00-05:00",
+   "key": "ocean-ranger",
+   "views": 0
   },
   {
    "id": "2026-12-28-1300-youtube",
@@ -2770,7 +2770,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgIozlgQDw/",
    "when": "2026-12-28T13:23:00-05:00",
    "key": "willow-island",
-   "views": 243
+   "views": 247
   },
   {
    "id": "2026-12-29-1600-youtube",
