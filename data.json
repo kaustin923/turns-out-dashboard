@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T16:47:52+00:00",
+ "generatedAt": "2026-12-28T17:05:24+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 27
  },
  "checked": {
-  "TikTok": "2026-12-28T16:46:51.004Z",
-  "Instagram": "2026-12-28T16:46:59.468Z",
-  "YouTube Studio": "2026-12-28T16:02:00.877Z"
+  "TikTok": "2026-12-28T17:01:50.872Z",
+  "Instagram": "2026-12-28T17:01:59.454Z",
+  "YouTube Studio": "2026-12-28T17:01:59.682Z"
  },
  "posts": [
   {
@@ -2279,9 +2279,9 @@
    "when": "2026-12-26T08:01:00-05:00",
    "key": "austin-dam",
    "ytId": "Ab7g5K43Xk4",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 42.2,
+   "avgView": 38,
+   "studioViews": 54
   },
   {
    "id": "2026-12-26-0800-tiktok",
@@ -2320,9 +2320,9 @@
    "when": "2026-12-26T12:04:00-05:00",
    "key": "herald",
    "ytId": "SOxhNYuOdvE",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 46.1,
+   "avgView": 45,
+   "studioViews": 28
   },
   {
    "id": "2026-12-26-1200-tiktok",
@@ -2361,9 +2361,9 @@
    "when": "2026-12-26T16:01:00-05:00",
    "key": "hyatt",
    "ytId": "f1fU7Snli60",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 25,
+   "avgView": 54,
+   "studioViews": 22
   },
   {
    "id": "2026-12-26-1600-tiktok",
@@ -2406,9 +2406,9 @@
    "when": "2026-12-26T19:33:00-05:00",
    "key": "vasa",
    "ytId": "fNqvPux-mXQ",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 41.7,
+   "avgView": 35,
+   "studioViews": 25
   },
   {
    "id": "2026-12-26-1930-tiktok",
@@ -2451,9 +2451,9 @@
    "when": "2026-12-27T19:40:00-05:00",
    "key": "stava",
    "ytId": "SwLeIyTH35E",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 14.3,
+   "avgView": 11,
+   "studioViews": 8
   },
   {
    "id": "2026-12-27-1930-tiktok",
@@ -2496,9 +2496,9 @@
    "when": "2026-12-27T12:03:00-05:00",
    "key": "piper-alpha",
    "ytId": "a-5xe5j8Iw0",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 11.1,
+   "avgView": 5,
+   "studioViews": 9
   },
   {
    "id": "2026-12-27-1200-tiktok",
@@ -2541,9 +2541,9 @@
    "when": "2026-12-27T08:03:00-05:00",
    "key": "schoharie",
    "ytId": "BqIsx_RT554",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 32.7,
+   "avgView": 21,
+   "studioViews": 49
   },
   {
    "id": "2026-12-27-0800-tiktok",
@@ -2586,9 +2586,9 @@
    "when": "2026-12-27T16:02:00-05:00",
    "key": "tasman-bridge",
    "ytId": "vuQK2e-SO5I",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 33.9,
+   "avgView": 19,
+   "studioViews": 56
   },
   {
    "id": "2026-12-27-1600-tiktok",
@@ -2667,9 +2667,9 @@
    "when": "2026-12-28T10:03:00-05:00",
    "key": "tenerife",
    "ytId": "YEO0lYrLusM",
-   "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "stayed": 46.7,
+   "avgView": 10,
+   "studioViews": 15
   },
   {
    "id": "2026-12-28-1000-tiktok",
@@ -2682,7 +2682,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-28T10:04:00-05:00",
    "key": "tenerife",
-   "views": 93,
+   "views": 97,
    "likes": 0,
    "comments": 0,
    "length": "00:45"
@@ -2698,7 +2698,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhfyKY9ABm2/",
    "when": "2026-12-28T10:07:00-05:00",
    "key": "tenerife",
-   "views": 148
+   "views": 150
   },
   {
    "id": "2026-12-28-1600-youtube",
