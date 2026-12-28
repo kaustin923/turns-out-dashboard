@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:32:39+00:00",
+ "generatedAt": "2026-12-28T06:47:37+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 27
  },
  "checked": {
-  "TikTok": "2026-12-28T06:31:52.010Z",
-  "Instagram": "2026-12-28T06:32:00.684Z",
+  "TikTok": "2026-12-28T06:46:50.725Z",
+  "Instagram": "2026-12-28T06:46:59.275Z",
   "YouTube Studio": "2026-12-28T06:01:59.350Z"
  },
  "posts": [
@@ -763,42 +763,6 @@
    "url": "",
    "when": "2026-12-24T12:00:00-05:00",
    "key": "tangiwai"
-  },
-  {
-   "id": "2026-12-29-1200-youtube",
-   "day": "2026-12-29",
-   "slot": "12:00",
-   "platform": "YouTube",
-   "video": "Ashtabula bridge",
-   "title": "The President Built the Bridge Himself 🌉",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T12:00:00-05:00",
-   "key": "ashtabula"
-  },
-  {
-   "id": "2026-12-29-1200-tiktok",
-   "day": "2026-12-29",
-   "slot": "12:00",
-   "platform": "TikTok",
-   "video": "Ashtabula bridge",
-   "title": "The President Built the Bridge Himself 🌉",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T12:00:00-05:00",
-   "key": "ashtabula"
-  },
-  {
-   "id": "2026-12-29-1200-instagram",
-   "day": "2026-12-29",
-   "slot": "12:00",
-   "platform": "Instagram",
-   "video": "Ashtabula bridge",
-   "title": "The President Built the Bridge Himself 🌉",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T12:00:00-05:00",
-   "key": "ashtabula"
   },
   {
    "id": "2026-12-15-1400-tiktok",
@@ -2433,7 +2397,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhbTYT8gJF5/",
    "when": "2026-12-26T16:21:00-05:00",
    "key": "hyatt",
-   "views": 1346
+   "views": 1347
   },
   {
    "id": "2026-12-26-1930-youtube",
@@ -2613,7 +2577,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhc_m0SAv-m/",
    "when": "2026-12-27T08:06:00-05:00",
    "key": "schoharie",
-   "views": 902
+   "views": 906
   },
   {
    "id": "2026-12-27-1600-youtube",
@@ -2658,7 +2622,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhd2WoSgz_U/",
    "when": "2026-12-27T16:06:00-05:00",
    "key": "tasman-bridge",
-   "views": 1436
+   "views": 1440
   },
   {
    "id": "2026-12-28-1930-youtube",
@@ -2875,6 +2839,78 @@
    "url": "",
    "when": "2026-12-29T19:30:00-05:00",
    "key": "fern-hollow"
+  },
+  {
+   "id": "2026-12-29-1300-youtube",
+   "day": "2026-12-29",
+   "slot": "13:00",
+   "platform": "YouTube",
+   "video": "Ashtabula bridge, 150 years ago today (long story)",
+   "title": "They Were Warned. 150 Years Ago Today, the Bridge Fell #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T13:00:00-05:00",
+   "key": "ashtabula"
+  },
+  {
+   "id": "2026-12-29-1300-tiktok",
+   "day": "2026-12-29",
+   "slot": "13:00",
+   "platform": "TikTok",
+   "video": "Ashtabula bridge, 150 years ago today (long story)",
+   "title": "They Were Warned. 150 Years Ago Today, the Bridge Fell #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T13:00:00-05:00",
+   "key": "ashtabula"
+  },
+  {
+   "id": "2026-12-29-1300-instagram",
+   "day": "2026-12-29",
+   "slot": "13:00",
+   "platform": "Instagram",
+   "video": "Ashtabula bridge, 150 years ago today (long story)",
+   "title": "They Were Warned. 150 Years Ago Today, the Bridge Fell #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T13:00:00-05:00",
+   "key": "ashtabula"
+  },
+  {
+   "id": "2026-12-29-1000-youtube",
+   "day": "2026-12-29",
+   "slot": "10:00",
+   "platform": "YouTube",
+   "video": "Imperial Sugar: the dust they were warned about",
+   "title": "They Knew What Sugar Dust Could Do #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T10:00:00-05:00",
+   "key": "imperial-sugar"
+  },
+  {
+   "id": "2026-12-29-1000-tiktok",
+   "day": "2026-12-29",
+   "slot": "10:00",
+   "platform": "TikTok",
+   "video": "Imperial Sugar: the dust they were warned about",
+   "title": "They Knew What Sugar Dust Could Do #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T10:00:00-05:00",
+   "key": "imperial-sugar"
+  },
+  {
+   "id": "2026-12-29-1000-instagram",
+   "day": "2026-12-29",
+   "slot": "10:00",
+   "platform": "Instagram",
+   "video": "Imperial Sugar: the dust they were warned about",
+   "title": "They Knew What Sugar Dust Could Do #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-29T10:00:00-05:00",
+   "key": "imperial-sugar"
   }
  ],
  "retro": [
