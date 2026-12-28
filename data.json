@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T00:18:03+00:00",
+ "generatedAt": "2026-12-28T03:36:30+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 27
  },
  "checked": {
-  "TikTok": "2026-12-28T00:17:10.496Z",
-  "Instagram": "2026-12-28T00:17:19.157Z",
-  "YouTube Studio": "2026-12-28T00:02:02.271Z"
+  "TikTok": "2026-12-28T03:11:08.846Z",
+  "Instagram": "2026-12-28T03:11:17.823Z",
+  "YouTube Studio": "2026-12-28T03:11:18.178Z"
  },
  "posts": [
   {
@@ -2058,8 +2058,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhWf-5SAuPd/",
    "when": "2026-12-24T19:35:00-05:00",
-   "key": "teton-dam",
-   "views": 1796
+   "key": "teton-dam"
   },
   {
    "id": "2026-12-24-1600-youtube-silver-bridge",
@@ -2221,7 +2220,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhZEyYTgfhN/",
    "when": "2026-12-25T19:35:00-05:00",
    "key": "tay-bridge",
-   "views": 1909
+   "views": 1913
   },
   {
    "id": "2026-12-25-0800-youtube",
@@ -2235,9 +2234,9 @@
    "when": "2026-12-25T08:01:00-05:00",
    "key": "kingston-ash",
    "ytId": "oSYGRpCMd_w",
-   "stayed": 32.8,
-   "avgView": 25,
-   "studioViews": 60
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-25-0800-tiktok",
@@ -2317,9 +2316,9 @@
    "when": "2026-12-26T08:01:00-05:00",
    "key": "austin-dam",
    "ytId": "Ab7g5K43Xk4",
-   "stayed": 43.2,
+   "stayed": 42.9,
    "avgView": 38,
-   "studioViews": 53
+   "studioViews": null
   },
   {
    "id": "2026-12-26-0800-tiktok",
@@ -2358,9 +2357,9 @@
    "when": "2026-12-26T12:04:00-05:00",
    "key": "herald",
    "ytId": "SOxhNYuOdvE",
-   "stayed": 48,
+   "stayed": 43.2,
    "avgView": 45,
-   "studioViews": 27
+   "studioViews": null
   },
   {
    "id": "2026-12-26-1200-tiktok",
@@ -2403,9 +2402,9 @@
    "when": "2026-12-26T16:01:00-05:00",
    "key": "hyatt",
    "ytId": "f1fU7Snli60",
-   "stayed": 21.1,
+   "stayed": 48,
    "avgView": 55,
-   "studioViews": 21
+   "studioViews": null
   },
   {
    "id": "2026-12-26-1600-tiktok",
@@ -2448,9 +2447,9 @@
    "when": "2026-12-26T19:33:00-05:00",
    "key": "vasa",
    "ytId": "fNqvPux-mXQ",
-   "stayed": 33.3,
+   "stayed": 21.1,
    "avgView": 40,
-   "studioViews": 22
+   "studioViews": null
   },
   {
    "id": "2026-12-26-1930-tiktok",
@@ -2479,7 +2478,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhbqP9PgB26/",
    "when": "2026-12-26T19:41:00-05:00",
    "key": "vasa",
-   "views": 1222
+   "views": 1224
   },
   {
    "id": "2026-12-27-1930-youtube",
@@ -2488,10 +2487,14 @@
    "platform": "YouTube",
    "video": "They Were Warned: Val di Stava",
    "title": "The Dams Above the Village Were Made of Mine Waste",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-27T19:30:00-05:00",
-   "key": "stava"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/SwLeIyTH35E",
+   "when": "2026-12-27T19:40:00-05:00",
+   "key": "stava",
+   "ytId": "SwLeIyTH35E",
+   "stayed": 33.3,
+   "avgView": 11,
+   "studioViews": null
   },
   {
    "id": "2026-12-27-1930-tiktok",
@@ -2500,10 +2503,14 @@
    "platform": "TikTok",
    "video": "They Were Warned: Val di Stava",
    "title": "The Dams Above the Village Were Made of Mine Waste",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-27T19:30:00-05:00",
-   "key": "stava"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-27T19:41:00-05:00",
+   "key": "stava",
+   "views": 80,
+   "likes": 1,
+   "comments": 0,
+   "length": "00:50"
   },
   {
    "id": "2026-12-27-1930-instagram",
@@ -2512,10 +2519,11 @@
    "platform": "Instagram",
    "video": "They Were Warned: Val di Stava",
    "title": "The Dams Above the Village Were Made of Mine Waste",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-27T19:30:00-05:00",
-   "key": "stava"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhePZPaAAeS/",
+   "when": "2026-12-27T19:44:00-05:00",
+   "key": "stava",
+   "views": 249
   },
   {
    "id": "2026-12-27-1200-youtube",
@@ -2529,9 +2537,9 @@
    "when": "2026-12-27T12:03:00-05:00",
    "key": "piper-alpha",
    "ytId": "a-5xe5j8Iw0",
-   "stayed": 0,
+   "stayed": 50,
    "avgView": 0,
-   "studioViews": 4
+   "studioViews": null
   },
   {
    "id": "2026-12-27-1200-tiktok",
@@ -2560,7 +2568,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhdbC1gA6rE/",
    "when": "2026-12-27T12:07:00-05:00",
    "key": "piper-alpha",
-   "views": 171
+   "views": 175
   },
   {
    "id": "2026-12-27-0800-youtube",
@@ -2574,9 +2582,9 @@
    "when": "2026-12-27T08:03:00-05:00",
    "key": "schoharie",
    "ytId": "BqIsx_RT554",
-   "stayed": 40,
+   "stayed": 0,
    "avgView": 21,
-   "studioViews": 33
+   "studioViews": null
   },
   {
    "id": "2026-12-27-0800-tiktok",
@@ -2605,7 +2613,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhc_m0SAv-m/",
    "when": "2026-12-27T08:06:00-05:00",
    "key": "schoharie",
-   "views": 800
+   "views": 853
   },
   {
    "id": "2026-12-27-1600-youtube",
@@ -2619,9 +2627,9 @@
    "when": "2026-12-27T16:02:00-05:00",
    "key": "tasman-bridge",
    "ytId": "vuQK2e-SO5I",
-   "stayed": 29.6,
-   "avgView": 17,
-   "studioViews": 40
+   "stayed": 30,
+   "avgView": 19,
+   "studioViews": 46
   },
   {
    "id": "2026-12-27-1600-tiktok",
@@ -2634,7 +2642,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-27T16:02:00-05:00",
    "key": "tasman-bridge",
-   "views": 98,
+   "views": 99,
    "likes": 1,
    "comments": 0,
    "length": "00:45"
@@ -2650,7 +2658,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhd2WoSgz_U/",
    "when": "2026-12-27T16:06:00-05:00",
    "key": "tasman-bridge",
-   "views": 1316
+   "views": 1395
   },
   {
    "id": "2026-12-28-1930-youtube",
