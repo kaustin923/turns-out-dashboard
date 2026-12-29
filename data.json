@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T11:47:20+00:00",
+ "generatedAt": "2026-12-29T12:02:40+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 28
  },
  "checked": {
-  "TikTok": "2026-12-29T11:46:30.918Z",
-  "Instagram": "2026-12-29T11:46:39.355Z",
+  "TikTok": "2026-12-29T12:01:46.047Z",
+  "Instagram": "2026-12-29T12:01:54.627Z",
   "YouTube Studio": "2026-12-29T11:04:30.992Z"
  },
  "posts": [
@@ -2303,7 +2303,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhaaoNDAAxw/",
    "when": "2026-12-26T08:05:00-05:00",
    "key": "austin-dam",
-   "views": 264
+   "views": 265
   },
   {
    "id": "2026-12-26-1200-youtube",
@@ -2344,7 +2344,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dha2X2VghJW/",
    "when": "2026-12-26T12:08:00-05:00",
    "key": "herald",
-   "views": 1075
+   "views": 1077
   },
   {
    "id": "2026-12-26-1600-youtube",
@@ -2676,7 +2676,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-28T10:04:00-05:00",
    "key": "tenerife",
-   "views": 110,
+   "views": 112,
    "likes": 0,
    "comments": 0,
    "length": "00:45"
@@ -2692,7 +2692,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhfyKY9ABm2/",
    "when": "2026-12-28T10:07:00-05:00",
    "key": "tenerife",
-   "views": 250
+   "views": 251
   },
   {
    "id": "2026-12-28-1600-youtube",
@@ -2733,7 +2733,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgbJdKgMMX/",
    "when": "2026-12-28T16:05:00-05:00",
    "key": "ocean-ranger",
-   "views": 221
+   "views": 227
   },
   {
    "id": "2026-12-28-1300-youtube",
@@ -2774,7 +2774,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgIozlgQDw/",
    "when": "2026-12-28T13:23:00-05:00",
    "key": "willow-island",
-   "views": 592
+   "views": 604
   },
   {
    "id": "2026-12-29-1600-youtube",
@@ -2955,6 +2955,42 @@
    "url": "",
    "when": "2026-12-30T13:00:00-05:00",
    "key": "fiu-bridge"
+  },
+  {
+   "id": "2026-12-30-1600-youtube",
+   "day": "2026-12-30",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Okay, but how? The ball in Times Square doesn't drop",
+   "title": "The Ball in Times Square Doesn't Drop #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-30T16:00:00-05:00",
+   "key": "obh-balldrop"
+  },
+  {
+   "id": "2026-12-30-1600-tiktok",
+   "day": "2026-12-30",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Okay, but how? The ball in Times Square doesn't drop",
+   "title": "The Ball in Times Square Doesn't Drop #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-30T16:00:00-05:00",
+   "key": "obh-balldrop"
+  },
+  {
+   "id": "2026-12-30-1600-instagram",
+   "day": "2026-12-30",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Okay, but how? The ball in Times Square doesn't drop",
+   "title": "The Ball in Times Square Doesn't Drop #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-30T16:00:00-05:00",
+   "key": "obh-balldrop"
   }
  ],
  "retro": [
