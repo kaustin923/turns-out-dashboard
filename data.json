@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:47:26+00:00",
+ "generatedAt": "2026-12-29T15:07:08+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 28
  },
  "checked": {
-  "TikTok": "2026-12-29T14:46:26.075Z",
-  "Instagram": "2026-12-29T14:46:34.606Z",
+  "TikTok": "2026-12-29T15:06:10.657Z",
+  "Instagram": "2026-12-29T15:06:19.211Z",
   "YouTube Studio": "2026-12-29T14:04:14.937Z"
  },
  "posts": [
@@ -2302,8 +2302,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhaaoNDAAxw/",
    "when": "2026-12-26T08:05:00-05:00",
-   "key": "austin-dam",
-   "views": 265
+   "key": "austin-dam"
   },
   {
    "id": "2026-12-26-1200-youtube",
@@ -2499,11 +2498,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-27T12:04:00-05:00",
-   "key": "piper-alpha",
-   "views": 84,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:50"
+   "key": "piper-alpha"
   },
   {
    "id": "2026-12-27-1200-instagram",
@@ -2676,7 +2671,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-28T10:04:00-05:00",
    "key": "tenerife",
-   "views": 114,
+   "views": 116,
    "likes": 0,
    "comments": 0,
    "length": "00:45"
@@ -2733,7 +2728,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgbJdKgMMX/",
    "when": "2026-12-28T16:05:00-05:00",
    "key": "ocean-ranger",
-   "views": 258
+   "views": 264
   },
   {
    "id": "2026-12-28-1300-youtube",
@@ -2774,7 +2769,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgIozlgQDw/",
    "when": "2026-12-28T13:23:00-05:00",
    "key": "willow-island",
-   "views": 681
+   "views": 703
   },
   {
    "id": "2026-12-29-1600-youtube",
@@ -2891,10 +2886,14 @@
    "platform": "YouTube",
    "video": "Imperial Sugar: the dust they were warned about",
    "title": "They Knew What Sugar Dust Could Do #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T10:00:00-05:00",
-   "key": "imperial-sugar"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/OhdkQo42Be4",
+   "when": "2026-12-29T10:01:00-05:00",
+   "key": "imperial-sugar",
+   "ytId": "OhdkQo42Be4",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-29-1000-tiktok",
@@ -2903,9 +2902,9 @@
    "platform": "TikTok",
    "video": "Imperial Sugar: the dust they were warned about",
    "title": "They Knew What Sugar Dust Could Do #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T10:00:00-05:00",
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-29T10:03:00-05:00",
    "key": "imperial-sugar"
   },
   {
@@ -2915,10 +2914,11 @@
    "platform": "Instagram",
    "video": "Imperial Sugar: the dust they were warned about",
    "title": "They Knew What Sugar Dust Could Do #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T10:00:00-05:00",
-   "key": "imperial-sugar"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhiWvecALZW/",
+   "when": "2026-12-29T10:05:00-05:00",
+   "key": "imperial-sugar",
+   "views": 0
   },
   {
    "id": "2026-12-30-1300-youtube",
