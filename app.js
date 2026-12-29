@@ -426,13 +426,14 @@
 
   // ---------- Overview ----------
   const CHEV = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+  // Followers follow the same rule as views and likes (Kyle, 12-29): the gain in the range, the total only on All time.
   // the four numbers of a set of accounts on a set of platforms, for the range
   function kpis(cs, pls) {
-    const r = state.an.r, ch = cs.length === 1 ? cs[0] : 'all', V = gained('views', r, cs, pls), L = gained('likes', r, cs, pls), F = gained('followers', 'all', cs, pls), pt = progress(cs, pls);
+    const r = state.an.r, ch = cs.length === 1 ? cs[0] : 'all', V = gained('views', r, cs, pls), L = gained('likes', r, cs, pls), F = gained('followers', r, cs, pls), pt = progress(cs, pls);
     return {
       views: { label: 'Views', value: V.total, num: signed(V.total), href: link('analytics', { f: 'views' }, ch) },
       likes: { label: 'Likes', value: L.total, num: signed(L.total), href: link('analytics', { f: 'likes' }, ch) },
-      followers: { label: 'Followers', value: F.total, num: fmt(F.total), href: link('analytics', { f: 'followers' }, ch) },
+      followers: { label: 'Followers', value: F.total, num: signed(F.total), href: link('analytics', { f: 'followers' }, ch) },
       videos: { label: 'Videos', value: pt.posted, num: `${fmt(pt.posted)}/${fmt(pt.target)}`, href: link('videos', { sort: 'new' }, ch), pt },
     };
   }
@@ -441,17 +442,18 @@
   const allOf = (list, one, all) => (list.length === 1 ? one(list[0]) : all);
   const scopeWord = (cs, pls) => `${allOf(cs, (c) => NAMES[c], 'All accounts')} · ${allOf(pls, (p) => p, 'all platforms')}`;
   const cap = (t) => t[0].toUpperCase() + t.slice(1);
-  const kval = (id, cs, pls) => (id === 'videos' ? fmt(progress(cs, pls).posted) : id === 'followers' ? fmt(gained('followers', 'all', cs, pls).total) : signed(gained(id, state.an.r, cs, pls).total));
+  const kval = (id, cs, pls) => (id === 'videos' ? fmt(progress(cs, pls).posted) : signed(gained(id, state.an.r, cs, pls).total));
+  const nowRow = (cs, pls) => (state.an.r === 'all' ? '' : `<div class="tt">${trow('', 'Followers now', fmt(gained('followers', 'all', cs, pls).total))}</div>`);
   function kpiTip(id, cs, pls, by) {   // by: 'ch' lists the accounts, 'pl' the platforms; one of them alone is not listed
     const r = state.an.r, x = kpis(cs, pls)[id], rows = by === 'ch' ? (cs.length > 1 ? cs.map((c) => [CC[c], NAMES[c], [c], pls]) : []) : (pls.length > 1 ? pls.map((p) => [PC[p], p, cs, [p]]) : []);
-    const head = `<b>${x.label}</b><div class="ts">${esc(scopeWord(cs, pls))}<br>${id === 'followers' ? 'Right now' : cap(rangeWord(r))}</div>`;
+    const head = `<b>${x.label}</b><div class="ts">${esc(scopeWord(cs, pls))}<br>${cap(rangeWord(r))}</div>`;
     if (id === 'videos') {
       const p = x.pt, today = r === 'today' && cs.reduce((s, c) => { const t = postsToday(c); return { planned: s.planned + t.planned, open: s.open + t.open }; }, { planned: 0, open: 0 });
       return head + rows.map(([dot, name, c2, p2]) => { const q = progress(c2, p2); return trow(dot, name, `${fmt(q.posted)} of ${fmt(q.target)}`); }).join('') + `<div class="tt">${trow('', 'Posted', fmt(p.posted))}${trow('', 'Target', fmt(p.target))}${today ? trow('', 'Still planned today', fmt(today.planned)) : ''}</div>`
         + (by === 'pl' && rows.length ? '<div class="tf">One video counts once on each platform</div>' : '');
     }
-    const g = id === 'followers' && r !== 'all' ? trow('', `Gained ${rangeWord(r)}`, signed(gained('followers', r, cs, pls).total)) : '';
-    return head + rows.map(([dot, name, c2, p2]) => trow(dot, name, kval(id, c2, p2))).join('') + `<div class="tt">${trow('', rows.length ? 'Total' : x.label, x.num)}${g}</div>`;
+    const g = id === 'followers' && r !== 'all' ? trow('', 'Followers now', fmt(gained('followers', 'all', cs, pls).total)) : '';
+    return head + rows.map(([dot, name, c2, p2]) => trow(dot, name, kval(id, c2, p2))).join('') + `<div class="tt">${trow('', id === 'followers' && r !== 'all' ? 'Gained in this range' : rows.length ? 'Total' : x.label, x.num)}${g}</div>`;
   }
   function dashes(p, tip) {   // one dash a video while they fit; past that a fixed row, filled to the share posted
     const one = p.target <= 24, n = one ? p.target : 12, on = one ? p.posted : p.target ? n * p.posted / p.target : 0;
@@ -469,11 +471,11 @@
       : pls.map((p) => ({ id: p, name: p, dot: PC[p], ico: true, cs, pls: [p], subs: CHS.filter((c) => plOf(c).includes(p)).map((c) => ({ c, p, off: !cs.includes(c) })), note: staleOn(p, cs) }));
     $('#ov-channels').innerHTML = cards.map((d) => {
       const x = kpis(d.cs, d.pls), pt = progress(d.cs, d.pls, 'today'), sb = by === 'ch' ? 'pl' : 'ch';
-      const mini = (id) => `<button type="button" class="kpi" data-ch="${d.id}" data-k="${id}" aria-pressed="${op === id}" data-tip="${tipId(kpiTip(id, d.cs, d.pls, sb))}"><b>${(id === 'views' || id === 'likes' ? sshort : short)(x[id].value)}</b><span>${x[id].label.toLowerCase()}${id === 'videos' ? `<i class="kt"> · ${pt.posted}/${pt.target} today</i>` : ''}</span></button>`;
-      const chip = ({ c, p, off }) => { const v = (id) => kval(id, [c], [p]), n = op === 'views' || op === 'likes' ? sshort(gained(op, r, [c], [p]).total) : v(op), url = safe(((chan(c).links || {})[p])) || LINKS[c][p];
-        const tip = `<b>${esc(by === 'ch' ? p : NAMES[c])}</b><div class="ts">${esc(by === 'ch' ? NAMES[c] : p)}${/^@/.test(HANDLE[c][p]) ? ' · ' + esc(HANDLE[c][p]) : ''}<br>${cap(rangeWord(r))}</div>${KPIS.map((id) => `<div class="${id === op ? 'hi' : ''}">${trow('', id === 'followers' ? 'Followers now' : cap(id), v(id))}</div>`).join('')}${off ? '<div class="tf">Outside the filter: not in the totals</div>' : ''}`;
+      const mini = (id) => `<button type="button" class="kpi" data-ch="${d.id}" data-k="${id}" aria-pressed="${op === id}" data-tip="${tipId(kpiTip(id, d.cs, d.pls, sb))}"><b>${(id === 'videos' ? short : sshort)(x[id].value)}</b><span>${x[id].label.toLowerCase()}${id === 'videos' ? `<i class="kt"> · ${pt.posted}/${pt.target} today</i>` : ''}</span></button>`;
+      const chip = ({ c, p, off }) => { const v = (id) => kval(id, [c], [p]), n = op !== 'videos' ? sshort(gained(op, r, [c], [p]).total) : v(op), url = safe(((chan(c).links || {})[p])) || LINKS[c][p];
+        const tip = `<b>${esc(by === 'ch' ? p : NAMES[c])}</b><div class="ts">${esc(by === 'ch' ? NAMES[c] : p)}${/^@/.test(HANDLE[c][p]) ? ' · ' + esc(HANDLE[c][p]) : ''}<br>${cap(rangeWord(r))}</div>${KPIS.map((id) => `<div class="${id === op ? 'hi' : ''}">${trow('', cap(id), v(id))}</div>`).join('')}${nowRow([c], [p])}${off ? '<div class="tf">Outside the filter: not in the totals</div>' : ''}`;
         return `<a class="pchip ${by === 'ch' ? PC[p] : 'acc'}${off ? ' off' : ''}" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(NAMES[c])} on ${p}: ${v(op)} ${op}" data-tip="${tipId(tip)}"><span class="ico">${by === 'ch' ? ICON[p] : avatar(c)}</span><b>${n}</b></a>`; };
-      const nameTip = `<b>${esc(d.name)}</b><div class="ts">${by === 'ch' ? `On ${d.subs.length} platforms` : `${d.subs.length} accounts`} · ${rangeWord(r)}</div>${KPIS.map((id) => trow('', id === 'followers' ? 'Followers now' : cap(id), kval(id, d.cs, d.pls))).join('')}`;
+      const nameTip = `<b>${esc(d.name)}</b><div class="ts">${by === 'ch' ? `On ${d.subs.length} platforms` : `${d.subs.length} accounts`} · ${rangeWord(r)}</div>${KPIS.map((id) => trow('', cap(id), kval(id, d.cs, d.pls))).join('')}${nowRow(d.cs, d.pls)}`;
       return `<section class="card chcard"><div class="chtop"><h2 class="chname" data-tip="${tipId(nameTip)}"><span class="dot ${d.dot}"></span>${d.ico ? `<span class="hico ${d.dot}">${ICON[d.id]}</span>` : ''}${esc(d.name)}</h2></div>
         <div class="kpis">${KPIS.map(mini).join('')}</div>
         <div class="pchips">${d.subs.map(chip).join('')}</div>${d.note ? `<p class="asof">${esc(d.note)}</p>` : ''}</section>`;
@@ -1040,7 +1042,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 39;
+  const BUILD = 40;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }

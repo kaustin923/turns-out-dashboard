@@ -723,3 +723,6 @@ table.vt th { position: sticky; top: 0; }
 @media (max-width: 640px) { .fsum { flex: 1 1 0; } }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tip { background: #2b2823; border-color: #4a453c; box-shadow: 0 8px 28px rgb(0 0 0 / 60%); } }
 :root[data-theme="dark"] .tip { background: #2b2823; border-color: #4a453c; box-shadow: 0 8px 28px rgb(0 0 0 / 60%); }
+/* build 40: follower gains carry a sign, so the small row needs the room of one more character */
+@media (min-width: 1320px) { .grid-3.four .pchips { gap: 2px; margin: 0 -4px; } .grid-3.four .pchip { padding: 5px 2px; gap: 4px; } .grid-3.four .pchip .ico { width: 18px; height: 18px; } .grid-3.four .pchip b { font-size: 12.5px; } }
+@media (max-width: 420px) { .kmain .num { font-size: 27px; } }
