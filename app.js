@@ -1,23 +1,26 @@
 // app.js: Channel Desk, one page with five tabs (#overview, #videos, #analytics, #soon, #links), each optionally followed
-// by a channel (#videos/obh, #videos/kids). Data: analytics.json and data.json (main, written by the Mac every 15 minutes) and the
-// public YouTube feeds (youtube.json, youtube-obh.json and youtube-kids.json on live-data, written by GitHub every 15 minutes).
+// by a channel (#videos/obh, #videos/kids, #videos/hitl). Data: analytics.json and data.json (main, written by the Mac every 15 minutes) and the
+// public YouTube feeds (youtube.json, youtube-obh.json, youtube-kids.json and youtube-hitl.json on live-data, written by GitHub every 15 minutes).
 // Charts are plain SVG drawn here; every number and finding is worked out in the page. No AI anywhere.
 (() => {
   const REPO = 'kaustin923/turns-out-dashboard', TARGET = 4, GOOD = 60;
   const PL = ['YouTube', 'TikTok', 'Instagram', 'Facebook'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig', Facebook: 'fb' };   // Facebook Pages joined on Dec 16
-  const CHS = ['turnsout', 'obh', 'kids'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih' }, NAMES = { turnsout: 'Turns Out', obh: 'The Sports Board', kids: "What If I Don't?" }, SHORT = { turnsout: 'Turns Out', obh: 'Sports Board', kids: 'What If' };
-  // every channel is on all three platforms (Do I Have To? joined TikTok and Instagram on Dec 15) and posts four new videos a day (Kyle, Dec 16)
+  const CHS = ['turnsout', 'obh', 'kids', 'hitl'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih', hitl: 'hitl' }, NAMES = { turnsout: 'Turns Out', obh: 'The Sports Board', kids: "What If I Don't?", hitl: 'Human in the Loop' }, SHORT = { turnsout: 'Turns Out', obh: 'Sports Board', kids: 'What If', hitl: 'In the Loop' };
+  // every channel is on all four platforms (Human in the Loop joined on Dec 29) and posts four new videos a day (Kyle, Dec 16)
   const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
-  const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw' };
+  const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw', hitl: 'UCbziD63fhIYbRqRERNz9j7w' };
   const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute', Facebook: 'Turns Out' },
-    obh: { YouTube: '@okaybuthowstudio', TikTok: '@okay.but.how8', Instagram: '@thesportsboardhq', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@whatifidontshow', TikTok: '@whatifidont64', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' } };
+    obh: { YouTube: '@okaybuthowstudio', TikTok: '@thesportsboardhq', Instagram: '@thesportsboardhq', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@whatifidontshow', TikTok: '@whatifidont64', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' },
+    hitl: { YouTube: '@humanintheloopdaily', TikTok: '@humanintheloophq', Instagram: '@humanintheloopdaily', Facebook: 'Human in the Loop' } };
   const LINKS = { turnsout: { YouTube: 'https://www.youtube.com/@turnsoutminute', TikTok: 'https://www.tiktok.com/@turnsoutminute', Instagram: 'https://www.instagram.com/turnsoutminute/', Facebook: 'https://www.facebook.com/profile.php?id=61597449969803' },
-    obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@okay.but.how8', Instagram: 'https://www.instagram.com/thesportsboardhq/', Facebook: 'https://www.facebook.com/okaybuthowstudio' },
-    kids: { YouTube: 'https://www.youtube.com/@whatifidontshow', TikTok: 'https://www.tiktok.com/@whatifidont64', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' } };
+    obh: { YouTube: 'https://www.youtube.com/@okaybuthowstudio', TikTok: 'https://www.tiktok.com/@thesportsboardhq', Instagram: 'https://www.instagram.com/thesportsboardhq/', Facebook: 'https://www.facebook.com/okaybuthowstudio' },
+    kids: { YouTube: 'https://www.youtube.com/@whatifidontshow', TikTok: 'https://www.tiktok.com/@whatifidont64', Instagram: 'https://www.instagram.com/doihavetoshow/', Facebook: 'https://www.facebook.com/doihavetoshow' },
+    hitl: { YouTube: 'https://www.youtube.com/@humanintheloopdaily', TikTok: 'https://www.tiktok.com/@humanintheloophq', Instagram: 'https://www.instagram.com/humanintheloopdaily/', Facebook: 'https://www.facebook.com/profile.php?id=61597833587903' } };
   // Facebook Pages (made Dec 16): shown as a fourth account on each channel; no numbers are collected from Facebook yet
   const FB = { turnsout: { handle: 'Turns Out', url: 'https://www.facebook.com/profile.php?id=61597449969803', note: 'Page set up' },
     obh: { handle: '@okaybuthowstudio', url: 'https://www.facebook.com/okaybuthowstudio', note: 'Page set up' },
-    kids: { handle: '@doihavetoshow', url: 'https://www.facebook.com/doihavetoshow', note: 'Instagram linked' } };
+    kids: { handle: '@doihavetoshow', url: 'https://www.facebook.com/doihavetoshow', note: 'Instagram linked' },
+    hitl: { handle: 'Human in the Loop', url: 'https://www.facebook.com/profile.php?id=61597833587903', note: 'Page set up' } };
   const TABS = { overview: 'Overview', videos: 'Videos', analytics: 'Analytics', money: 'Monetization', soon: 'Coming soon', links: 'Links' };
   const ICON = {
     Facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.8h2.6l.4-3.1h-3V8.2c0-.9.3-1.5 1.6-1.5h1.6V3.9A20 20 0 0 0 14.5 3.8c-2.3 0-3.9 1.4-3.9 4v2.3H8v3.1h2.6V21z"/></svg>',
@@ -430,7 +433,7 @@
         <div class="kpis">${mini('views')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
         <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${byPl(pl, true)} ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div>${stale(c) ? `<p class="asof">${esc(stale(c))}</p>` : ''}</section>`;
     }).join('');
-    $('#ov-channels').className = state.ch === 'all' ? 'grid-3' : 'grid-2';
+    $('#ov-channels').className = state.ch === 'all' ? 'grid-3 four' : 'grid-2';
     topVideos(); growth(); platformSplit(); spotlight();
   }
 
@@ -781,7 +784,7 @@
     ],
     Facebook: [
       { name: 'Content Monetization', pays: 'Per qualified view on reels, photos and text', src: 'https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization', invite: true, reqs: [],
-        also: 'No published threshold. "Notify me" was pressed on all three Pages on Dec 21, 2026: Facebook says when a Page can join.' },
+        also: 'No published threshold. "Notify me" was pressed on the first three Pages on Dec 21, 2026 (Human in the Loop joined later): Facebook says when a Page can join.' },
       { name: 'Stars', pays: 'Viewers send Stars, 1 cent each', src: 'https://creators.facebook.com/tools/stars', main: true, reqs: [{ k: 'f', label: 'Followers, held 30 days in a row', sl: 'followers', need: 500 }], then: 'access follows within about 2 days.', also: "Read on the Page's own dashboard." },
       { name: 'Subscriptions', pays: 'Monthly fee from followers', src: 'https://creators.facebook.com/tools/subscriptions', reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 5000 }], also: "Age 18+. Read on the Page's own dashboard." },
       { name: 'Creator Fast Track', pays: '$1,000 a month for three months', src: 'https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/', reqs: [{ k: 'f', label: 'Followers', sl: 'followers', need: 100000 }] },
@@ -958,11 +961,11 @@
   function filters() {
     const seg = (name, opts, cur, aria) => `<div class="seg" role="group" aria-label="${aria}">${opts.map(([k, l, dot]) => `<button type="button" data-f="${name}" data-v="${k}" aria-pressed="${k === cur}">${dot ? `<span class="dot ${dot}"></span>` : ''}${l}</button>`).join('')}</div>`;
     const f = FILTERED[state.tab], an = state.tab === 'analytics', wide = innerWidth >= 1280 && !an, phone = innerWidth < 640;   // platform names in full only where the whole bar still fits on one line
-    const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1100 ? SHORT : NAMES;
+    const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1100 || state.tab === 'analytics' ? { ...SHORT, obh: 'Sports', hitl: 'Loop' } : SHORT;
     $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
       + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') : '') + (PLAT[state.tab] ? seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
       + (an ? seg('g', Object.entries(GS).filter(([k]) => k !== 'week' || (state.an.r !== '7d' && state.an.r !== 'today')), state.an.g, 'Group by') : '');
-    $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : NAMES[state.ch], ...(f ? [RANGES[state.an.r]] : []), ...(PLAT[state.tab] ? [state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
+    $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : (innerWidth < 560 ? SHORT : NAMES)[state.ch], ...(f ? [RANGES[state.an.r]] : []), ...(PLAT[state.tab] ? [state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
     $('#fsum').hidden = fopen; $('#top').classList.toggle('collapsed', !fopen); $('#ftog').setAttribute('aria-expanded', String(fopen)); $('#ftog').hidden = state.tab === 'video';
     document.documentElement.style.setProperty('--top-h', $('#top').offsetHeight + 'px');
   }
@@ -993,7 +996,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 37;
+  const BUILD = 38;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
@@ -1005,10 +1008,10 @@
   async function readAll(manual) {
     if (await newerBuild()) { try { if (sessionStorage.getItem('reloadedFor') !== 'pending') { sessionStorage.setItem('reloadedFor', 'pending'); location.reload(); return; } } catch { location.reload(); return; } } else { try { sessionStorage.removeItem('reloadedFor'); } catch {} }
     const btn = $('#refresh'), lab = btn.querySelector('.label'), fb = $('#feedback'); btn.disabled = true; lab.textContent = '…';
-    const [a, f1, f2, f3] = await Promise.all([file('main', 'analytics.json'), file('live-data', 'youtube.json'), file('live-data', 'youtube-obh.json'), file('live-data', 'youtube-kids.json')]);
+    const [a, ...feeds] = await Promise.all([file('main', 'analytics.json'), file('live-data', 'youtube.json'), file('live-data', 'youtube-obh.json'), file('live-data', 'youtube-kids.json'), file('live-data', 'youtube-hitl.json')]);
     if (a) {
       const was = state.a && state.a.generatedAt;
-      if (!was || a.generatedAt >= was) state.a = prepare(a, [f1, f2, f3]);   // never step back to an older copy
+      if (!was || a.generatedAt >= was) state.a = prepare(a, feeds);   // never step back to an older copy
       // the Mac reads the YouTube feeds itself on every run; GitHub's own feed read is mentioned only when it is newer (GitHub runs its timer only a few times a day)
       const feedNewer = state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt);
       btn.title = `Numbers read ${ago(state.a.generatedAt)}. Press to read them again; the page also does every 5 minutes.`;
