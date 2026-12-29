@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T16:08:11+00:00",
+ "generatedAt": "2026-12-29T16:17:15+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 28
  },
  "checked": {
-  "TikTok": "2026-12-29T16:04:44.702Z",
-  "Instagram": "2026-12-29T16:04:53.205Z",
+  "TikTok": "2026-12-29T16:16:34.905Z",
+  "Instagram": "2026-12-29T16:16:43.509Z",
   "YouTube Studio": "2026-12-29T16:04:53.372Z"
  },
  "posts": [
@@ -2642,7 +2642,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgzSotghVO/",
    "when": "2026-12-28T19:36:00-05:00",
    "key": "maurienne",
-   "views": 130
+   "views": 132
   },
   {
    "id": "2026-12-28-1000-youtube",
@@ -2728,7 +2728,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgbJdKgMMX/",
    "when": "2026-12-28T16:05:00-05:00",
    "key": "ocean-ranger",
-   "views": 275
+   "views": 277
   },
   {
    "id": "2026-12-28-1300-youtube",
@@ -2769,7 +2769,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgIozlgQDw/",
    "when": "2026-12-28T13:23:00-05:00",
    "key": "willow-island",
-   "views": 741
+   "views": 750
   },
   {
    "id": "2026-12-29-1600-youtube",
@@ -2918,7 +2918,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhiWvecALZW/",
    "when": "2026-12-29T10:05:00-05:00",
    "key": "imperial-sugar",
-   "views": 113
+   "views": 126
   },
   {
    "id": "2026-12-30-1300-youtube",
@@ -3063,6 +3063,78 @@
    "url": "",
    "when": "2026-12-30T10:00:00-05:00",
    "key": "el-faro"
+  },
+  {
+   "id": "2026-12-31-1000-youtube",
+   "day": "2026-12-31",
+   "slot": "10:00",
+   "platform": "YouTube",
+   "video": "Air Florida 90",
+   "title": "The Copilot Said It Wasn't Right. They Took Off Anyway. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-31T10:00:00-05:00",
+   "key": "air-florida-90"
+  },
+  {
+   "id": "2026-12-31-1000-tiktok",
+   "day": "2026-12-31",
+   "slot": "10:00",
+   "platform": "TikTok",
+   "video": "Air Florida 90",
+   "title": "The Copilot Said It Wasn't Right. They Took Off Anyway. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-31T10:00:00-05:00",
+   "key": "air-florida-90"
+  },
+  {
+   "id": "2026-12-31-1000-instagram",
+   "day": "2026-12-31",
+   "slot": "10:00",
+   "platform": "Instagram",
+   "video": "Air Florida 90",
+   "title": "The Copilot Said It Wasn't Right. They Took Off Anyway. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-31T10:00:00-05:00",
+   "key": "air-florida-90"
+  },
+  {
+   "id": "2026-12-31-1300-youtube",
+   "day": "2026-12-31",
+   "slot": "13:00",
+   "platform": "YouTube",
+   "video": "Clemente's last flight",
+   "title": "They Were Warned: No One Had to Tell Clemente #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-31T13:00:00-05:00",
+   "key": "clemente-dc7"
+  },
+  {
+   "id": "2026-12-31-1300-tiktok",
+   "day": "2026-12-31",
+   "slot": "13:00",
+   "platform": "TikTok",
+   "video": "Clemente's last flight",
+   "title": "They Were Warned: No One Had to Tell Clemente #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-31T13:00:00-05:00",
+   "key": "clemente-dc7"
+  },
+  {
+   "id": "2026-12-31-1300-instagram",
+   "day": "2026-12-31",
+   "slot": "13:00",
+   "platform": "Instagram",
+   "video": "Clemente's last flight",
+   "title": "They Were Warned: No One Had to Tell Clemente #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2026-12-31T13:00:00-05:00",
+   "key": "clemente-dc7"
   }
  ],
  "retro": [
