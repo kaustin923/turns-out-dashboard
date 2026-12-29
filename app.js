@@ -3,11 +3,14 @@
 // public YouTube feeds (youtube.json, youtube-obh.json, youtube-kids.json and youtube-hitl.json on live-data, written by GitHub every 15 minutes).
 // Charts are plain SVG drawn here; every number and finding is worked out in the page. No AI anywhere.
 (() => {
-  const REPO = 'kaustin923/turns-out-dashboard', TARGET = 4, GOOD = 60;
+  const REPO = 'kaustin923/turns-out-dashboard', GOOD = 60;
   const PL = ['YouTube', 'TikTok', 'Instagram', 'Facebook'], PC = { YouTube: 'yt', TikTok: 'tt', Instagram: 'ig', Facebook: 'fb' };   // Facebook Pages joined on Dec 16
   const CHS = ['turnsout', 'obh', 'kids', 'hitl'], CC = { turnsout: 'to', obh: 'obh', kids: 'dih', hitl: 'hitl' }, NAMES = { turnsout: 'Turns Out', obh: 'The Sports Board', kids: "What If I Don't?", hitl: 'Human in the Loop' }, SHORT = { turnsout: 'Turns Out', obh: 'Sports Board', kids: 'What If', hitl: 'In the Loop' };
-  // every channel is on all four platforms (Human in the Loop joined on Dec 29) and posts four new videos a day (Kyle, Dec 16)
-  const PLS = {}, plOf = (c) => PLS[c] || PL, TGT = {}, target = (c) => TGT[c] ?? TARGET;
+  // every channel is on all four platforms (Human in the Loop joined on Dec 29)
+  // new videos a day, per channel and from which day on: four since Dec 16 (Kyle), Human in the Loop two from Dec 30. Before Dec 16 there was no
+  // target: a day then counts as the videos it had.
+  const PLS = {}, plOf = (c) => PLS[c] || PL, TARGETS = { all: [['2026-12-16', 4]], hitl: [['2026-12-16', 4], ['2026-12-30', 2]] };
+  const target = (c, day = dkey(Date.now())) => (TARGETS[c] || TARGETS.all).reduce((n, [from, x]) => (day >= from ? x : n), 0);
   const YTID = { turnsout: 'UCtmU7HMr2vINZPzE5QyMZ7A', obh: 'UCLbwaCjAvlOVcYvRpicZuLQ', kids: 'UCuUhv997_4jSoWG_B3H9Pdw', hitl: 'UCbziD63fhIYbRqRERNz9j7w' };
   const HANDLE = { turnsout: { YouTube: '@turnsoutminute', TikTok: '@turnsoutminute', Instagram: '@turnsoutminute', Facebook: 'Turns Out' },
     obh: { YouTube: '@okaybuthowstudio', TikTok: '@thesportsboardhq', Instagram: '@thesportsboardhq', Facebook: '@okaybuthowstudio' }, kids: { YouTube: '@whatifidontshow', TikTok: '@whatifidont64', Instagram: '@doihavetoshow', Facebook: '@doihavetoshow' },
@@ -110,6 +113,11 @@
     const ck = chan(c).checked || {}, g = +new Date(state.a.generatedAt);
     return [...PL.slice(1), 'YouTube Studio'].filter((p) => ck[p] && g - new Date(ck[p]) > (p === 'YouTube Studio' ? 150 : 60) * 60000).map((p) => `${p} as of ${tfmt(ck[p], { weekday: 'short', hour: 'numeric', minute: '2-digit' })}`).join(' · ');
   }
+  // the same for one platform: the accounts whose numbers there are older than the rest
+  function staleOn(p, cs) {
+    const g = +new Date(state.a.generatedAt);
+    return cs.map((c) => { const ck = chan(c).checked || {}, t = p === 'YouTube' ? ck['YouTube Studio'] : ck[p]; return t && g - new Date(t) > (p === 'YouTube' ? 150 : 60) * 60000 ? `${NAMES[c]}${p === 'YouTube' ? ' (Studio)' : ''} as of ${tfmt(t, { weekday: 'short', hour: 'numeric', minute: '2-digit' })}` : ''; }).filter(Boolean).join(' · ');
+  }
   function sched(ch) { return (chan(ch).schedule || []).map((r) => ({ ...r, ch })); }
   function slotsOf(rows) {   // group platform rows into slots: one per time and title
     const m = new Map();
@@ -124,7 +132,7 @@
     if (r.status === 'To be made' && late) return 'Missed';
     return r.status;
   }
-  const heldSlot = (s) => s.rows.every((r) => r.status === 'Held');   // a video kept back is not one of the day's posts
+  const heldSlot = (s) => s.rows.every((r) => r.status === 'Held' || r.status === 'Deleted');   // a video kept back or taken down is not one of the day's posts
   function postsToday(ch) {
     const t = dkey(Date.now()), posted = vids(ch).filter((v) => v.day === t).length;
     const cs = ch === 'all' ? CHS : [ch]; let planned = 0, open = 0;
@@ -134,8 +142,23 @@
       const st = s.rows.map(effStatus);
       if (st.every((x) => x === 'To be made' || x === 'Missed')) { if (st.includes('To be made')) open++; } else if (!st.every((x) => x === 'Missed')) planned++;
     }
-    // the target counts new videos only: a slot with no YouTube row is a repost or a late cross-post (a TikTok second chance, last night's video reaching the other platforms), not one of the day's four
-    return { posted, planned, open, target: cs.reduce((s, c) => s + Math.max(target(c), slotsOf(sched(c).filter((r) => r.day === t)).filter((sl) => !heldSlot(sl) && sl.rows.some((r) => r.platform === 'YouTube')).length), 0) };
+    return { posted, planned, open };
+  }
+  // how many videos one channel was to post on a day. The target counts new videos only: a slot with no YouTube row is a repost or a late cross-post (a TikTok
+  // second chance, last night's video reaching the other platforms). A day with more videos than its target counts as the videos it had.
+  function dayTarget(c, day) {
+    const slots = day === dkey(Date.now()) ? slotsOf(sched(c).filter((r) => r.day === day)).filter((s) => !heldSlot(s) && s.rows.some((r) => r.platform === 'YouTube')).length : 0;
+    return Math.max(target(c, day), slots, vids(c).filter((v) => v.day === day).length);
+  }
+  // videos posted against the target, over the days of a range: {posted, target, by: {channel: {posted, target}}}. A channel counts from its first video there.
+  function progress(cs, pls, r = state.an.r) {
+    const by = {}, t = dkey(Date.now()), out = { posted: 0, target: 0, by };
+    for (const c of cs) {
+      const vs = vids(c).filter((v) => pls.some((p) => v[p])), first = vs.reduce((m, v) => (v.day < m ? v.day : m), t), start = rangeStart(r), e = by[c] = { posted: vs.filter((v) => v.day >= start).length, target: 0 };
+      for (let k = first > start ? first : start; k <= t; k = addDays(k, 1)) e.target += dayTarget(c, k);
+      out.posted += e.posted; out.target += e.target;
+    }
+    return out;
   }
 
   // ---------- tooltip ----------
@@ -148,8 +171,28 @@
     tipEl.style.left = left + 'px'; tipEl.style.top = top + 'px';
   }
   const hideTip = () => tipEl.classList.remove('on');
-  document.addEventListener('pointermove', (e) => { const t = e.target.closest && e.target.closest('[data-tip]'); if (t) showTip(tips[+t.dataset.tip] || '', e.clientX, e.clientY); else if (!e.target.closest || !e.target.closest('.xhover')) hideTip(); });
-  document.addEventListener('pointerleave', hideTip); addEventListener('scroll', hideTip, { passive: true });
+  // a mouse shows the tip under the pointer; a keyboard and a finger show it beside the thing itself. A first tap on a link shows its tip, a second opens it.
+  let armed = null, firstTap = false, byTouch = false;   // byTouch: the last press was a finger, whose tap also moves the focus
+  function tipAt(t, extra = '') {
+    const html = tips[+t.dataset.tip]; if (!html) return hideTip();
+    const b = t.getBoundingClientRect(); showTip(html + extra, 0, 0);
+    const w = tipEl.offsetWidth, h = tipEl.offsetHeight, bar = $('#top').getBoundingClientRect().bottom, above = b.top - h - 8;
+    tipEl.style.left = Math.min(Math.max(8, b.left + b.width / 2 - w / 2), innerWidth - w - 8) + 'px';
+    tipEl.style.top = Math.max(8, above >= bar + 4 || b.bottom + 8 + h > innerHeight ? above : b.bottom + 8) + 'px';
+  }
+  const tipOf = (e) => e.target.closest && e.target.closest('[data-tip]');
+  document.addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; const t = tipOf(e); if (t) showTip(tips[+t.dataset.tip] || '', e.clientX, e.clientY); else if (!e.target.closest || !e.target.closest('.xhover')) hideTip(); });
+  document.addEventListener('pointerup', (e) => {
+    firstTap = false; if (e.pointerType !== 'touch') return;
+    const t = tipOf(e); if (!t) { armed = null; if (!e.target.closest || !e.target.closest('.xhover')) hideTip(); return; }
+    const a = t.closest('a[href]'), on = tipEl.classList.contains('on'); firstTap = !!a && !(armed === t && on); armed = t;
+    if (t instanceof SVGElement) showTip((tips[+t.dataset.tip] || '') + (a ? TAP : ''), e.clientX, e.clientY); else tipAt(t, a ? TAP : '');
+  });
+  const TAP = '<div class="tf">Tap again to open</div>';
+  document.addEventListener('click', (e) => { if (firstTap && tipOf(e)) { e.preventDefault(); firstTap = false; } }, true);
+  document.addEventListener('focusin', (e) => { const t = tipOf(e); if (t && t.matches(':focus-visible')) tipAt(t); });
+  document.addEventListener('pointerdown', (e) => { byTouch = e.pointerType === 'touch'; }, true); document.addEventListener('focusout', () => { if (!byTouch) hideTip(); }); document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
+  document.addEventListener('pointerleave', (e) => { if (e.pointerType !== 'touch') hideTip(); }); addEventListener('scroll', hideTip, { passive: true });
   const trow = (cls, name, val) => `<div class="row"><span class="dot ${cls}"></span>${esc(name)}<span class="v">${val}</span></div>`;
 
   // ---------- chart helpers (SVG, sized to the container so text never shrinks on a phone) ----------
@@ -383,57 +426,59 @@
 
   // ---------- Overview ----------
   const CHEV = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
-  const sub = (label, value, href, dot) => `<a class="ksub" href="${esc(href)}"><span class="kl">${dot ? `<span class="dot ${dot}"></span>` : ''}${label}</span><span class="kv">${value}</span>${CHEV}</a>`;
-  function kpis(ch) {
-    const r = state.an.r, all = r === 'all', cs = scopeChs(ch), pls = selPls(ch), start = rangeStart(r), note = all ? '' : RANGES[r].toLowerCase();
-    const V = gained('views', r, cs, pls), L = gained('likes', r, cs, pls), F = gained('followers', r, cs, pls), Fn = all ? F : gained('followers', 'all', cs, pls);
-    const vs = vids(ch).filter((v) => pls.some((p) => v[p])), inR = vs.filter((v) => v.day >= start), pt = postsToday(ch);
-    const lv = pls.filter((p) => L.by[p] != null).reduce((s, p) => s + (V.by[p] || 0), 0);   // views on the platforms that report likes
-    const today = (m) => signed(gained(m, 'today', cs, pls).total, 'today');
-    const plat = (G, tab, q) => pls.length > 1 ? pls.filter((p) => G.by[p] != null).map((p) => [p, signed(G.by[p]), link(tab, { ...q, p }, ch), PC[p]]) : [];
-    const first = all ? (vs.map((v) => v.day).sort()[0] || todayKey()) : start, days = Math.max(1, Math.round((new Date(todayKey() + 'T12:00') - new Date(first + 'T12:00')) / 864e5) + 1);
+  // the four numbers of a set of accounts on a set of platforms, for the range
+  function kpis(cs, pls) {
+    const r = state.an.r, ch = cs.length === 1 ? cs[0] : 'all', V = gained('views', r, cs, pls), L = gained('likes', r, cs, pls), F = gained('followers', 'all', cs, pls), pt = progress(cs, pls);
     return {
-      views: { label: 'Views', note, value: V.total, num: signed(V.total), href: link('analytics', { f: 'views' }, ch), subs: [
-        r !== 'today' && ['Today', today('views'), link('analytics', { r: 'today', f: 'views' }, ch)],
-        ...plat(V, 'analytics', { f: 'platforms' }),
-      ].filter(Boolean) },
-      likes: { label: 'Likes', note, value: L.total, num: signed(L.total), href: link('analytics', { f: 'likes' }, ch), subs: [
-        r !== 'today' && ['Today', today('likes'), link('analytics', { r: 'today', f: 'likes' }, ch)],
-        lv >= 50 && L.total != null && ['Per 1,000 views', (1000 * L.total / lv).toFixed(1), link('videos', { sort: 'likerate' }, ch)],
-        ...plat(L, 'videos', { sort: 'likes' }),
-      ].filter(Boolean) },
-      followers: { label: 'Followers', note: '', value: Fn.total, num: fmt(Fn.total), href: link('analytics', { f: 'followers' }, ch), subs: [
-        !all && r !== 'today' && [RANGES[r], signed(F.total), link('analytics', { f: 'followers' }, ch)],
-        ['Today', today('followers'), link('analytics', { r: 'today', f: 'followers' }, ch)],
-        V.total > 0 && F.total != null && ['Gained per 1,000 views', (1000 * F.total / V.total).toFixed(2), link('analytics', { f: 'followers' }, ch)],
-        ...(pls.length > 1 ? pls.filter((p) => Fn.by[p] != null).map((p) => [p, fmt(Fn.by[p]) + (all || !F.by[p] ? '' : ` (${signed(F.by[p])})`), link('analytics', { p, f: 'followers' }, ch), PC[p]]) : []),
-      ].filter(Boolean) },
-      videos: { label: 'Videos', note, value: inR.length, num: fmt(inR.length), href: link('videos', { sort: 'new' }, ch), subs: [
-        ['Posted today', `${pt.posted} of ${pt.target}`, link('soon', {}, ch)],
-        ['Per day', (inR.length / days).toFixed(1), link('analytics', { f: 'posts' }, ch)],
-        inR.length && V.total != null && ['Views per video', fmt(V.total / inR.length), link('analytics', { f: 'videos' }, ch)],
-      ].filter(Boolean), pt },
+      views: { label: 'Views', value: V.total, num: signed(V.total), href: link('analytics', { f: 'views' }, ch) },
+      likes: { label: 'Likes', value: L.total, num: signed(L.total), href: link('analytics', { f: 'likes' }, ch) },
+      followers: { label: 'Followers', value: F.total, num: fmt(F.total), href: link('analytics', { f: 'followers' }, ch) },
+      videos: { label: 'Videos', value: pt.posted, num: `${fmt(pt.posted)}/${fmt(pt.target)}`, href: link('videos', { sort: 'new' }, ch), pt },
     };
   }
-  const openKpi = {};   // channel -> the KPI its platform rows are showing (followers until one is picked)
+  // --- tooltips of the tiles and cards: what the number is, for whom and when, its parts, the exact total ---
+  const KPIS = ['views', 'likes', 'followers', 'videos'];
+  const allOf = (list, one, all) => (list.length === 1 ? one(list[0]) : all);
+  const scopeWord = (cs, pls) => `${allOf(cs, (c) => NAMES[c], 'All accounts')} · ${allOf(pls, (p) => p, 'all platforms')}`;
+  const cap = (t) => t[0].toUpperCase() + t.slice(1);
+  const kval = (id, cs, pls) => (id === 'videos' ? fmt(progress(cs, pls).posted) : id === 'followers' ? fmt(gained('followers', 'all', cs, pls).total) : signed(gained(id, state.an.r, cs, pls).total));
+  function kpiTip(id, cs, pls, by) {   // by: 'ch' lists the accounts, 'pl' the platforms; one of them alone is not listed
+    const r = state.an.r, x = kpis(cs, pls)[id], rows = by === 'ch' ? (cs.length > 1 ? cs.map((c) => [CC[c], NAMES[c], [c], pls]) : []) : (pls.length > 1 ? pls.map((p) => [PC[p], p, cs, [p]]) : []);
+    const head = `<b>${x.label}</b><div class="ts">${esc(scopeWord(cs, pls))}<br>${id === 'followers' ? 'Right now' : cap(rangeWord(r))}</div>`;
+    if (id === 'videos') {
+      const p = x.pt, today = r === 'today' && cs.reduce((s, c) => { const t = postsToday(c); return { planned: s.planned + t.planned, open: s.open + t.open }; }, { planned: 0, open: 0 });
+      return head + rows.map(([dot, name, c2, p2]) => { const q = progress(c2, p2); return trow(dot, name, `${fmt(q.posted)} of ${fmt(q.target)}`); }).join('') + `<div class="tt">${trow('', 'Posted', fmt(p.posted))}${trow('', 'Target', fmt(p.target))}${today ? trow('', 'Still planned today', fmt(today.planned)) : ''}</div>`
+        + (by === 'pl' && rows.length ? '<div class="tf">One video counts once on each platform</div>' : '');
+    }
+    const g = id === 'followers' && r !== 'all' ? trow('', `Gained ${rangeWord(r)}`, signed(gained('followers', r, cs, pls).total)) : '';
+    return head + rows.map(([dot, name, c2, p2]) => trow(dot, name, kval(id, c2, p2))).join('') + `<div class="tt">${trow('', rows.length ? 'Total' : x.label, x.num)}${g}</div>`;
+  }
+  function dashes(p, tip) {   // one dash a video while they fit; past that a fixed row, filled to the share posted
+    const one = p.target <= 24, n = one ? p.target : 12, on = one ? p.posted : p.target ? n * p.posted / p.target : 0;
+    return `<div class="dashes" role="img" aria-label="${p.posted} of ${p.target} videos posted" data-tip="${tipId(tip)}">${Array.from({ length: n }, (_, i) => { const f = Math.max(0, Math.min(1, on - i)); return `<i${f ? ` style="--f:${Math.round(f * 100)}%"` : ''}></i>`; }).join('')}</div>`;
+  }
+  const avatar = (c) => `<img src="avatars/${c}.png" alt="" width="20" height="20">`;
+  let openKpi = 'followers';   // the KPI every card's small row is showing (followers until one is picked)
   function renderOverview() {
-    const k = kpis(state.ch), r = state.an.r;
-    const meter = (p) => `<div class="meter" aria-hidden="true">${Array.from({ length: p.target }, (_, i) => `<i class="${i < p.posted ? 'on' : i < p.posted + p.planned ? 'plan' : ''}"></i>`).join('')}</div>`;
-    $('#ov-tiles').innerHTML = ['views', 'likes', 'followers', 'videos'].map((id) => { const x = k[id];
-      return `<div class="tile"><a class="kmain" href="${esc(x.href)}"><span class="label">${x.label}${x.note ? `<small> · ${x.note}</small>` : ''}</span><span class="num">${x.num}</span>${CHEV}</a>
-        ${id === 'videos' ? meter(x.pt) : ''}<div class="ksubs">${x.subs.map((s) => sub(...s)).join('')}</div></div>`; }).join('');
-    // channel cards: the same four numbers for the range; each is a switch for the platform rows below it (Kyle, 12-16: "why would it not put the likes instead of the followers. we don't need the dropdown")
-    $('#ov-channels').innerHTML = scopeChs().map((c) => {
-      const x = kpis(c), cc = chan(c), links = cc.links || LINKS[c], op = openKpi[c] || 'followers', inR = vids(c).filter((v) => v.day >= rangeStart(r));
-      const G = { views: gained('views', r, [c], plOf(c)), likes: gained('likes', r, [c], plOf(c)), followers: gained('followers', 'all', [c], plOf(c)) };
-      const byPl = (pl, full) => op === 'videos' ? fmt(inR.filter((v) => v[pl]).length) : op === 'followers' ? fmt(G.followers.by[pl]) : (full ? signed : sshort)(G[op].by[pl]);   // short on the card (25k), in full in the tooltip
-      const big = (id) => id === 'views' || id === 'likes' ? sshort(x[id].value) : short(x[id].value);
-      const mini = (id, smallTxt) => `<button type="button" class="kpi" data-ch="${c}" data-k="${id}" aria-pressed="${op === id}"><b>${big(id)}</b><span>${x[id].label.toLowerCase()}${smallTxt ? `<i class="kt"> · ${smallTxt}</i>` : ''}</span></button>`;
-      return `<section class="card chcard"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${esc(NAMES[c])}</h2></div>
-        <div class="kpis">${mini('views')}${mini('likes')}${mini('followers')}${mini('videos', `${x.videos.pt.posted}/${x.videos.pt.target} today`)}</div>
-        <div class="pchips">${plOf(c).map((pl) => `<a class="pchip ${PC[pl]}" href="${esc(safe((links || {})[pl]) || LINKS[c][pl])}" target="_blank" rel="noopener" title="${pl} ${esc(HANDLE[c][pl])}: ${byPl(pl, true)} ${op}"><span class="ico">${ICON[pl]}</span><b>${byPl(pl)}</b></a>`).join('')}</div>${stale(c) ? `<p class="asof">${esc(stale(c))}</p>` : ''}</section>`;
+    const r = state.an.r, by = state.an.by, cs = scopeChs(), pls = selPls(), k = kpis(cs, pls), op = openKpi, split = by === 'ch' ? (cs.length > 1 ? 'ch' : 'pl') : (pls.length > 1 ? 'pl' : 'ch');
+    $('#ov-tiles').innerHTML = KPIS.map((id) => { const x = k[id], tip = kpiTip(id, cs, pls, split);
+      return `<div class="tile"><a class="kmain" href="${esc(x.href)}" data-tip="${tipId(tip)}"><span class="label">${x.label}</span><span class="num">${x.num}</span>${CHEV}</a>${id === 'videos' ? dashes(x.pt, `<b>${fmt(x.pt.posted)} posted, ${fmt(x.pt.target - x.pt.posted)} to go</b><div class="ts">${esc(scopeWord(cs, pls))}<br>${cap(rangeWord(r))}</div><div class="tf">${x.pt.target <= 24 ? 'One dash is one video' : `The row is the target of ${fmt(x.pt.target)}; the filled part is posted`}</div>`) : ''}</div>`; }).join('');
+    // the cards: one an account with its platforms below, or one a platform with the accounts below. The four numbers are switches for the small row
+    // (Kyle, 12-16: "why would it not put the likes instead of the followers. we don't need the dropdown")
+    const cards = by === 'ch' ? cs.map((c) => ({ id: c, name: NAMES[c], dot: CC[c], cs: [c], pls, subs: plOf(c).map((p) => ({ c, p, off: !pls.includes(p) })), note: stale(c) }))
+      : pls.map((p) => ({ id: p, name: p, dot: PC[p], ico: true, cs, pls: [p], subs: CHS.filter((c) => plOf(c).includes(p)).map((c) => ({ c, p, off: !cs.includes(c) })), note: staleOn(p, cs) }));
+    $('#ov-channels').innerHTML = cards.map((d) => {
+      const x = kpis(d.cs, d.pls), pt = progress(d.cs, d.pls, 'today'), sb = by === 'ch' ? 'pl' : 'ch';
+      const mini = (id) => `<button type="button" class="kpi" data-ch="${d.id}" data-k="${id}" aria-pressed="${op === id}" data-tip="${tipId(kpiTip(id, d.cs, d.pls, sb))}"><b>${(id === 'views' || id === 'likes' ? sshort : short)(x[id].value)}</b><span>${x[id].label.toLowerCase()}${id === 'videos' ? `<i class="kt"> · ${pt.posted}/${pt.target} today</i>` : ''}</span></button>`;
+      const chip = ({ c, p, off }) => { const v = (id) => kval(id, [c], [p]), n = op === 'views' || op === 'likes' ? sshort(gained(op, r, [c], [p]).total) : v(op), url = safe(((chan(c).links || {})[p])) || LINKS[c][p];
+        const tip = `<b>${esc(by === 'ch' ? p : NAMES[c])}</b><div class="ts">${esc(by === 'ch' ? NAMES[c] : p)}${/^@/.test(HANDLE[c][p]) ? ' · ' + esc(HANDLE[c][p]) : ''}<br>${cap(rangeWord(r))}</div>${KPIS.map((id) => `<div class="${id === op ? 'hi' : ''}">${trow('', id === 'followers' ? 'Followers now' : cap(id), v(id))}</div>`).join('')}${off ? '<div class="tf">Outside the filter: not in the totals</div>' : ''}`;
+        return `<a class="pchip ${by === 'ch' ? PC[p] : 'acc'}${off ? ' off' : ''}" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(NAMES[c])} on ${p}: ${v(op)} ${op}" data-tip="${tipId(tip)}"><span class="ico">${by === 'ch' ? ICON[p] : avatar(c)}</span><b>${n}</b></a>`; };
+      const nameTip = `<b>${esc(d.name)}</b><div class="ts">${by === 'ch' ? `On ${d.subs.length} platforms` : `${d.subs.length} accounts`} · ${rangeWord(r)}</div>${KPIS.map((id) => trow('', id === 'followers' ? 'Followers now' : cap(id), kval(id, d.cs, d.pls))).join('')}`;
+      return `<section class="card chcard"><div class="chtop"><h2 class="chname" data-tip="${tipId(nameTip)}"><span class="dot ${d.dot}"></span>${d.ico ? `<span class="hico ${d.dot}">${ICON[d.id]}</span>` : ''}${esc(d.name)}</h2></div>
+        <div class="kpis">${KPIS.map(mini).join('')}</div>
+        <div class="pchips">${d.subs.map(chip).join('')}</div>${d.note ? `<p class="asof">${esc(d.note)}</p>` : ''}</section>`;
     }).join('');
-    $('#ov-channels').className = state.ch === 'all' ? 'grid-3 four' : 'grid-2';
+    $('#ov-channels').className = cards.length > 1 ? 'grid-3 four' : 'grid-2';
     topVideos(); growth(); platformSplit(); spotlight();
   }
 
@@ -461,7 +506,7 @@
 
   // views gained per day (per hour today), stacked by channel, or by platform when one channel is picked
   function growth() {
-    const r = state.an.r, cs = scopeChs(), pls = selPls(), rows = periods('views', r, 'day', cs, pls), byCh = eff('growth', cs, pls) === 'ch';
+    const r = state.an.r, cs = scopeChs(), pls = selPls(), rows = periods('views', r, 'day', cs, pls), byCh = eff(cs, pls) === 'ch';
     const parts = byCh ? cs.map((c) => [CC[c], c, NAMES[c]]) : pls.map((p) => [PC[p], p]);
     $('#ov-growth-title').textContent = r === 'today' ? 'Views by hour' : 'Views by day';
     $('#ov-growth-head').innerHTML = `<b>${signed(rows.reduce((s, x) => s + x.total, 0))}</b>views`;
@@ -470,17 +515,17 @@
   }
 
   function platformSplit() {   // one row an account with its platforms as the segments, or one row a platform with the accounts
-    const r = state.an.r, cs = scopeChs(), byCh = cs.length < 2 || state.sp.split !== 'pl';
+    const r = state.an.r, cs = scopeChs(), sel = selPls(), byCh = cs.length < 2 || (sel.length > 1 && state.an.by !== 'pl');
     $('#ov-split-title').textContent = byCh ? 'Views by account' : 'Views by platform';
-    legend($('#ov-split-legend'), byCh ? plsFor().map((p) => [PC[p], p]) : cs.map((c) => [CC[c], NAMES[c]]));
+    legend($('#ov-split-legend'), byCh ? sel.map((p) => [PC[p], p]) : cs.map((c) => [CC[c], NAMES[c]]));
     const row = (dot, name, items) => { const tot = items.reduce((s, x) => s + x.v, 0);
       if (!tot) return `<div class="splitrow"><div class="head"><span><span class="dot ${dot}"></span>${name}</span></div><p class="empty">No views in this range.</p></div>`;
       return `<div class="splitrow"><div class="head"><span><span class="dot ${dot}"></span>${name}</span><span>${signed(tot)}</span></div>
         <div class="split">${items.filter((x) => x.v).map((x) => `<span class="${x.cls}" style="width:${100 * x.v / tot}%" data-tip="${tipId(`<b>${name}</b>${trow(x.cls, x.name, fmt(x.v) + ` (${Math.round(100 * x.v / tot)}%)`)}`)}"></span>`).join('')}</div>
         <div class="splitlab">${items.map((x) => `<a href="${esc(x.href)}"><span class="dot ${x.cls}"></span>${x.name} ${fmt(x.v)} · ${Math.round(100 * x.v / tot)}%</a>`).join('')}</div></div>`; };
     $('#ov-split').innerHTML = byCh
-      ? cs.map((c) => { const pls = plOf(c), G = gained('views', r, [c], pls); return row(CC[c], NAMES[c], pls.map((p) => ({ cls: PC[p], name: p, v: Math.max(0, G.by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) }))); }).join('')
-      : plsFor().map((p) => row(PC[p], p, cs.filter((c) => plOf(c).includes(p)).map((c) => ({ cls: CC[c], name: NAMES[c], v: Math.max(0, gained('views', r, [c], [p]).by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) })))).join('');
+      ? cs.map((c) => { const pls = sel.filter((p) => plOf(c).includes(p)), G = gained('views', r, [c], pls); return row(CC[c], NAMES[c], pls.map((p) => ({ cls: PC[p], name: p, v: Math.max(0, G.by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) }))); }).join('')
+      : sel.map((p) => row(PC[p], p, cs.filter((c) => plOf(c).includes(p)).map((c) => ({ cls: CC[c], name: NAMES[c], v: Math.max(0, gained('views', r, [c], [p]).by[p] || 0), href: link('analytics', { p, f: 'platforms' }, c) })))).join('');
   }
 
   // ---------- sortable tables ----------
@@ -581,9 +626,8 @@
   function renderAnalytics() {
     const q = state.an, r = q.r, all = r === 'all', cs = scopeChs(), pls = selPls(), parts = pls.map((p) => [PC[p], p]), start = rangeStart(r);
     const vs = vids().filter((v) => pls.some((p) => v[p])), org = vs.filter((v) => !v.paid), per = r === 'today' ? 'by hour' : q.g === 'week' ? 'by week' : 'by day';
-    const cparts0 = cs.map((c) => [CC[c], c, NAMES[c]]), vch = q.g !== 'video' && eff('views', cs, pls) === 'ch', lch = q.g !== 'video' && eff('likes', cs, pls) === 'ch', fch = eff('followers', cs, pls) === 'ch';
+    const cparts0 = cs.map((c) => [CC[c], c, NAMES[c]]), vch = q.g !== 'video' && eff(cs, pls) === 'ch', lch = q.g !== 'video' && eff(cs, pls) === 'ch', fch = eff(cs, pls) === 'ch';
     legend($('#an-card-views .legend'), (vch ? cparts0 : parts).map(([cls, k, name]) => [cls, name || k])); legend($('#an-card-likes .legend'), (lch ? cparts0 : parts).map(([cls, k, name]) => [cls, name || k]));
-    if (q.g === 'video') $$('#an-card-views .splitseg, #an-card-likes .splitseg').forEach((e) => { e.hidden = true; });   // by video the bars are always split by platform
     const head = (id, title, n, unit) => { $(`#an-${id}-title`).textContent = title; $(`#an-${id}-head`).innerHTML = `<b>${n}</b>${unit}`; };
     // --- views and likes ---
     if (q.g === 'video') {
@@ -636,9 +680,13 @@
     legend($('#an-followers-legend'), fch ? cs.map((c) => [CC[c], NAMES[c], true]) : pls.map((p) => [PC[p], p, true]));
     // --- every video, the platforms, then the sections ---
     state.tvs = vs; videoTable();
-    const prow = (name, dot, c2, foot) => { const V = gained('views', r, c2, pls), L = gained('likes', r, c2, pls), Fo = gained('followers', 'all', c2, pls), Fg = gained('followers', r, c2, pls), n = vs.filter((v) => c2.includes(v.channel) && v.day >= start).length;
-      return `<tr><td class="t">${dot ? `<span class="dot ${dot}"></span> ` : ''}${name}</td>${pls.map((p) => `<td class="n">${signed(V.by[p])}<small>${V.total > 0 && V.by[p] != null ? Math.round(100 * V.by[p] / V.total) + '%' : ''}</small></td>`).join('')}<td class="n"><b>${signed(V.total)}</b></td><td class="n">${signed(L.total)}</td><td class="n">${fmt(Fo.total)}${all || !Fg.total ? '' : `<small>${signed(Fg.total)}</small>`}</td><td class="n">${V.total > 0 && Fg.total != null ? (1000 * Fg.total / V.total).toFixed(2) : '–'}</td><td class="n">${n}</td><td class="n">${n && V.total != null ? fmt(V.total / n) : '–'}</td></tr>`; };
-    $('#an-plat').innerHTML = `<table class="dt"><thead><tr><th>Channel</th>${pls.map((p) => `<th class="n" data-c="${p}"><span class="dot ${PC[p]}"></span> ${p}</th>`).join('')}<th class="n">Views</th><th class="n">Likes</th><th class="n">Followers</th><th class="n">Followers / 1k views</th><th class="n">Videos</th><th class="n">Views / video</th></tr></thead><tbody>${cs.map((c) => prow(NAMES[c], CC[c], [c])).join('')}</tbody>${cs.length > 1 ? `<tfoot>${prow('All channels', '', cs)}</tfoot>` : ''}</table>`;
+    // one row an account with a column a platform, or the other way round; a single column would only repeat the total
+    const rowPl = q.by === 'pl', cols = rowPl ? cs.map((c) => ({ k: c, cls: CC[c], name: SHORT[c], cs: [c] })) : pls.map((p) => ({ k: p, cls: PC[p], name: p, pls: [p] })), shown = cols.length > 1 ? cols : [];
+    const prow = (name, dot, c2, p2) => { const V = gained('views', r, c2, p2), L = gained('likes', r, c2, p2), Fo = gained('followers', 'all', c2, p2), Fg = gained('followers', r, c2, p2), n = vs.filter((v) => c2.includes(v.channel) && p2.some((p) => v[p]) && v.day >= start).length;
+      return `<tr><td class="t">${dot ? `<span class="dot ${dot}"></span> ` : ''}${name}</td>${shown.map((c) => { const x = gained('views', r, c.cs || c2, c.pls || p2).total; return `<td class="n">${signed(x)}<small>${V.total > 0 && x != null ? Math.round(100 * x / V.total) + '%' : ''}</small></td>`; }).join('')}<td class="n"><b>${signed(V.total)}</b></td><td class="n">${signed(L.total)}</td><td class="n">${fmt(Fo.total)}${all || !Fg.total ? '' : `<small>${signed(Fg.total)}</small>`}</td><td class="n">${V.total > 0 && Fg.total != null ? (1000 * Fg.total / V.total).toFixed(2) : '–'}</td><td class="n">${n}</td><td class="n">${n && V.total != null ? fmt(V.total / n) : '–'}</td></tr>`; };
+    const prows = rowPl ? pls.map((p) => prow(p, PC[p], cs, [p])) : cs.map((c) => prow(NAMES[c], CC[c], [c], pls));
+    $('#an-plat-title').textContent = rowPl ? 'By platform' : 'By account';
+    $('#an-plat').innerHTML = `<table class="dt"><thead><tr><th data-c="name">${rowPl ? 'Platform' : 'Account'}</th>${shown.map((c) => `<th class="n" data-c="${c.k}"><span class="dot ${c.cls}"></span> ${c.name}</th>`).join('')}<th class="n">Views</th><th class="n">Likes</th><th class="n">Followers</th><th class="n">Followers / 1k views</th><th class="n">Videos</th><th class="n">Views / video</th></tr></thead><tbody>${prows.join('')}</tbody>${prows.length > 1 ? `<tfoot>${prow(rowPl ? 'All platforms' : 'All accounts', '', cs, pls)}</tfoot>` : ''}</table>`;
     sections(q, vs, org);
     // a drill-down asked for one chart: open its section if it has one, bring it into view and mark it for a moment
     if (state.focus) { const f = state.focus; state.focus = null; const el = $(`#an-card-${f}`) || $(`#an-sec-${f}`); if (el) { if (el.tagName === 'DETAILS') el.open = true; requestAnimationFrame(() => { el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }); } }
@@ -840,7 +888,7 @@
   const openInfo = new Set();   // the info panels left open: "t|YouTube" under the table, "<channel>|<platform>" in a card
   function renderMoney() {
     const cs = scopeChs(), pcols = selPls(), cells = [], both = cs.length > 1 && pcols.length > 1;
-    const group = both ? (state.sp.money === 'pl' ? 'pl' : 'ch') : pcols.length < 2 && cs.length > 1 ? 'pl' : 'ch';   // one card an account, or one card a platform
+    const group = both ? state.an.by : pcols.length < 2 && cs.length > 1 ? 'pl' : 'ch';   // one card an account, or one card a platform
     const ibtn = (key, pl) => `<button type="button" class="ibtn" data-info="${key}" aria-expanded="${openInfo.has(key)}" aria-label="How ${pl} pays" title="How ${pl} pays">${IBTN}</button>`;
     const info = (key, pl, title) => openInfo.has(key) ? `<dl class="minfo">${title ? `<dt class="h"><span class="dot ${PC[pl]}"></span> ${pl}</dt><dd class="h"></dd>` : ''}${MINFO[pl].map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : '';
     // the table: one row an account, one column a platform, each cell the platform's first open program. An account's name narrows the tab to it.
@@ -852,7 +900,6 @@
     }).join('')}</tr>`).join('')}</tbody></table>${pcols.map((pl) => info('t|' + pl, pl, true)).join('')}<p class="malso">Rules read ${esc(tfmt(MONEY_READ + 'T12:00', { month: 'short', day: 'numeric', year: 'numeric' }))}. Platforms count only qualified views, so a views bar is an upper bound.</p>`;
     const best = cells.filter((x) => x.g.done != null).sort((a, b) => b.g.done - a.g.done)[0];
     $('#mn-head').innerHTML = best ? `<b>${pct(best.g.done)}</b>closest: ${NAMES[best.c]} on ${best.pl}` : '';
-    $('#mn-tool').hidden = !both;
     // a program: what it pays, what has to be true (each line ticked when it is), and what to do once it all is
     const progs = (c, pl) => MONEY[pl].map((g0) => { const g = moneyProg(c, pl, g0), n = g.reqs.filter((q) => !q.or).length;
       return `<div class="mprog${g.met ? ' met' : ''}"><div class="mprog-head"><a href="${esc(g.src)}" target="_blank" rel="noopener" title="Open the platform's page">${esc(g.name)}${g.invite ? '<span class="tag">Invite only</span>' : ''}${g.official === false ? '<span class="tag" title="The platform&#39;s own page did not load; this figure is from third-party pages">Unofficial figure</span>' : ''}</a><b>${g.invite ? '' : g.met ? TICK + 'Ready to apply' : pct(g.done)}</b></div><p class="mpays">${esc(g.pays)}</p>
@@ -870,17 +917,11 @@
   }
   $('#tab-money').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-info]'); if (!b) return; const k = b.dataset.info; if (openInfo.has(k)) openInfo.delete(k); else openInfo.add(k); renderMoney(); sortTables(); const again = $(`#tab-money button[data-info="${k}"]`); if (again) again.focus(); });
 
-  // ---------- the Account / Platform switch on a chart ----------
-  // each chart remembers its own split. The switch shows only while both would draw more than one series; with one account in
-  // scope a chart falls to platforms, and with one platform picked it falls to accounts.
-  const SPLITS = { ch: 'Account', pl: 'Platform' }, SP0 = { growth: 'ch', split: 'ch', views: 'pl', likes: 'pl', followers: 'pl', money: 'ch' };
-  const eff = (id, cs = scopeChs(), pls = selPls()) => { const s = state.sp[id] === 'pl' ? 'pl' : 'ch'; return s === 'ch' && cs.length < 2 && pls.length > 1 ? 'pl' : s === 'pl' && pls.length < 2 && cs.length > 1 ? 'ch' : s; };
-  function splitSegs() {
-    const both = scopeChs().length > 1 && selPls().length > 1;
-    $$('.splitseg').forEach((el) => { const id = el.dataset.chart, cur = eff(id); el.hidden = !both;
-      el.innerHTML = both ? `<div class="seg mini" role="group" aria-label="Split by">${Object.entries(SPLITS).map(([k, l]) => `<button type="button" data-split="${id}" data-v="${k}" aria-pressed="${k === cur}">${l}</button>`).join('')}</div>` : ''; });
-  }
-  document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-split]'); if (!b) return; const id = b.dataset.split; state.sp[id] = b.dataset.v; try { localStorage.setItem('deskSp', JSON.stringify(state.sp)); } catch (e2) { /* no storage */ } draw(); const again = $(`button[data-split="${id}"][data-v="${b.dataset.v}"]`); if (again) again.focus(); });
+  // ---------- the Account / Platform switch in the filter bar ----------
+  // one switch for every card and chart (Kyle, 12-29). A chart that would draw a single series falls to the other split: one account is
+  // drawn by its platforms, one platform by the accounts.
+  const SPLITS = { ch: 'Account', pl: 'Platform' };
+  const eff = (cs = scopeChs(), pls = selPls()) => { const s = state.an.by; return s === 'ch' && cs.length < 2 && pls.length > 1 ? 'pl' : s === 'pl' && pls.length < 2 && cs.length > 1 ? 'ch' : s; };
 
   // ---------- Coming soon ----------
   function renderSoon() {
@@ -894,7 +935,7 @@
     };
     $('#soon-cols').innerHTML = cs.map((c) => {
       const sl = slotsOf(sched(c)), later = sl.filter((s) => s.day > tm);
-      const day = (k) => { const x = sl.filter((s) => s.day === k); return `<div class="daycol"><h3>${dayName(k)}<small>${esc(tfmt(k + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))} · ${(() => { const live = x.filter((s) => !heldSlot(s)), n = live.filter((s) => !s.rows.every((r) => r.status === 'To be made')).length, of = Math.max(target(c), live.length); return `${n} of ${of} slot${of === 1 ? '' : 's'} filled`; })()}</small></h3>${x.length ? `<ol class="slots">${x.map(slotHtml).join('')}</ol>` : '<p class="empty">Nothing scheduled.</p>'}</div>`; };
+      const day = (k) => { const x = sl.filter((s) => s.day === k); return `<div class="daycol"><h3>${dayName(k)}<small>${esc(tfmt(k + 'T12:00', { weekday: 'short', month: 'short', day: 'numeric' }))} · ${(() => { const live = x.filter((s) => !heldSlot(s)), n = live.filter((s) => !s.rows.every((r) => r.status === 'To be made')).length, of = Math.max(target(c, k), live.length); return `${n} of ${of} slot${of === 1 ? '' : 's'} filled`; })()}</small></h3>${x.length ? `<ol class="slots">${x.map(slotHtml).join('')}</ol>` : '<p class="empty">Nothing scheduled.</p>'}</div>`; };
       const ld = [...new Set(later.map((s) => s.day))];
       return `<section class="card chcard ${CC[c]}"><div class="chtop"><h2 class="chname"><span class="dot ${CC[c]}"></span>${NAMES[c]}</h2></div><div class="days">${day(t)}${day(tm)}
         ${ld.length ? `<details class="tv"><summary>Later: ${later.filter((s) => !s.rows.every((r) => r.status === 'To be made')).length} videos planned, ${later.filter((s) => s.rows.every((r) => r.status === 'To be made')).length} open slots</summary><div class="days" style="margin-top:12px">${ld.map((k) => `<div class="daycol"><h3>${esc(tfmt(k + 'T12:00', { weekday: 'long', month: 'short', day: 'numeric' }))}</h3><ol class="slots">${later.filter((s) => s.day === k).map(slotHtml).join('')}</ol></div>`).join('')}</div></details>` : ''}</div></section>`;
@@ -923,11 +964,11 @@
   // #video/<channel>/<key> for one video. Drill-down links push a new address, so the back button returns; changing a filter
   // replaces it. The analytics and video-list options are also remembered in this browser.
   const RENDER = { overview: renderOverview, videos: renderVideos, analytics: renderAnalytics, money: renderMoney, soon: renderSoon, links: renderLinks, video: renderVideo };
-  const AN0 = { r: 'all', g: 'day', p: 'all', o: [] }, VQ0 = { sort: 'new', lay: 'grid' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 };   // the tabs the range and platform apply to
+  const AN0 = { r: 'all', g: 'day', p: 'all', by: 'ch', o: [] }, VQ0 = { sort: 'new', lay: 'grid' }, FILTERED = { overview: 1, videos: 1, analytics: 1 }, PLAT = { ...FILTERED, money: 1 }, SPLIT = { overview: 1, analytics: 1, money: 1 };   // the tabs the range, the platform and the Account / Platform switch apply to
   const load = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return { ...d }; } };
   const saveAn = () => { try { localStorage.setItem('deskAn', JSON.stringify(state.an)); localStorage.setItem('deskVq', JSON.stringify(state.vq)); } catch (e) { /* no storage */ } };
-  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0); delete state.vq.view; state.sp = load('deskSp', SP0);
-  if (!RANGES[state.an.r]) state.an.r = 'all'; if (!GROUPS[state.an.g]) state.an.g = 'day'; if (state.an.p !== 'all' && !PL.includes(state.an.p)) state.an.p = 'all';
+  state.an = load('deskAn', AN0); state.vq = load('deskVq', VQ0); delete state.vq.view;
+  if (!RANGES[state.an.r]) state.an.r = 'all'; if (!GROUPS[state.an.g]) state.an.g = 'day'; if (state.an.p !== 'all' && !PL.includes(state.an.p)) state.an.p = 'all'; if (!SPLITS[state.an.by]) state.an.by = 'ch';
   state.an.o = (Array.isArray(state.an.o) ? state.an.o : []).filter((x) => SECTIONS.includes(x));
   function parseHash() {
     const raw = location.hash.slice(1), qi = raw.indexOf('?'), path = qi < 0 ? raw : raw.slice(0, qi), qs = qi < 0 ? null : raw.slice(qi + 1);
@@ -943,7 +984,7 @@
     state.tab = p.tab; if (p.ch === 'all' || CHS.includes(p.ch)) state.ch = p.ch;
     if (p.tab === 'video') state.vid = p.vid;
     const q = p.q;
-    if (q) { if (RANGES[q.r]) state.an.r = q.r; if (q.p === 'all' || PL.includes(q.p)) state.an.p = q.p; }
+    if (q) { if (RANGES[q.r]) state.an.r = q.r; if (q.p === 'all' || PL.includes(q.p)) state.an.p = q.p; if (SPLITS[q.by]) state.an.by = q.by; }
     if (p.tab === 'analytics' && q) { if (GROUPS[q.g]) state.an.g = q.g; if (q.o != null) state.an.o = q.o.split(',').filter((x) => SECTIONS.includes(x)); state.focus = q.f || null; if (state.focus && SECTIONS.includes(state.focus) && !state.an.o.includes(state.focus)) state.an.o.push(state.focus); }
     if (p.tab === 'videos' && q && VSORT[q.sort]) state.vq.sort = q.sort;
     saveAn();
@@ -951,7 +992,7 @@
   function canonical() {
     if (state.tab === 'video') return '#video/' + state.vid.split('/').map(encodeURIComponent).join('/');
     const base = '#' + state.tab + (state.ch === 'all' ? '' : '/' + state.ch), x = {};
-    if (FILTERED[state.tab] && state.an.r !== 'all') x.r = state.an.r; if (PLAT[state.tab] && state.an.p !== 'all') x.p = state.an.p;
+    if (FILTERED[state.tab] && state.an.r !== 'all') x.r = state.an.r; if (PLAT[state.tab] && state.an.p !== 'all') x.p = state.an.p; if (SPLIT[state.tab] && state.an.by === 'pl') x.by = 'pl';
     if (state.tab === 'analytics') { if (state.an.g !== 'day') x.g = state.an.g; if (state.an.o.length) x.o = state.an.o.join(','); }
     if (state.tab === 'videos' && state.vq.sort !== 'new') x.sort = state.vq.sort;
     return base + (Object.keys(x).length ? '?' + qstr(x) : '');
@@ -960,13 +1001,16 @@
   let fopen = innerWidth >= 760; try { const f = localStorage.getItem('deskF'); if (f != null) fopen = f === '1'; } catch (e) { /* no storage */ }
   function filters() {
     const seg = (name, opts, cur, aria) => `<div class="seg" role="group" aria-label="${aria}">${opts.map(([k, l, dot]) => `<button type="button" data-f="${name}" data-v="${k}" aria-pressed="${k === cur}">${dot ? `<span class="dot ${dot}"></span>` : ''}${l}</button>`).join('')}</div>`;
-    const f = FILTERED[state.tab], an = state.tab === 'analytics', wide = innerWidth >= 1280 && !an, phone = innerWidth < 640;   // platform names in full only where the whole bar still fits on one line
+    const f = FILTERED[state.tab], an = state.tab === 'analytics', sw = SPLIT[state.tab], wide = innerWidth >= 1280 && !sw, phone = innerWidth < 640;   // platform names in full only where the whole bar still fits on one line
     const RS = { today: 'Today', '7d': '7d', '30d': '30d', all: 'All time' }, GS = { day: 'Day', week: 'Week', video: 'Video' }, CS = innerWidth < 1100 || state.tab === 'analytics' ? { ...SHORT, obh: 'Sports', hitl: 'Loop' } : SHORT;
-    $('#fbody').innerHTML = (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
+    $('#fbody').innerHTML = (sw ? seg('by', Object.entries(SPLITS), state.an.by, 'Cards and charts by') : '') + (state.tab === 'video' ? '' : seg('ch', [['all', 'All'], ...CHS.map((c) => [c, CS[c], CC[c]])], state.ch, 'Channel'))
       + (f ? seg('r', Object.entries(RS), state.an.r, 'Time range') : '') + (PLAT[state.tab] ? seg('p', [['all', 'All'], ...PL.map((p) => [p, wide ? p : ABBR[p], PC[p]])], state.an.p, 'Platform') : '')
       + (an ? seg('g', Object.entries(GS).filter(([k]) => k !== 'week' || (state.an.r !== '7d' && state.an.r !== 'today')), state.an.g, 'Group by') : '');
-    $('#fsum').textContent = [state.ch === 'all' ? 'All channels' : (innerWidth < 560 ? SHORT : NAMES)[state.ch], ...(f ? [RANGES[state.an.r]] : []), ...(PLAT[state.tab] ? [state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
+    $('#fsum').textContent = [...(sw ? ['By ' + SPLITS[state.an.by].toLowerCase()] : []), state.ch === 'all' ? 'All channels' : (innerWidth < 560 ? SHORT : NAMES)[state.ch], ...(f ? [RANGES[state.an.r]] : []), ...(PLAT[state.tab] ? [state.an.p === 'all' ? 'All platforms' : state.an.p] : []), ...(an ? [GROUPS[state.an.g]] : [])].join(' · ');
     $('#fsum').hidden = fopen; $('#top').classList.toggle('collapsed', !fopen); $('#ftog').setAttribute('aria-expanded', String(fopen)); $('#ftog').hidden = state.tab === 'video';
+    // one line at every width from a half-screen window up: tighter buttons first, then no colour dots, then smaller type
+    const bar = $('.fbar'), fb = $('#fbody'); bar.classList.remove('t1', 't2', 't3');
+    if (!phone && fopen && fb.firstElementChild) for (const t of ['t1', 't2', 't3']) { if (fb.offsetHeight <= fb.firstElementChild.offsetHeight + 4) break; bar.classList.add(t); }
     document.documentElement.style.setProperty('--top-h', $('#top').offsetHeight + 'px');
   }
   $('#fbody').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button[data-f]'); if (!b) return; if (b.dataset.f === 'ch') state.ch = b.dataset.v; else state.an[b.dataset.f] = b.dataset.v; saveAn(); apply(); });
@@ -986,7 +1030,7 @@
     try { localStorage.setItem('desk', JSON.stringify({ tab: state.tab === 'video' ? 'videos' : state.tab, ch: state.ch })); } catch (e) { /* no storage */ }
     draw();
   }
-  function draw() { if (!state.a) return; tips = []; hideTip(); try { splitSegs(); RENDER[state.tab](); sortTables(); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
+  function draw() { if (!state.a) return; tips = []; hideTip(); try { RENDER[state.tab](); sortTables(); } catch (e) { console.error(e); $('#feedback').hidden = false; $('#feedback').textContent = 'Part of this tab could not be drawn: ' + e.message; } }
   let depth = 0;   // in-page steps taken, so Back can use the browser's history
   addEventListener('hashchange', () => { const p = parseHash(); if (!p) return; depth++; const moved = p.tab !== state.tab || p.tab === 'video' || (p.q && p.q.f); take(p); apply(); if (moved && !state.focus) scrollTo(0, 0); });
   document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-back]'); if (b && depth > 0) { e.preventDefault(); history.back(); } });
@@ -996,7 +1040,7 @@
 
   // an open tab or an installed copy of the page keeps running the code it loaded: on 12-16 Kyle's showed a two-day-old layout with fresh numbers.
   // Every refresh now asks the server which app.js the page should be running and reloads once if it is not this one.
-  const BUILD = 38;
+  const BUILD = 39;
   async function newerBuild() {
     try { const r = await fetch('index.html?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return false; const m = /app\.js\?v=(\d+)/.exec(await r.text()); return !!m && +m[1] !== BUILD; } catch { return false; }
   }
@@ -1021,7 +1065,7 @@
     } else { fb.hidden = false; fb.textContent = 'Could not reach GitHub. Check the connection and press Refresh again.'; if (!state.a) $$('[data-panel]:not([hidden]) .chart, #ov-tiles').forEach((e) => { e.innerHTML = '<p class="empty">No data yet.</p>'; }); }
     btn.disabled = false; lab.textContent = state.a ? ago(state.a.feedCheckedAt && new Date(state.a.feedCheckedAt) > new Date(state.a.generatedAt) ? state.a.feedCheckedAt : state.a.generatedAt) : 'Refresh';   // the button says how old the numbers are
   }
-  $('#ov-channels').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button.kpi'); if (!b) return; const c = b.dataset.ch, k = b.dataset.k; CHS.forEach((x) => { openKpi[x] = k; });   /* one pick switches every channel's card (Kyle, 12-16) */ renderOverview(); sortTables(); const again = $(`#ov-channels button.kpi[data-ch="${c}"][data-k="${k}"]`); if (again) again.focus(); });
+  $('#ov-channels').addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button.kpi'); if (!b) return; const c = b.dataset.ch, k = b.dataset.k; openKpi = k;   /* one pick switches every card (Kyle, 12-16) */ renderOverview(); sortTables(); const again = $(`#ov-channels button.kpi[data-ch="${c}"][data-k="${k}"]`); if (again) again.focus({ preventScroll: true }); });
   $('#refresh').addEventListener('click', () => refresh(true));
   const p0 = parseHash(); if (p0) take(p0);
   apply(); refresh(false);

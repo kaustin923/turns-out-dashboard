@@ -691,3 +691,35 @@ table.vt th { position: sticky; top: 0; }
 /* four channels (12-29): four cards in a row when there is room, two by two at his half-screen width */
 @media (min-width: 921px) { .grid-3.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1320px) { #ov-channels.grid-3.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } .grid-3.four .chcard .kpi { padding: 7px 5px; } .grid-3.four .chcard .kpi b { font-size: 16px; } .grid-3.four .chcard .kpi span { font-size: 11px; } }
+
+/* build 39 (Kyle, 12-29): headline tiles are one number each; the dashes under Videos; one Account / Platform switch for the page; tooltips */
+.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tile { padding: 14px 16px 12px; }
+.kmain { margin: -6px -8px; }
+.dashes { display: flex; gap: 3px; padding: 8px 0 0; }
+.dashes i { flex: 1; height: 5px; border-radius: 2px; background: linear-gradient(90deg, var(--fg) var(--f, 0%), color-mix(in srgb, var(--fg) 14%, transparent) 0); }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tiles .tile { padding: 12px; } }
+.chname { cursor: default; }
+.chname .hico { width: 22px; height: 22px; border-radius: 6px; display: inline-grid; place-items: center; flex: none; color: #fff; }
+.chname .hico svg { width: 14px; height: 14px; fill: currentColor; }
+.hico.yt { background: var(--yt); } .hico.tt { background: var(--tt); } .hico.ig { background: var(--ig); } .hico.fb { background: var(--fb); }
+.pchip .ico img { width: 100%; height: 100%; border-radius: inherit; display: block; box-shadow: 0 0 0 1px var(--line); }
+.pchips .pchip.off { opacity: .4; }
+.tip { max-width: min(300px, calc(100vw - 16px)); padding: 10px 12px; }
+.tip > b { font-size: 13.5px; }
+.tip .ts { color: var(--muted); margin-bottom: 6px; }
+.tip .tt { border-top: 1px solid var(--line); margin-top: 5px; padding-top: 5px; }
+.tip .tf { color: var(--muted); font-size: 11.5px; margin-top: 6px; }
+.tip .row { min-width: 170px; }
+.tip .row .dot { flex: none; } .tip .row .dot[class="dot "] { display: none; }
+.tip .hi .row { font-weight: 700; } .tip .hi .row .v { font-weight: 700; }
+/* the filter bar tightens in steps until it fits one line (filters() in app.js) */
+.fbar.t1 .seg button { padding: 5px 7px; } .fbar.t1 .fbody { gap: 6px; }
+.fbar.t2 .seg .dot { display: none; }
+.fbar.t3 .seg button { padding: 5px 5px; font-size: 12px; } .fbar.t3 .fbody { gap: 4px; }
+.kmain, .kpi, .pchip { -webkit-tap-highlight-color: transparent; }
+#tab-overview .card-head:has(> .headnum) { flex-wrap: nowrap; }
+.fsum { flex: 0 1 auto; }
+@media (max-width: 640px) { .fsum { flex: 1 1 0; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tip { background: #2b2823; border-color: #4a453c; box-shadow: 0 8px 28px rgb(0 0 0 / 60%); } }
+:root[data-theme="dark"] .tip { background: #2b2823; border-color: #4a453c; box-shadow: 0 8px 28px rgb(0 0 0 / 60%); }
