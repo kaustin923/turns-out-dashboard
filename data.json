@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:48:23+00:00",
+ "generatedAt": "2026-12-29T18:08:19+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 29
  },
  "checked": {
-  "TikTok": "2026-12-29T17:47:25.856Z",
-  "Instagram": "2026-12-29T17:47:34.358Z",
+  "TikTok": "2026-12-29T18:07:19.718Z",
+  "Instagram": "2026-12-29T18:07:28.102Z",
   "YouTube Studio": "2026-12-29T17:05:11.251Z"
  },
  "posts": [
@@ -2342,8 +2342,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dha2X2VghJW/",
    "when": "2026-12-26T12:08:00-05:00",
-   "key": "herald",
-   "views": 1080
+   "key": "herald"
   },
   {
    "id": "2026-12-26-1600-youtube",
@@ -2580,11 +2579,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-27T16:02:00-05:00",
-   "key": "tasman-bridge",
-   "views": 113,
-   "likes": 1,
-   "comments": 0,
-   "length": "00:45"
+   "key": "tasman-bridge"
   },
   {
    "id": "2026-12-27-1600-instagram",
@@ -2728,7 +2723,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgbJdKgMMX/",
    "when": "2026-12-28T16:05:00-05:00",
    "key": "ocean-ranger",
-   "views": 284
+   "views": 285
   },
   {
    "id": "2026-12-28-1300-youtube",
@@ -2769,7 +2764,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgIozlgQDw/",
    "when": "2026-12-28T13:23:00-05:00",
    "key": "willow-island",
-   "views": 813
+   "views": 823
   },
   {
    "id": "2026-12-29-1600-youtube",
@@ -2850,10 +2845,14 @@
    "platform": "YouTube",
    "video": "Ashtabula bridge, 150 years ago today (long story)",
    "title": "They Were Warned. 150 Years Ago Today, the Bridge Fell #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T13:00:00-05:00",
-   "key": "ashtabula"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/_ZjA9K3kKvs",
+   "when": "2026-12-29T13:02:00-05:00",
+   "key": "ashtabula",
+   "ytId": "_ZjA9K3kKvs",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-29-1300-tiktok",
@@ -2862,10 +2861,14 @@
    "platform": "TikTok",
    "video": "Ashtabula bridge, 150 years ago today (long story)",
    "title": "They Were Warned. 150 Years Ago Today, the Bridge Fell #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T13:00:00-05:00",
-   "key": "ashtabula"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-29T13:03:00-05:00",
+   "key": "ashtabula",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "02:00"
   },
   {
    "id": "2026-12-29-1300-instagram",
@@ -2874,10 +2877,11 @@
    "platform": "Instagram",
    "video": "Ashtabula bridge, 150 years ago today (long story)",
    "title": "They Were Warned. 150 Years Ago Today, the Bridge Fell #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T13:00:00-05:00",
-   "key": "ashtabula"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhirYpbA8gu/",
+   "when": "2026-12-29T13:06:00-05:00",
+   "key": "ashtabula",
+   "views": 0
   },
   {
    "id": "2026-12-29-1000-youtube",
