@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:55:25+00:00",
+ "generatedAt": "2026-12-29T21:08:44+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 29
  },
  "checked": {
-  "TikTok": "2026-12-29T20:54:30.490Z",
-  "Instagram": "2026-12-29T20:54:39.086Z",
+  "TikTok": "2026-12-29T21:07:47.225Z",
+  "Instagram": "2026-12-29T21:07:58.498Z",
   "YouTube Studio": "2026-12-29T20:16:07.873Z"
  },
  "posts": [
@@ -2382,8 +2382,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhbTYT8gJF5/",
    "when": "2026-12-26T16:21:00-05:00",
-   "key": "hyatt",
-   "views": 1357
+   "key": "hyatt"
   },
   {
    "id": "2026-12-26-1930-youtube",
@@ -2452,11 +2451,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-27T19:41:00-05:00",
-   "key": "stava",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "length": "00:50"
+   "key": "stava"
   },
   {
    "id": "2026-12-27-1930-instagram",
@@ -2621,7 +2616,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-28T19:33:00-05:00",
    "key": "maurienne",
-   "views": 0,
+   "views": 90,
    "likes": 0,
    "comments": 0,
    "length": "00:43"
@@ -2666,7 +2661,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-28T10:04:00-05:00",
    "key": "tenerife",
-   "views": 0,
+   "views": 117,
    "likes": 0,
    "comments": 0,
    "length": "00:45"
@@ -2773,10 +2768,14 @@
    "platform": "YouTube",
    "video": "The DC-10 cargo door",
    "title": "This Door Had Already Blown Off Another DC-10 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T16:00:00-05:00",
-   "key": "dc10-door"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/kvVspnc9nmM",
+   "when": "2026-12-29T16:01:00-05:00",
+   "key": "dc10-door",
+   "ytId": "kvVspnc9nmM",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-29-1600-tiktok",
@@ -2785,10 +2784,14 @@
    "platform": "TikTok",
    "video": "The DC-10 cargo door",
    "title": "This Door Had Already Blown Off Another DC-10 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T16:00:00-05:00",
-   "key": "dc10-door"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-29T16:02:00-05:00",
+   "key": "dc10-door",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:11"
   },
   {
    "id": "2026-12-29-1600-instagram",
@@ -2797,10 +2800,11 @@
    "platform": "Instagram",
    "video": "The DC-10 cargo door",
    "title": "This Door Had Already Blown Off Another DC-10 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-29T16:00:00-05:00",
-   "key": "dc10-door"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dhi_67_AHmt/",
+   "when": "2026-12-29T16:05:00-05:00",
+   "key": "dc10-door",
+   "views": 0
   },
   {
    "id": "2026-12-29-1930-youtube",
@@ -2865,8 +2869,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-29T13:03:00-05:00",
    "key": "ashtabula",
-   "views": 0,
-   "likes": 0,
+   "views": 85,
+   "likes": 1,
    "comments": 0,
    "length": "02:00"
   },
@@ -2881,7 +2885,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhirYpbA8gu/",
    "when": "2026-12-29T13:06:00-05:00",
    "key": "ashtabula",
-   "views": 10
+   "views": 12
   },
   {
    "id": "2026-12-29-1000-youtube",
