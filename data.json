@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:47:34+00:00",
+ "generatedAt": "2026-12-31T12:02:35+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -12,11 +12,11 @@
  "followers": {
   "YouTube": 27,
   "TikTok": 1,
-  "Instagram": 51
+  "Instagram": 56
  },
  "checked": {
-  "TikTok": "2026-12-31T11:46:35.914Z",
-  "Instagram": "2026-12-31T11:46:44.391Z",
+  "TikTok": "2026-12-31T12:01:35.444Z",
+  "Instagram": "2026-12-31T12:01:44.028Z",
   "YouTube Studio": "2026-12-31T11:05:06.704Z"
  },
  "posts": [
@@ -2963,7 +2963,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlQTtuAK7U/",
    "when": "2026-12-30T13:08:00-05:00",
    "key": "fiu-bridge",
-   "views": 1177
+   "views": 1342
   },
   {
    "id": "2026-12-30-1600-youtube",
@@ -3053,7 +3053,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhl8y5VgGgW/",
    "when": "2026-12-30T19:35:00-05:00",
    "key": "aberfan",
-   "views": 194
+   "views": 195
   },
   {
    "id": "2026-12-30-1000-youtube",
@@ -3098,7 +3098,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlBTf4gdd9/",
    "when": "2026-12-30T10:56:00-05:00",
    "key": "el-faro",
-   "views": 1325
+   "views": 1327
   },
   {
    "id": "2026-12-31-1000-youtube",
@@ -3279,6 +3279,114 @@
    "url": "",
    "when": "2027-01-01T10:00:00-05:00",
    "key": "chase-1987"
+  },
+  {
+   "id": "2027-01-01-1300-youtube",
+   "day": "2027-01-01",
+   "slot": "13:00",
+   "platform": "YouTube",
+   "video": "Apollo 1: the crew's warning",
+   "title": "They Warned NASA This Could Burn. Then They Got Inside. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T13:00:00-05:00",
+   "key": "apollo-1"
+  },
+  {
+   "id": "2027-01-01-1300-tiktok",
+   "day": "2027-01-01",
+   "slot": "13:00",
+   "platform": "TikTok",
+   "video": "Apollo 1: the crew's warning",
+   "title": "They Warned NASA This Could Burn. Then They Got Inside. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T13:00:00-05:00",
+   "key": "apollo-1"
+  },
+  {
+   "id": "2027-01-01-1300-instagram",
+   "day": "2027-01-01",
+   "slot": "13:00",
+   "platform": "Instagram",
+   "video": "Apollo 1: the crew's warning",
+   "title": "They Warned NASA This Could Burn. Then They Got Inside. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T13:00:00-05:00",
+   "key": "apollo-1"
+  },
+  {
+   "id": "2027-01-01-1930-youtube",
+   "day": "2027-01-01",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Sultana: two warnings, 2,000 aboard",
+   "title": "2,000 on This Steamboat. 17 on the One Beside It #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T19:30:00-05:00",
+   "key": "sultana"
+  },
+  {
+   "id": "2027-01-01-1930-tiktok",
+   "day": "2027-01-01",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Sultana: two warnings, 2,000 aboard",
+   "title": "2,000 on This Steamboat. 17 on the One Beside It #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T19:30:00-05:00",
+   "key": "sultana"
+  },
+  {
+   "id": "2027-01-01-1930-instagram",
+   "day": "2027-01-01",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Sultana: two warnings, 2,000 aboard",
+   "title": "2,000 on This Steamboat. 17 on the One Beside It #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T19:30:00-05:00",
+   "key": "sultana"
+  },
+  {
+   "id": "2027-01-01-1600-youtube",
+   "day": "2027-01-01",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "How a firework makes a heart",
+   "title": "You Only Saw That Firework Heart by Luck #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T16:00:00-05:00",
+   "key": "obh-fireworks"
+  },
+  {
+   "id": "2027-01-01-1600-tiktok",
+   "day": "2027-01-01",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "How a firework makes a heart",
+   "title": "You Only Saw That Firework Heart by Luck #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T16:00:00-05:00",
+   "key": "obh-fireworks"
+  },
+  {
+   "id": "2027-01-01-1600-instagram",
+   "day": "2027-01-01",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "How a firework makes a heart",
+   "title": "You Only Saw That Firework Heart by Luck #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T16:00:00-05:00",
+   "key": "obh-fireworks"
   }
  ],
  "retro": [
