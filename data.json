@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:10:15+00:00",
+ "generatedAt": "2026-12-31T18:16:39+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,9 +15,9 @@
   "Instagram": 62
  },
  "checked": {
-  "TikTok": "2026-12-31T18:09:07.625Z",
-  "Instagram": "2026-12-31T18:09:16.137Z",
-  "YouTube Studio": "2026-12-31T17:06:30.467Z"
+  "TikTok": "2026-12-31T18:12:44.790Z",
+  "Instagram": "2026-12-31T18:12:53.257Z",
+  "YouTube Studio": "2026-12-31T18:12:53.388Z"
  },
  "posts": [
   {
@@ -2953,7 +2953,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlQTtuAK7U/",
    "when": "2026-12-30T13:08:00-05:00",
    "key": "fiu-bridge",
-   "views": 1495
+   "views": 1496
   },
   {
    "id": "2026-12-30-1600-youtube",
@@ -2967,9 +2967,9 @@
    "when": "2026-12-30T16:03:00-05:00",
    "key": "obh-balldrop",
    "ytId": "Cfb4E_ANvv8",
-   "stayed": 23.1,
+   "stayed": 21.4,
    "avgView": 28,
-   "studioViews": 13
+   "studioViews": 14
   },
   {
    "id": "2026-12-30-1600-tiktok",
@@ -3057,9 +3057,9 @@
    "when": "2026-12-30T10:47:00-05:00",
    "key": "el-faro",
    "ytId": "Xo4lChDAITY",
-   "stayed": 71.4,
-   "avgView": 63,
-   "studioViews": 36
+   "stayed": 70,
+   "avgView": 60,
+   "studioViews": 38
   },
   {
    "id": "2026-12-30-1000-tiktok",
@@ -3102,9 +3102,9 @@
    "when": "2026-12-31T10:01:00-05:00",
    "key": "air-florida-90",
    "ytId": "FavgM56IhBU",
-   "stayed": 62.5,
-   "avgView": 111,
-   "studioViews": 12
+   "stayed": 70.6,
+   "avgView": 71,
+   "studioViews": 22
   },
   {
    "id": "2026-12-31-1000-tiktok",
@@ -3148,8 +3148,8 @@
    "key": "clemente-dc7",
    "ytId": "2poE7SmUBwk",
    "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "avgView": 0,
+   "studioViews": 0
   },
   {
    "id": "2026-12-31-1300-tiktok",
@@ -3162,8 +3162,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T13:05:00-05:00",
    "key": "clemente-dc7",
-   "views": 0,
-   "likes": 0,
+   "views": 5,
+   "likes": 1,
    "comments": 0,
    "length": "01:27"
   },
