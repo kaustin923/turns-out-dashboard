@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:48:29+00:00",
+ "generatedAt": "2026-12-31T18:10:15+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 62
  },
  "checked": {
-  "TikTok": "2026-12-31T17:47:23.329Z",
-  "Instagram": "2026-12-31T17:47:31.878Z",
+  "TikTok": "2026-12-31T18:09:07.625Z",
+  "Instagram": "2026-12-31T18:09:16.137Z",
   "YouTube Studio": "2026-12-31T17:06:30.467Z"
  },
  "posts": [
@@ -2744,8 +2744,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgIozlgQDw/",
    "when": "2026-12-28T13:23:00-05:00",
-   "key": "willow-island",
-   "views": 854
+   "key": "willow-island"
   },
   {
    "id": "2026-12-29-1600-youtube",
@@ -2773,11 +2772,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-29T16:02:00-05:00",
-   "key": "dc10-door",
-   "views": 111,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:11"
+   "key": "dc10-door"
   },
   {
    "id": "2026-12-29-1600-instagram",
@@ -2958,7 +2953,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlQTtuAK7U/",
    "when": "2026-12-30T13:08:00-05:00",
    "key": "fiu-bridge",
-   "views": 1491
+   "views": 1495
   },
   {
    "id": "2026-12-30-1600-youtube",
@@ -3048,7 +3043,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhl8y5VgGgW/",
    "when": "2026-12-30T19:35:00-05:00",
    "key": "aberfan",
-   "views": 220
+   "views": 223
   },
   {
    "id": "2026-12-30-1000-youtube",
@@ -3093,7 +3088,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlBTf4gdd9/",
    "when": "2026-12-30T10:56:00-05:00",
    "key": "el-faro",
-   "views": 1364
+   "views": 1365
   },
   {
    "id": "2026-12-31-1000-youtube",
@@ -3122,7 +3117,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T10:02:00-05:00",
    "key": "air-florida-90",
-   "views": 92,
+   "views": 93,
    "likes": 0,
    "comments": 0,
    "length": "01:27"
@@ -3138,7 +3133,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhngTo_gwyn/",
    "when": "2026-12-31T10:06:00-05:00",
    "key": "air-florida-90",
-   "views": 34
+   "views": 37
   },
   {
    "id": "2026-12-31-1300-youtube",
@@ -3147,10 +3142,14 @@
    "platform": "YouTube",
    "video": "Clemente's last flight",
    "title": "They Were Warned: No One Had to Tell Clemente #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T13:00:00-05:00",
-   "key": "clemente-dc7"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/2poE7SmUBwk",
+   "when": "2026-12-31T13:04:00-05:00",
+   "key": "clemente-dc7",
+   "ytId": "2poE7SmUBwk",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-31-1300-tiktok",
@@ -3159,10 +3158,14 @@
    "platform": "TikTok",
    "video": "Clemente's last flight",
    "title": "They Were Warned: No One Had to Tell Clemente #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T13:00:00-05:00",
-   "key": "clemente-dc7"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-31T13:05:00-05:00",
+   "key": "clemente-dc7",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:27"
   },
   {
    "id": "2026-12-31-1300-instagram",
@@ -3171,10 +3174,11 @@
    "platform": "Instagram",
    "video": "Clemente's last flight",
    "title": "They Were Warned: No One Had to Tell Clemente #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T13:00:00-05:00",
-   "key": "clemente-dc7"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/Dhn1NWCggrA/",
+   "when": "2026-12-31T13:08:00-05:00",
+   "key": "clemente-dc7",
+   "views": 0
   },
   {
    "id": "2026-12-31-1600-youtube",
