@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:47:46+00:00",
+ "generatedAt": "2026-12-31T15:07:49+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 60
  },
  "checked": {
-  "TikTok": "2026-12-31T14:46:45.026Z",
-  "Instagram": "2026-12-31T14:46:53.572Z",
+  "TikTok": "2026-12-31T15:06:42.643Z",
+  "Instagram": "2026-12-31T15:06:51.135Z",
   "YouTube Studio": "2026-12-31T14:05:00.308Z"
  },
  "posts": [
@@ -2663,8 +2663,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhfyKY9ABm2/",
    "when": "2026-12-28T10:07:00-05:00",
-   "key": "tenerife",
-   "views": 280
+   "key": "tenerife"
   },
   {
    "id": "2026-12-28-1600-youtube",
@@ -2860,11 +2859,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-29T13:03:00-05:00",
-   "key": "ashtabula",
-   "views": 134,
-   "likes": 2,
-   "comments": 0,
-   "length": "02:00"
+   "key": "ashtabula"
   },
   {
    "id": "2026-12-29-1300-instagram",
@@ -2963,7 +2958,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlQTtuAK7U/",
    "when": "2026-12-30T13:08:00-05:00",
    "key": "fiu-bridge",
-   "views": 1480
+   "views": 1481
   },
   {
    "id": "2026-12-30-1600-youtube",
@@ -3053,7 +3048,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhl8y5VgGgW/",
    "when": "2026-12-30T19:35:00-05:00",
    "key": "aberfan",
-   "views": 209
+   "views": 210
   },
   {
    "id": "2026-12-30-1000-youtube",
@@ -3107,10 +3102,14 @@
    "platform": "YouTube",
    "video": "Air Florida 90",
    "title": "The Copilot Said It Wasn't Right. They Took Off Anyway. #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T10:00:00-05:00",
-   "key": "air-florida-90"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/FavgM56IhBU",
+   "when": "2026-12-31T10:01:00-05:00",
+   "key": "air-florida-90",
+   "ytId": "FavgM56IhBU",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-31-1000-tiktok",
@@ -3119,10 +3118,14 @@
    "platform": "TikTok",
    "video": "Air Florida 90",
    "title": "The Copilot Said It Wasn't Right. They Took Off Anyway. #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T10:00:00-05:00",
-   "key": "air-florida-90"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-31T10:02:00-05:00",
+   "key": "air-florida-90",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:27"
   },
   {
    "id": "2026-12-31-1000-instagram",
@@ -3131,10 +3134,11 @@
    "platform": "Instagram",
    "video": "Air Florida 90",
    "title": "The Copilot Said It Wasn't Right. They Took Off Anyway. #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T10:00:00-05:00",
-   "key": "air-florida-90"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhngTo_gwyn/",
+   "when": "2026-12-31T10:06:00-05:00",
+   "key": "air-florida-90",
+   "views": 0
   },
   {
    "id": "2026-12-31-1300-youtube",
