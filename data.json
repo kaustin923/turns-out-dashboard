@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:32:40+00:00",
+ "generatedAt": "2027-01-01T12:47:29+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 65
  },
  "checked": {
-  "TikTok": "2027-01-01T12:31:39.557Z",
-  "Instagram": "2027-01-01T12:31:48.181Z",
+  "TikTok": "2027-01-01T12:46:26.252Z",
+  "Instagram": "2027-01-01T12:46:34.818Z",
   "YouTube Studio": "2027-01-01T12:04:59.649Z"
  },
  "posts": [
@@ -3217,7 +3217,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhoJgNjgqk0/",
    "when": "2026-12-31T16:05:00-05:00",
    "key": "ibrox-1971",
-   "views": 183
+   "views": 189
   },
   {
    "id": "2026-12-31-1930-youtube",
@@ -3262,7 +3262,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhohihJAM3z/",
    "when": "2026-12-31T19:35:00-05:00",
    "key": "marine-electric",
-   "views": 849
+   "views": 861
   },
   {
    "id": "2027-01-01-1000-youtube",
@@ -3407,6 +3407,150 @@
    "url": "",
    "when": "2027-01-01T16:00:00-05:00",
    "key": "obh-fireworks"
+  },
+  {
+   "id": "2027-01-02-1600-youtube",
+   "day": "2027-01-02",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Triangle fire: the staircase they were asked for",
+   "title": "An Inspector Asked for One More Staircase. 146 Died. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T16:00:00-05:00",
+   "key": "triangle-stair"
+  },
+  {
+   "id": "2027-01-02-1600-tiktok",
+   "day": "2027-01-02",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Triangle fire: the staircase they were asked for",
+   "title": "An Inspector Asked for One More Staircase. 146 Died. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T16:00:00-05:00",
+   "key": "triangle-stair"
+  },
+  {
+   "id": "2027-01-02-1600-instagram",
+   "day": "2027-01-02",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Triangle fire: the staircase they were asked for",
+   "title": "An Inspector Asked for One More Staircase. 146 Died. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T16:00:00-05:00",
+   "key": "triangle-stair"
+  },
+  {
+   "id": "2027-01-02-1000-youtube",
+   "day": "2027-01-02",
+   "slot": "10:00",
+   "platform": "YouTube",
+   "video": "Challenger: the engineers who said no",
+   "title": "They Said Don't Launch. Their Bosses Put NASA on Hold. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T10:00:00-05:00",
+   "key": "challenger-ebeling"
+  },
+  {
+   "id": "2027-01-02-1000-tiktok",
+   "day": "2027-01-02",
+   "slot": "10:00",
+   "platform": "TikTok",
+   "video": "Challenger: the engineers who said no",
+   "title": "They Said Don't Launch. Their Bosses Put NASA on Hold. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T10:00:00-05:00",
+   "key": "challenger-ebeling"
+  },
+  {
+   "id": "2027-01-02-1000-instagram",
+   "day": "2027-01-02",
+   "slot": "10:00",
+   "platform": "Instagram",
+   "video": "Challenger: the engineers who said no",
+   "title": "They Said Don't Launch. Their Bosses Put NASA on Hold. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T10:00:00-05:00",
+   "key": "challenger-ebeling"
+  },
+  {
+   "id": "2027-01-02-1930-youtube",
+   "day": "2027-01-02",
+   "slot": "19:30",
+   "platform": "YouTube",
+   "video": "Closest to the Sun, in winter",
+   "title": "Winter Is Almost 5 Days Shorter. Tonight Is Why #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T19:30:00-05:00",
+   "key": "obh-perihelion"
+  },
+  {
+   "id": "2027-01-02-1930-tiktok",
+   "day": "2027-01-02",
+   "slot": "19:30",
+   "platform": "TikTok",
+   "video": "Closest to the Sun, in winter",
+   "title": "Winter Is Almost 5 Days Shorter. Tonight Is Why #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T19:30:00-05:00",
+   "key": "obh-perihelion"
+  },
+  {
+   "id": "2027-01-02-1930-instagram",
+   "day": "2027-01-02",
+   "slot": "19:30",
+   "platform": "Instagram",
+   "video": "Closest to the Sun, in winter",
+   "title": "Winter Is Almost 5 Days Shorter. Tonight Is Why #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T19:30:00-05:00",
+   "key": "obh-perihelion"
+  },
+  {
+   "id": "2027-01-02-1300-youtube",
+   "day": "2027-01-02",
+   "slot": "13:00",
+   "platform": "YouTube",
+   "video": "Armero: the map five weeks before",
+   "title": "The Map Showed the Mud Hitting This Town. Five Weeks Later, It Did. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T13:00:00-05:00",
+   "key": "armero-map"
+  },
+  {
+   "id": "2027-01-02-1300-tiktok",
+   "day": "2027-01-02",
+   "slot": "13:00",
+   "platform": "TikTok",
+   "video": "Armero: the map five weeks before",
+   "title": "The Map Showed the Mud Hitting This Town. Five Weeks Later, It Did. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T13:00:00-05:00",
+   "key": "armero-map"
+  },
+  {
+   "id": "2027-01-02-1300-instagram",
+   "day": "2027-01-02",
+   "slot": "13:00",
+   "platform": "Instagram",
+   "video": "Armero: the map five weeks before",
+   "title": "The Map Showed the Mud Hitting This Town. Five Weeks Later, It Did. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-02T13:00:00-05:00",
+   "key": "armero-map"
   }
  ],
  "retro": [
