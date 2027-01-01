@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:12:35+00:00",
+ "generatedAt": "2027-01-01T00:37:51+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 63
  },
  "checked": {
-  "TikTok": "2027-01-01T00:08:29.514Z",
-  "Instagram": "2027-01-01T00:08:37.982Z",
+  "TikTok": "2027-01-01T00:36:44.288Z",
+  "Instagram": "2027-01-01T00:36:52.779Z",
   "YouTube Studio": "2027-01-01T00:08:38.130Z"
  },
  "posts": [
@@ -2622,8 +2622,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhgzSotghVO/",
    "when": "2026-12-28T19:36:00-05:00",
-   "key": "maurienne",
-   "views": 160
+   "key": "maurienne"
   },
   {
    "id": "2026-12-28-1000-youtube",
@@ -2981,7 +2980,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-30T16:04:00-05:00",
    "key": "obh-balldrop",
-   "views": 418,
+   "views": 420,
    "likes": 3,
    "comments": 0,
    "length": "00:44"
@@ -3070,11 +3069,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-30T10:53:00-05:00",
-   "key": "el-faro",
-   "views": 62,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:12"
+   "key": "el-faro"
   },
   {
    "id": "2026-12-30-1000-instagram",
@@ -3177,7 +3172,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhn1NWCggrA/",
    "when": "2026-12-31T13:08:00-05:00",
    "key": "clemente-dc7",
-   "views": 179
+   "views": 182
   },
   {
    "id": "2026-12-31-1600-youtube",
@@ -3222,7 +3217,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhoJgNjgqk0/",
    "when": "2026-12-31T16:05:00-05:00",
    "key": "ibrox-1971",
-   "views": 31
+   "views": 37
   },
   {
    "id": "2026-12-31-1930-youtube",
@@ -3231,10 +3226,14 @@
    "platform": "YouTube",
    "video": "SS Marine Electric",
    "title": "They Were Warned Four Times About the Holes in This Ship #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T19:30:00-05:00",
-   "key": "marine-electric"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/uudiLfVD1Hk",
+   "when": "2026-12-31T19:31:00-05:00",
+   "key": "marine-electric",
+   "ytId": "uudiLfVD1Hk",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2026-12-31-1930-tiktok",
@@ -3243,10 +3242,14 @@
    "platform": "TikTok",
    "video": "SS Marine Electric",
    "title": "They Were Warned Four Times About the Holes in This Ship #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T19:30:00-05:00",
-   "key": "marine-electric"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2026-12-31T19:32:00-05:00",
+   "key": "marine-electric",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:20"
   },
   {
    "id": "2026-12-31-1930-instagram",
@@ -3255,10 +3258,11 @@
    "platform": "Instagram",
    "video": "SS Marine Electric",
    "title": "They Were Warned Four Times About the Holes in This Ship #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2026-12-31T19:30:00-05:00",
-   "key": "marine-electric"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhohihJAM3z/",
+   "when": "2026-12-31T19:35:00-05:00",
+   "key": "marine-electric",
+   "views": 0
   },
   {
    "id": "2027-01-01-1000-youtube",
