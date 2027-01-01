@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:47:51+00:00",
+ "generatedAt": "2027-01-01T21:08:53+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -12,11 +12,11 @@
  "followers": {
   "YouTube": 27,
   "TikTok": 1,
-  "Instagram": 80
+  "Instagram": 82
  },
  "checked": {
-  "TikTok": "2027-01-01T20:46:59.373Z",
-  "Instagram": "2027-01-01T20:47:07.861Z",
+  "TikTok": "2027-01-01T21:07:48.618Z",
+  "Instagram": "2027-01-01T21:07:57.078Z",
   "YouTube Studio": "2027-01-01T20:05:26.610Z"
  },
  "posts": [
@@ -2782,8 +2782,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhi_67_AHmt/",
    "when": "2026-12-29T16:05:00-05:00",
-   "key": "dc10-door",
-   "views": 1233
+   "key": "dc10-door"
   },
   {
    "id": "2026-12-29-1930-youtube",
@@ -2824,7 +2823,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhjYrvfg4nT/",
    "when": "2026-12-29T19:41:00-05:00",
    "key": "fern-hollow",
-   "views": 1357
+   "views": 1358
   },
   {
    "id": "2026-12-29-1300-youtube",
@@ -2945,7 +2944,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlQTtuAK7U/",
    "when": "2026-12-30T13:08:00-05:00",
    "key": "fiu-bridge",
-   "views": 1546
+   "views": 1550
   },
   {
    "id": "2026-12-30-1600-youtube",
@@ -3014,11 +3013,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-30T19:33:00-05:00",
-   "key": "aberfan",
-   "views": 88,
-   "likes": 1,
-   "comments": 0,
-   "length": "01:14"
+   "key": "aberfan"
   },
   {
    "id": "2026-12-30-1930-instagram",
@@ -3072,7 +3067,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlBTf4gdd9/",
    "when": "2026-12-30T10:56:00-05:00",
    "key": "el-faro",
-   "views": 1393
+   "views": 1396
   },
   {
    "id": "2026-12-31-1000-youtube",
@@ -3207,7 +3202,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhoJgNjgqk0/",
    "when": "2026-12-31T16:05:00-05:00",
    "key": "ibrox-1971",
-   "views": 329
+   "views": 335
   },
   {
    "id": "2026-12-31-1930-youtube",
@@ -3252,7 +3247,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhohihJAM3z/",
    "when": "2026-12-31T19:35:00-05:00",
    "key": "marine-electric",
-   "views": 1172
+   "views": 1173
   },
   {
    "id": "2027-01-01-1000-youtube",
@@ -3297,7 +3292,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 2764
+   "views": 2870
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3378,10 +3373,14 @@
    "platform": "YouTube",
    "video": "How a firework makes a heart",
    "title": "You Only Saw That Firework Heart by Luck #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T16:00:00-05:00",
-   "key": "obh-fireworks"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/NssQgUCayR4",
+   "when": "2027-01-01T16:03:00-05:00",
+   "key": "obh-fireworks",
+   "ytId": "NssQgUCayR4",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2027-01-01-1600-tiktok",
@@ -3390,10 +3389,14 @@
    "platform": "TikTok",
    "video": "How a firework makes a heart",
    "title": "You Only Saw That Firework Heart by Luck #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T16:00:00-05:00",
-   "key": "obh-fireworks"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2027-01-01T16:04:00-05:00",
+   "key": "obh-fireworks",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:56"
   },
   {
    "id": "2027-01-01-1600-instagram",
@@ -3402,10 +3405,11 @@
    "platform": "Instagram",
    "video": "How a firework makes a heart",
    "title": "You Only Saw That Firework Heart by Luck #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T16:00:00-05:00",
-   "key": "obh-fireworks"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhqufACAfC7/",
+   "when": "2027-01-01T16:06:00-05:00",
+   "key": "obh-fireworks",
+   "views": 0
   },
   {
    "id": "2027-01-02-1600-youtube",
@@ -3578,8 +3582,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T12:18:00-05:00",
    "key": "mummers",
-   "views": 489,
-   "likes": 7,
+   "views": 549,
+   "likes": 10,
    "comments": 0,
    "length": "01:04"
   },
@@ -3594,7 +3598,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqUsX8A3q8/",
    "when": "2027-01-01T12:22:00-05:00",
    "key": "mummers",
-   "views": 176
+   "views": 189
   },
   {
    "id": "2027-01-02-0800-youtube",
