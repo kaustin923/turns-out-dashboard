@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T17:16:17+00:00",
+ "generatedAt": "2027-01-01T17:55:44+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -12,11 +12,11 @@
  "followers": {
   "YouTube": 27,
   "TikTok": 1,
-  "Instagram": 73
+  "Instagram": 75
  },
  "checked": {
-  "TikTok": "2027-01-01T17:12:34.542Z",
-  "Instagram": "2027-01-01T17:12:43.131Z",
+  "TikTok": "2027-01-01T17:54:37.187Z",
+  "Instagram": "2027-01-01T17:54:45.869Z",
   "YouTube Studio": "2027-01-01T17:12:43.266Z"
  },
  "posts": [
@@ -2783,7 +2783,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhi_67_AHmt/",
    "when": "2026-12-29T16:05:00-05:00",
    "key": "dc10-door",
-   "views": 1229
+   "views": 1230
   },
   {
    "id": "2026-12-29-1930-youtube",
@@ -2824,7 +2824,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhjYrvfg4nT/",
    "when": "2026-12-29T19:41:00-05:00",
    "key": "fern-hollow",
-   "views": 1351
+   "views": 1352
   },
   {
    "id": "2026-12-29-1300-youtube",
@@ -2864,8 +2864,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhirYpbA8gu/",
    "when": "2026-12-29T13:06:00-05:00",
-   "key": "ashtabula",
-   "views": 188
+   "key": "ashtabula"
   },
   {
    "id": "2026-12-29-1000-youtube",
@@ -2974,11 +2973,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-30T16:04:00-05:00",
-   "key": "obh-balldrop",
-   "views": 456,
-   "likes": 3,
-   "comments": 0,
-   "length": "00:44"
+   "key": "obh-balldrop"
   },
   {
    "id": "2026-12-30-1600-instagram",
@@ -3077,7 +3072,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlBTf4gdd9/",
    "when": "2026-12-30T10:56:00-05:00",
    "key": "el-faro",
-   "views": 1384
+   "views": 1385
   },
   {
    "id": "2026-12-31-1000-youtube",
@@ -3151,7 +3146,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T13:05:00-05:00",
    "key": "clemente-dc7",
-   "views": 93,
+   "views": 94,
    "likes": 1,
    "comments": 0,
    "length": "01:27"
@@ -3167,7 +3162,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhn1NWCggrA/",
    "when": "2026-12-31T13:08:00-05:00",
    "key": "clemente-dc7",
-   "views": 1343
+   "views": 1345
   },
   {
    "id": "2026-12-31-1600-youtube",
@@ -3212,7 +3207,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhoJgNjgqk0/",
    "when": "2026-12-31T16:05:00-05:00",
    "key": "ibrox-1971",
-   "views": 255
+   "views": 270
   },
   {
    "id": "2026-12-31-1930-youtube",
@@ -3257,7 +3252,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhohihJAM3z/",
    "when": "2026-12-31T19:35:00-05:00",
    "key": "marine-electric",
-   "views": 1109
+   "views": 1151
   },
   {
    "id": "2027-01-01-1000-youtube",
@@ -3286,7 +3281,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T09:34:00-05:00",
    "key": "chase-1987",
-   "views": 136,
+   "views": 137,
    "likes": 0,
    "comments": 0,
    "length": "01:18"
@@ -3302,7 +3297,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 1741
+   "views": 2077
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3563,10 +3558,14 @@
    "platform": "YouTube",
    "video": "Mummers Parade: once a crime",
    "title": "Dressing Like This Was Once a Crime in Philadelphia #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T12:10:00-05:00",
-   "key": "mummers"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/v_EQjJjpoX0",
+   "when": "2027-01-01T12:18:00-05:00",
+   "key": "mummers",
+   "ytId": "v_EQjJjpoX0",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2027-01-01-1210-tiktok",
@@ -3575,10 +3574,14 @@
    "platform": "TikTok",
    "video": "Mummers Parade: once a crime",
    "title": "Dressing Like This Was Once a Crime in Philadelphia #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T12:10:00-05:00",
-   "key": "mummers"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2027-01-01T12:18:00-05:00",
+   "key": "mummers",
+   "views": 113,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:04"
   },
   {
    "id": "2027-01-01-1210-instagram",
@@ -3587,10 +3590,11 @@
    "platform": "Instagram",
    "video": "Mummers Parade: once a crime",
    "title": "Dressing Like This Was Once a Crime in Philadelphia #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T12:10:00-05:00",
-   "key": "mummers"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhqUsX8A3q8/",
+   "when": "2027-01-01T12:22:00-05:00",
+   "key": "mummers",
+   "views": 13
   },
   {
    "id": "2027-01-02-0800-youtube",
