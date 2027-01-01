@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:39:15+00:00",
+ "generatedAt": "2027-01-01T14:54:51+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 65
  },
  "checked": {
-  "TikTok": "2027-01-01T14:38:16.012Z",
-  "Instagram": "2027-01-01T14:38:24.449Z",
+  "TikTok": "2027-01-01T14:53:51.481Z",
+  "Instagram": "2027-01-01T14:54:00.002Z",
   "YouTube Studio": "2027-01-01T14:04:32.591Z"
  },
  "posts": [
@@ -3036,7 +3036,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/Dhl8y5VgGgW/",
    "when": "2026-12-30T19:35:00-05:00",
    "key": "aberfan",
-   "views": 253
+   "views": 254
   },
   {
    "id": "2026-12-30-1000-youtube",
@@ -3212,7 +3212,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhoJgNjgqk0/",
    "when": "2026-12-31T16:05:00-05:00",
    "key": "ibrox-1971",
-   "views": 215
+   "views": 220
   },
   {
    "id": "2026-12-31-1930-youtube",
@@ -3257,7 +3257,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhohihJAM3z/",
    "when": "2026-12-31T19:35:00-05:00",
    "key": "marine-electric",
-   "views": 912
+   "views": 941
   },
   {
    "id": "2027-01-01-1000-youtube",
@@ -3286,7 +3286,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T09:34:00-05:00",
    "key": "chase-1987",
-   "views": 1,
+   "views": 68,
    "likes": 0,
    "comments": 0,
    "length": "01:18"
@@ -3302,7 +3302,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 0
+   "views": 1
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3311,7 +3311,7 @@
    "platform": "YouTube",
    "video": "Apollo 1: the crew's warning",
    "title": "They Warned NASA This Could Burn. Then They Got Inside. #shorts",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2027-01-01T13:00:00-05:00",
    "key": "apollo-1"
@@ -3323,7 +3323,7 @@
    "platform": "TikTok",
    "video": "Apollo 1: the crew's warning",
    "title": "They Warned NASA This Could Burn. Then They Got Inside. #shorts",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2027-01-01T13:00:00-05:00",
    "key": "apollo-1"
@@ -3335,7 +3335,7 @@
    "platform": "Instagram",
    "video": "Apollo 1: the crew's warning",
    "title": "They Warned NASA This Could Burn. Then They Got Inside. #shorts",
-   "status": "Planned",
+   "status": "Held",
    "url": "",
    "when": "2027-01-01T13:00:00-05:00",
    "key": "apollo-1"
@@ -3555,6 +3555,42 @@
    "url": "",
    "when": "2027-01-02T13:00:00-05:00",
    "key": "armero-map"
+  },
+  {
+   "id": "2027-01-01-1210-youtube",
+   "day": "2027-01-01",
+   "slot": "12:10",
+   "platform": "YouTube",
+   "video": "Mummers Parade: once a crime",
+   "title": "Dressing Like This Was Once a Crime in Philadelphia #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T12:10:00-05:00",
+   "key": "mummers"
+  },
+  {
+   "id": "2027-01-01-1210-tiktok",
+   "day": "2027-01-01",
+   "slot": "12:10",
+   "platform": "TikTok",
+   "video": "Mummers Parade: once a crime",
+   "title": "Dressing Like This Was Once a Crime in Philadelphia #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T12:10:00-05:00",
+   "key": "mummers"
+  },
+  {
+   "id": "2027-01-01-1210-instagram",
+   "day": "2027-01-01",
+   "slot": "12:10",
+   "platform": "Instagram",
+   "video": "Mummers Parade: once a crime",
+   "title": "Dressing Like This Was Once a Crime in Philadelphia #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-01T12:10:00-05:00",
+   "key": "mummers"
   }
  ],
  "retro": [
