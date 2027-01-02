@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:09:37+00:00",
+ "generatedAt": "2027-01-02T00:43:47+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 89
  },
  "checked": {
-  "TikTok": "2027-01-02T00:05:43.415Z",
-  "Instagram": "2027-01-02T00:05:51.894Z",
+  "TikTok": "2027-01-02T00:42:36.571Z",
+  "Instagram": "2027-01-02T00:42:45.036Z",
   "YouTube Studio": "2027-01-02T00:05:52.227Z"
  },
  "posts": [
@@ -2822,8 +2822,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhjYrvfg4nT/",
    "when": "2026-12-29T19:41:00-05:00",
-   "key": "fern-hollow",
-   "views": 1365
+   "key": "fern-hollow"
   },
   {
    "id": "2026-12-29-1300-youtube",
@@ -3095,11 +3094,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T10:02:00-05:00",
-   "key": "air-florida-90",
-   "views": 101,
-   "likes": 0,
-   "comments": 0,
-   "length": "01:27"
+   "key": "air-florida-90"
   },
   {
    "id": "2026-12-31-1000-instagram",
@@ -3292,7 +3287,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 3613
+   "views": 3686
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3409,7 +3404,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqufACAfC7/",
    "when": "2027-01-01T16:06:00-05:00",
    "key": "obh-fireworks",
-   "views": 175
+   "views": 178
   },
   {
    "id": "2027-01-02-1600-youtube",
@@ -3582,8 +3577,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T12:18:00-05:00",
    "key": "mummers",
-   "views": 1127,
-   "likes": 18,
+   "views": 1222,
+   "likes": 19,
    "comments": 0,
    "length": "01:04"
   },
@@ -3598,7 +3593,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqUsX8A3q8/",
    "when": "2027-01-01T12:22:00-05:00",
    "key": "mummers",
-   "views": 231
+   "views": 235
   },
   {
    "id": "2027-01-02-0800-youtube",
@@ -3643,10 +3638,14 @@
    "platform": "YouTube",
    "video": "Public Domain Day: Frankenstein is free",
    "title": "Frankenstein Should Have Been Free in 1987 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T19:30:00-05:00",
-   "key": "publicdomain-1931"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/u1D4W-O_8OI",
+   "when": "2027-01-01T19:33:00-05:00",
+   "key": "publicdomain-1931",
+   "ytId": "u1D4W-O_8OI",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2027-01-01-1930-tiktok-publicdomain-1931",
@@ -3655,10 +3654,14 @@
    "platform": "TikTok",
    "video": "Public Domain Day: Frankenstein is free",
    "title": "Frankenstein Should Have Been Free in 1987 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T19:30:00-05:00",
-   "key": "publicdomain-1931"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2027-01-01T19:38:00-05:00",
+   "key": "publicdomain-1931",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "length": "01:04"
   },
   {
    "id": "2027-01-01-1930-instagram-publicdomain-1931",
@@ -3667,10 +3670,11 @@
    "platform": "Instagram",
    "video": "Public Domain Day: Frankenstein is free",
    "title": "Frankenstein Should Have Been Free in 1987 #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-01T19:30:00-05:00",
-   "key": "publicdomain-1931"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhrHCIrA7hp/",
+   "when": "2027-01-01T19:41:00-05:00",
+   "key": "publicdomain-1931",
+   "views": 0
   }
  ],
  "retro": [
