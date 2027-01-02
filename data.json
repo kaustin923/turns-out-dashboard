@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:07:09+00:00",
+ "generatedAt": "2027-01-02T13:13:03+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -11,13 +11,13 @@
  },
  "followers": {
   "YouTube": 27,
-  "TikTok": 1,
+  "TikTok": 2,
   "Instagram": 112
  },
  "checked": {
-  "TikTok": "2027-01-02T13:06:04.887Z",
-  "Instagram": "2027-01-02T13:06:13.411Z",
-  "YouTube Studio": "2027-01-02T12:04:57.810Z"
+  "TikTok": "2027-01-02T13:09:39.586Z",
+  "Instagram": "2027-01-02T13:09:48.104Z",
+  "YouTube Studio": "2027-01-02T13:09:48.326Z"
  },
  "posts": [
   {
@@ -3206,9 +3206,9 @@
    "when": "2026-12-31T19:31:00-05:00",
    "key": "marine-electric",
    "ytId": "uudiLfVD1Hk",
-   "stayed": 39.6,
+   "stayed": 38.8,
    "avgView": 42,
-   "studioViews": 45
+   "studioViews": 46
   },
   {
    "id": "2026-12-31-1930-tiktok",
@@ -3251,9 +3251,9 @@
    "when": "2027-01-01T09:33:00-05:00",
    "key": "chase-1987",
    "ytId": "1eSzVesnrfk",
-   "stayed": 67.4,
-   "avgView": 48,
-   "studioViews": 54
+   "stayed": 67.3,
+   "avgView": 47,
+   "studioViews": 57
   },
   {
    "id": "2027-01-01-1000-tiktok",
@@ -3282,7 +3282,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 4937
+   "views": 4945
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3368,9 +3368,9 @@
    "when": "2027-01-01T16:03:00-05:00",
    "key": "obh-fireworks",
    "ytId": "NssQgUCayR4",
-   "stayed": 54.9,
+   "stayed": 55.2,
    "avgView": 28,
-   "studioViews": 153
+   "studioViews": 154
   },
   {
    "id": "2027-01-01-1600-tiktok",
@@ -3557,9 +3557,9 @@
    "when": "2027-01-01T12:18:00-05:00",
    "key": "mummers",
    "ytId": "v_EQjJjpoX0",
-   "stayed": 59.5,
+   "stayed": 58.1,
    "avgView": 33,
-   "studioViews": 48
+   "studioViews": 49
   },
   {
    "id": "2027-01-01-1210-tiktok",
@@ -3572,8 +3572,8 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T12:18:00-05:00",
    "key": "mummers",
-   "views": 2029,
-   "likes": 36,
+   "views": 2037,
+   "likes": 37,
    "comments": 0,
    "length": "01:04"
   },
@@ -3588,7 +3588,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqUsX8A3q8/",
    "when": "2027-01-01T12:22:00-05:00",
    "key": "mummers",
-   "views": 644
+   "views": 648
   },
   {
    "id": "2027-01-02-0800-youtube",
@@ -3603,8 +3603,8 @@
    "key": "roseparade-rain",
    "ytId": "Ez69urkWLpE",
    "stayed": null,
-   "avgView": null,
-   "studioViews": null
+   "avgView": 0,
+   "studioViews": 1
   },
   {
    "id": "2027-01-02-0800-tiktok",
@@ -3617,7 +3617,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-02T08:02:00-05:00",
    "key": "roseparade-rain",
-   "views": 0,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "length": "00:59"
