@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T12:47:33+00:00",
+ "generatedAt": "2027-01-02T13:07:09+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -12,11 +12,11 @@
  "followers": {
   "YouTube": 27,
   "TikTok": 1,
-  "Instagram": 110
+  "Instagram": 112
  },
  "checked": {
-  "TikTok": "2027-01-02T12:46:28.056Z",
-  "Instagram": "2027-01-02T12:46:36.874Z",
+  "TikTok": "2027-01-02T13:06:04.887Z",
+  "Instagram": "2027-01-02T13:06:13.411Z",
   "YouTube Studio": "2027-01-02T12:04:57.810Z"
  },
  "posts": [
@@ -3065,8 +3065,7 @@
    "status": "Public",
    "url": "https://www.instagram.com/turnsoutminute/reel/DhlBTf4gdd9/",
    "when": "2026-12-30T10:56:00-05:00",
-   "key": "el-faro",
-   "views": 1405
+   "key": "el-faro"
   },
   {
    "id": "2026-12-31-1000-youtube",
@@ -3135,11 +3134,7 @@
    "status": "Public",
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T13:05:00-05:00",
-   "key": "clemente-dc7",
-   "views": 98,
-   "likes": 1,
-   "comments": 0,
-   "length": "01:27"
+   "key": "clemente-dc7"
   },
   {
    "id": "2026-12-31-1300-instagram",
@@ -3181,7 +3176,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T16:02:00-05:00",
    "key": "ibrox-1971",
-   "views": 116,
+   "views": 117,
    "likes": 0,
    "comments": 0,
    "length": "01:24"
@@ -3287,7 +3282,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 4917
+   "views": 4937
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3404,7 +3399,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqufACAfC7/",
    "when": "2027-01-01T16:06:00-05:00",
    "key": "obh-fireworks",
-   "views": 239
+   "views": 242
   },
   {
    "id": "2027-01-02-1600-youtube",
@@ -3449,9 +3444,9 @@
    "platform": "YouTube",
    "video": "Challenger: the engineers who said no",
    "title": "They Said Don't Launch. Their Bosses Put NASA on Hold. #shorts",
-   "status": "Held",
+   "status": "Planned",
    "url": "",
-   "when": "2027-01-02T10:00:00-05:00",
+   "when": "2027-01-03T19:30:00-05:00",
    "key": "challenger-ebeling"
   },
   {
@@ -3461,9 +3456,9 @@
    "platform": "TikTok",
    "video": "Challenger: the engineers who said no",
    "title": "They Said Don't Launch. Their Bosses Put NASA on Hold. #shorts",
-   "status": "Held",
+   "status": "Planned",
    "url": "",
-   "when": "2027-01-02T10:00:00-05:00",
+   "when": "2027-01-03T19:30:00-05:00",
    "key": "challenger-ebeling"
   },
   {
@@ -3473,9 +3468,9 @@
    "platform": "Instagram",
    "video": "Challenger: the engineers who said no",
    "title": "They Said Don't Launch. Their Bosses Put NASA on Hold. #shorts",
-   "status": "Held",
+   "status": "Planned",
    "url": "",
-   "when": "2027-01-02T10:00:00-05:00",
+   "when": "2027-01-03T19:30:00-05:00",
    "key": "challenger-ebeling"
   },
   {
@@ -3577,7 +3572,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T12:18:00-05:00",
    "key": "mummers",
-   "views": 2003,
+   "views": 2029,
    "likes": 36,
    "comments": 0,
    "length": "01:04"
@@ -3593,7 +3588,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqUsX8A3q8/",
    "when": "2027-01-01T12:22:00-05:00",
    "key": "mummers",
-   "views": 623
+   "views": 644
   },
   {
    "id": "2027-01-02-0800-youtube",
@@ -3602,10 +3597,14 @@
    "platform": "YouTube",
    "video": "Rose Parade: a day late for rain",
    "title": "They Said Rain Would Never Delay This Parade #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-02T08:00:00-05:00",
-   "key": "roseparade-rain"
+   "status": "Public",
+   "url": "https://youtube.com/shorts/Ez69urkWLpE",
+   "when": "2027-01-02T08:02:00-05:00",
+   "key": "roseparade-rain",
+   "ytId": "Ez69urkWLpE",
+   "stayed": null,
+   "avgView": null,
+   "studioViews": null
   },
   {
    "id": "2027-01-02-0800-tiktok",
@@ -3614,10 +3613,14 @@
    "platform": "TikTok",
    "video": "Rose Parade: a day late for rain",
    "title": "They Said Rain Would Never Delay This Parade #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-02T08:00:00-05:00",
-   "key": "roseparade-rain"
+   "status": "Public",
+   "url": "https://www.tiktok.com/@turnsoutminute",
+   "when": "2027-01-02T08:02:00-05:00",
+   "key": "roseparade-rain",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "length": "00:59"
   },
   {
    "id": "2027-01-02-0800-instagram",
@@ -3626,10 +3629,11 @@
    "platform": "Instagram",
    "video": "Rose Parade: a day late for rain",
    "title": "They Said Rain Would Never Delay This Parade #shorts",
-   "status": "Planned",
-   "url": "",
-   "when": "2027-01-02T08:00:00-05:00",
-   "key": "roseparade-rain"
+   "status": "Public",
+   "url": "https://www.instagram.com/turnsoutminute/reel/DhscMciAy4z/",
+   "when": "2027-01-02T08:05:00-05:00",
+   "key": "roseparade-rain",
+   "views": 0
   },
   {
    "id": "2027-01-01-1930-youtube-publicdomain-1931",
@@ -3675,6 +3679,42 @@
    "when": "2027-01-01T19:41:00-05:00",
    "key": "publicdomain-1931",
    "views": 113
+  },
+  {
+   "id": "2027-01-03-0800-youtube",
+   "day": "2027-01-03",
+   "slot": "08:00",
+   "platform": "YouTube",
+   "video": "SL-1 reactor, 66 years ago tonight",
+   "title": "One Rod Could Start This Reactor. They Lifted It by Hand. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T08:00:00-05:00",
+   "key": "sl1-rod"
+  },
+  {
+   "id": "2027-01-03-0800-tiktok",
+   "day": "2027-01-03",
+   "slot": "08:00",
+   "platform": "TikTok",
+   "video": "SL-1 reactor, 66 years ago tonight",
+   "title": "One Rod Could Start This Reactor. They Lifted It by Hand. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T08:00:00-05:00",
+   "key": "sl1-rod"
+  },
+  {
+   "id": "2027-01-03-0800-instagram",
+   "day": "2027-01-03",
+   "slot": "08:00",
+   "platform": "Instagram",
+   "video": "SL-1 reactor, 66 years ago tonight",
+   "title": "One Rod Could Start This Reactor. They Lifted It by Hand. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T08:00:00-05:00",
+   "key": "sl1-rod"
   }
  ],
  "retro": [
