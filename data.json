@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:37:04+00:00",
+ "generatedAt": "2027-01-02T13:48:11+00:00",
  "channel": {
   "name": "Turns Out",
   "youtubeChannelId": "UCtmU7HMr2vINZPzE5QyMZ7A",
@@ -15,8 +15,8 @@
   "Instagram": 112
  },
  "checked": {
-  "TikTok": "2027-01-02T13:35:54.448Z",
-  "Instagram": "2027-01-02T13:36:03.083Z",
+  "TikTok": "2027-01-02T13:47:17.171Z",
+  "Instagram": "2027-01-02T13:47:25.868Z",
   "YouTube Studio": "2027-01-02T13:09:48.326Z"
  },
  "posts": [
@@ -3176,7 +3176,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2026-12-31T16:02:00-05:00",
    "key": "ibrox-1971",
-   "views": 118,
+   "views": 119,
    "likes": 0,
    "comments": 0,
    "length": "01:24"
@@ -3266,7 +3266,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T09:34:00-05:00",
    "key": "chase-1987",
-   "views": 145,
+   "views": 147,
    "likes": 0,
    "comments": 0,
    "length": "01:18"
@@ -3282,7 +3282,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqB5_NgC0k/",
    "when": "2027-01-01T09:37:00-05:00",
    "key": "chase-1987",
-   "views": 4975
+   "views": 4993
   },
   {
    "id": "2027-01-01-1300-youtube",
@@ -3572,7 +3572,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-01T12:18:00-05:00",
    "key": "mummers",
-   "views": 2067,
+   "views": 2090,
    "likes": 37,
    "comments": 0,
    "length": "01:04"
@@ -3588,7 +3588,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhqUsX8A3q8/",
    "when": "2027-01-01T12:22:00-05:00",
    "key": "mummers",
-   "views": 692
+   "views": 710
   },
   {
    "id": "2027-01-02-0800-youtube",
@@ -3617,7 +3617,7 @@
    "url": "https://www.tiktok.com/@turnsoutminute",
    "when": "2027-01-02T08:02:00-05:00",
    "key": "roseparade-rain",
-   "views": 109,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "length": "00:59"
@@ -3633,7 +3633,7 @@
    "url": "https://www.instagram.com/turnsoutminute/reel/DhscMciAy4z/",
    "when": "2027-01-02T08:05:00-05:00",
    "key": "roseparade-rain",
-   "views": 8
+   "views": 42
   },
   {
    "id": "2027-01-01-1930-youtube-publicdomain-1931",
@@ -3715,6 +3715,78 @@
    "url": "",
    "when": "2027-01-03T08:00:00-05:00",
    "key": "sl1-rod"
+  },
+  {
+   "id": "2027-01-03-1300-youtube",
+   "day": "2027-01-03",
+   "slot": "13:00",
+   "platform": "YouTube",
+   "video": "Quadrantid meteor shower peaks tonight",
+   "title": "Look Up After 2 AM Tonight. Here's Why #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T13:00:00-05:00",
+   "key": "obh-quadrantids"
+  },
+  {
+   "id": "2027-01-03-1300-tiktok",
+   "day": "2027-01-03",
+   "slot": "13:00",
+   "platform": "TikTok",
+   "video": "Quadrantid meteor shower peaks tonight",
+   "title": "Look Up After 2 AM Tonight. Here's Why #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T13:00:00-05:00",
+   "key": "obh-quadrantids"
+  },
+  {
+   "id": "2027-01-03-1300-instagram",
+   "day": "2027-01-03",
+   "slot": "13:00",
+   "platform": "Instagram",
+   "video": "Quadrantid meteor shower peaks tonight",
+   "title": "Look Up After 2 AM Tonight. Here's Why #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T13:00:00-05:00",
+   "key": "obh-quadrantids"
+  },
+  {
+   "id": "2027-01-03-1600-youtube",
+   "day": "2027-01-03",
+   "slot": "16:00",
+   "platform": "YouTube",
+   "video": "Flash Airlines 604: banned in Switzerland, still landing elsewhere",
+   "title": "Switzerland Banned This Airline. Other Countries Let It Land. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T16:00:00-05:00",
+   "key": "flash-604"
+  },
+  {
+   "id": "2027-01-03-1600-tiktok",
+   "day": "2027-01-03",
+   "slot": "16:00",
+   "platform": "TikTok",
+   "video": "Flash Airlines 604: banned in Switzerland, still landing elsewhere",
+   "title": "Switzerland Banned This Airline. Other Countries Let It Land. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T16:00:00-05:00",
+   "key": "flash-604"
+  },
+  {
+   "id": "2027-01-03-1600-instagram",
+   "day": "2027-01-03",
+   "slot": "16:00",
+   "platform": "Instagram",
+   "video": "Flash Airlines 604: banned in Switzerland, still landing elsewhere",
+   "title": "Switzerland Banned This Airline. Other Countries Let It Land. #shorts",
+   "status": "Planned",
+   "url": "",
+   "when": "2027-01-03T16:00:00-05:00",
+   "key": "flash-604"
   }
  ],
  "retro": [
